@@ -1,0 +1,14 @@
+Case ID: DM_2024_0138
+Category: Normal Glucose Metabolism
+
+Clinical Presentation:
+A 61-year-old female patient presented for evaluation. She has no significant past medical history. The patient is a former smoker. 
+
+Physical Examination:
+Physical examination revealed a BMI of 21.43 kg/m² (normal weight). 
+
+Laboratory Findings:
+Laboratory results showed an HbA1c level of 4.8% (within normal range) and fasting blood glucose of 85 mg/dL (within normal range). 
+
+Assessment:
+Laboratory findings are within normal limits, indicating normal glucose metabolism. 

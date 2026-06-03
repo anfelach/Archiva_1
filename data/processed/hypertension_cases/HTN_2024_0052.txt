@@ -1,0 +1,23 @@
+Case ID: HTN_2024_0052
+Category: Untreated Hypertension
+
+Clinical Presentation:
+A 74-year-old patient presented for blood pressure evaluation. The patient has no significant personal or family history of hypertension. The patient is not currently taking antihypertensive medications. 
+
+Lifestyle Assessment:
+The patient has variable physical activity levels, is an active smoker, sleeps approximately 6.9 hours per night. 
+
+Dietary Assessment:
+Dietary assessment revealed an average daily salt intake of 10.3 g/day (significantly exceeding recommended limits). 
+
+Physical Examination:
+Physical examination showed a BMI of 23.30 kg/m² (normal weight). 
+
+Psychosocial Factors:
+The patient reported a stress level of 6/10 (moderate stress). 
+
+Assessment:
+The patient has hypertension that is not currently being treated pharmacologically. Lifestyle interventions and possible medication initiation should be considered. 
+
+Clinical Significance:
+Dietary sodium reduction to <2.3g/day (ideally <1.5g/day) is a key lifestyle intervention per ACC/AHA guidelines.

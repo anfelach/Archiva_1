@@ -1,0 +1,14 @@
+Case ID: DM_2024_0552
+Category: Poorly Controlled Diabetes
+
+Clinical Presentation:
+A 59-year-old female patient presented for evaluation. She has no significant past medical history. The patient has a history of smoking. 
+
+Physical Examination:
+Physical examination revealed a BMI of 42.91 kg/m² (obese). 
+
+Laboratory Findings:
+Laboratory results showed an HbA1c level of 7.0% (meeting diagnostic criteria for diabetes (≥6.5%)) and fasting blood glucose of 280 mg/dL (meeting diagnostic criteria for diabetes (≥126 mg/dL)). 
+
+Assessment:
+The combination of HbA1c ≥6.5% and fasting glucose ≥126 mg/dL meets American Diabetes Association (ADA) diagnostic criteria for Type 2 diabetes mellitus. 

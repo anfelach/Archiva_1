@@ -1,0 +1,17 @@
+Case ID: DM_2024_0285
+Category: Suboptimally Controlled Diabetes
+
+Clinical Presentation:
+A 45-year-old male patient presented for evaluation. He has a documented history of heart disease. The patient is a current smoker. 
+
+Physical Examination:
+Physical examination revealed a BMI of 39.15 kg/m² (obese). 
+
+Laboratory Findings:
+Laboratory results showed an HbA1c level of 7.5% (meeting diagnostic criteria for diabetes (≥6.5%)) and fasting blood glucose of 140 mg/dL (meeting diagnostic criteria for diabetes (≥126 mg/dL)). 
+
+Assessment:
+The combination of HbA1c ≥6.5% and fasting glucose ≥126 mg/dL meets American Diabetes Association (ADA) diagnostic criteria for Type 2 diabetes mellitus. 
+
+Clinical Significance:
+The presence of cardiovascular comorbidities alongside diabetes necessitates comprehensive cardiovascular risk management according to current guidelines.

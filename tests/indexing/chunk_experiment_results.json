@@ -1,0 +1,126 @@
+{
+  "500chars": {
+    "chunk_size": 500,
+    "overlap": 75,
+    "total_chunks": 14857,
+    "by_domain": {
+      "diabetes": {
+        "recall_at_1": 0.75,
+        "recall_at_3": 0.875,
+        "hit_rate": 0.875,
+        "mrr": 0.7917
+      },
+      "hypertension": {
+        "recall_at_1": 0.75,
+        "recall_at_3": 0.75,
+        "hit_rate": 0.75,
+        "mrr": 0.75
+      },
+      "cholesterol": {
+        "recall_at_1": 0.75,
+        "recall_at_3": 0.875,
+        "hit_rate": 0.875,
+        "mrr": 0.7917
+      }
+    },
+    "overall": {
+      "recall_at_1": 0.75,
+      "recall_at_3": 0.8333,
+      "hit_rate": 0.8333,
+      "mrr": 0.7778
+    }
+  },
+  "800chars": {
+    "chunk_size": 800,
+    "overlap": 120,
+    "total_chunks": 14779,
+    "by_domain": {
+      "diabetes": {
+        "recall_at_1": 0.75,
+        "recall_at_3": 0.875,
+        "hit_rate": 0.875,
+        "mrr": 0.8125
+      },
+      "hypertension": {
+        "recall_at_1": 0.875,
+        "recall_at_3": 0.875,
+        "hit_rate": 0.875,
+        "mrr": 0.875
+      },
+      "cholesterol": {
+        "recall_at_1": 0.75,
+        "recall_at_3": 0.875,
+        "hit_rate": 0.875,
+        "mrr": 0.7917
+      }
+    },
+    "overall": {
+      "recall_at_1": 0.7917,
+      "recall_at_3": 0.875,
+      "hit_rate": 0.875,
+      "mrr": 0.8264
+    }
+  },
+  "1000chars": {
+    "chunk_size": 1000,
+    "overlap": 150,
+    "total_chunks": 13975,
+    "by_domain": {
+      "diabetes": {
+        "recall_at_1": 0.75,
+        "recall_at_3": 0.875,
+        "hit_rate": 0.875,
+        "mrr": 0.8125
+      },
+      "hypertension": {
+        "recall_at_1": 0.75,
+        "recall_at_3": 0.875,
+        "hit_rate": 0.875,
+        "mrr": 0.8125
+      },
+      "cholesterol": {
+        "recall_at_1": 0.75,
+        "recall_at_3": 0.875,
+        "hit_rate": 0.875,
+        "mrr": 0.7917
+      }
+    },
+    "overall": {
+      "recall_at_1": 0.75,
+      "recall_at_3": 0.875,
+      "hit_rate": 0.875,
+      "mrr": 0.8056
+    }
+  },
+  "1500chars": {
+    "chunk_size": 1500,
+    "overlap": 225,
+    "total_chunks": 5557,
+    "by_domain": {
+      "diabetes": {
+        "recall_at_1": 0.75,
+        "recall_at_3": 0.875,
+        "hit_rate": 0.875,
+        "mrr": 0.7917
+      },
+      "hypertension": {
+        "recall_at_1": 0.625,
+        "recall_at_3": 0.625,
+        "hit_rate": 0.875,
+        "mrr": 0.6813
+      },
+      "cholesterol": {
+        "recall_at_1": 0.625,
+        "recall_at_3": 0.875,
+        "hit_rate": 0.875,
+        "mrr": 0.75
+      }
+    },
+    "overall": {
+      "recall_at_1": 0.6667,
+      "recall_at_3": 0.7917,
+      "hit_rate": 0.875,
+      "mrr": 0.741
+    }
+  }
+}

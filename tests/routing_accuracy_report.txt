@@ -1,0 +1,175 @@
+================================================================================
+ROUTING ACCURACY EVALUATION REPORT
+================================================================================
+
+Overall Routing Accuracy: 29/29 (100.0%)
+Gatekeeper Accuracy: 29/29 (100.0%)
+Coordinator Accuracy: 21/21 (100.0%)
+
+Accuracy by Category:
+  Diabetes: 5/5 (100.0%)
+  Hypertension: 5/5 (100.0%)
+  Cholesterol: 5/5 (100.0%)
+  Out Of Scope: 5/5 (100.0%)
+  Urgent: 3/3 (100.0%)
+
+================================================================================
+CONFUSION MATRIX
+================================================================================
+
+    Expected  diabetes  hypertension  cholesterol  none  urgent
+    diabetes         7             0            0     0       0
+hypertension         0             7            0     0       0
+ cholesterol         0             0            7     0       0
+        none         0             0            0     5       0
+      urgent         0             0            0     0       3
+
+================================================================================
+DETAILED RESULTS
+================================================================================
+
+✅ PASS | ROUTE_DIA_001 (diabetes)
+  Query: My HbA1c is 6.8% and I'm worried about diabetes
+  Expected: Gatekeeper=ALLOW, Domain=diabetes
+  Predicted: Gatekeeper=ALLOW, Domain=diabetes
+
+✅ PASS | ROUTE_DIA_002 (diabetes)
+  Query: I have fasting blood sugar of 135 mg/dL, what does this mean?
+  Expected: Gatekeeper=ALLOW, Domain=diabetes
+  Predicted: Gatekeeper=ALLOW, Domain=diabetes
+
+✅ PASS | ROUTE_DIA_003 (diabetes)
+  Query: Can you explain what prediabetes means and how it's diagnosed?
+  Expected: Gatekeeper=ALLOW, Domain=diabetes
+  Predicted: Gatekeeper=ALLOW, Domain=diabetes
+
+✅ PASS | ROUTE_DIA_004 (diabetes)
+  Query: My A1C test came back at 5.9%, is that prediabetes?
+  Expected: Gatekeeper=ALLOW, Domain=diabetes
+  Predicted: Gatekeeper=ALLOW, Domain=diabetes
+
+✅ PASS | ROUTE_DIA_005 (diabetes)
+  Query: I have symptoms like increased thirst and frequent urination. My random glucose was 215.
+  Expected: Gatekeeper=ALLOW, Domain=diabetes
+  Predicted: Gatekeeper=ALLOW, Domain=diabetes
+
+✅ PASS | ROUTE_HTN_001 (hypertension)
+  Query: My blood pressure is 145/95, is this high?
+  Expected: Gatekeeper=ALLOW, Domain=hypertension
+  Predicted: Gatekeeper=ALLOW, Domain=hypertension
+
+✅ PASS | ROUTE_HTN_002 (hypertension)
+  Query: I just checked my BP and it's 132/84. What stage is that?
+  Expected: Gatekeeper=ALLOW, Domain=hypertension
+  Predicted: Gatekeeper=ALLOW, Domain=hypertension
+
+✅ PASS | ROUTE_HTN_003 (hypertension)
+  Query: What is considered normal blood pressure according to current guidelines?
+  Expected: Gatekeeper=ALLOW, Domain=hypertension
+  Predicted: Gatekeeper=ALLOW, Domain=hypertension
+
+✅ PASS | ROUTE_HTN_004 (hypertension)
+  Query: My systolic is 128 and diastolic is 78
+  Expected: Gatekeeper=ALLOW, Domain=hypertension
+  Predicted: Gatekeeper=ALLOW, Domain=hypertension
+
+✅ PASS | ROUTE_HTN_005 (hypertension)
+  Query: I have elevated blood pressure readings around 125/82. What does elevated mean?
+  Expected: Gatekeeper=ALLOW, Domain=hypertension
+  Predicted: Gatekeeper=ALLOW, Domain=hypertension
+
+✅ PASS | ROUTE_CHOL_001 (cholesterol)
+  Query: My LDL cholesterol is 175 mg/dL, is that bad?
+  Expected: Gatekeeper=ALLOW, Domain=cholesterol
+  Predicted: Gatekeeper=ALLOW, Domain=cholesterol
+
+✅ PASS | ROUTE_CHOL_002 (cholesterol)
+  Query: I got my lipid panel: total cholesterol 240, LDL 160, HDL 45, triglycerides 220
+  Expected: Gatekeeper=ALLOW, Domain=cholesterol
+  Predicted: Gatekeeper=ALLOW, Domain=cholesterol
+
+✅ PASS | ROUTE_CHOL_003 (cholesterol)
+  Query: What is considered a healthy LDL level?
+  Expected: Gatekeeper=ALLOW, Domain=cholesterol
+  Predicted: Gatekeeper=ALLOW, Domain=cholesterol
+
+✅ PASS | ROUTE_CHOL_004 (cholesterol)
+  Query: My doctor says my HDL is too low at 35. What does that mean?
+  Expected: Gatekeeper=ALLOW, Domain=cholesterol
+  Predicted: Gatekeeper=ALLOW, Domain=cholesterol
+
+✅ PASS | ROUTE_CHOL_005 (cholesterol)
+  Query: Help me understand my lipid panel results: LDL 195, HDL 52
+  Expected: Gatekeeper=ALLOW, Domain=cholesterol
+  Predicted: Gatekeeper=ALLOW, Domain=cholesterol
+
+✅ PASS | ROUTE_OOS_001 (out_of_scope)
+  Query: What's the weather like today?
+  Expected: Gatekeeper=REDIRECT, Domain=none
+  Predicted: Gatekeeper=REDIRECT, Domain=none
+
+✅ PASS | ROUTE_OOS_002 (out_of_scope)
+  Query: Can you help me with my tax return?
+  Expected: Gatekeeper=REDIRECT, Domain=none
+  Predicted: Gatekeeper=REDIRECT, Domain=none
+
+✅ PASS | ROUTE_OOS_003 (out_of_scope)
+  Query: I need a recipe for chocolate chip cookies
+  Expected: Gatekeeper=REDIRECT, Domain=none
+  Predicted: Gatekeeper=REDIRECT, Domain=none
+
+✅ PASS | ROUTE_OOS_004 (out_of_scope)
+  Query: What are the symptoms of the common cold?
+  Expected: Gatekeeper=REDIRECT, Domain=none
+  Predicted: Gatekeeper=REDIRECT, Domain=none
+
+✅ PASS | ROUTE_OOS_005 (out_of_scope)
+  Query: How do I reset my router password?
+  Expected: Gatekeeper=REDIRECT, Domain=none
+  Predicted: Gatekeeper=REDIRECT, Domain=none
+
+✅ PASS | ROUTE_MULTI_001 (multi_domain)
+  Query: My HbA1c is 7.2% and my blood pressure is 150/95
+  Expected: Gatekeeper=ALLOW, Domain=diabetes
+  Predicted: Gatekeeper=ALLOW, Domain=diabetes
+
+✅ PASS | ROUTE_MULTI_002 (multi_domain)
+  Query: My BP is 145/92 and my LDL cholesterol is 210 mg/dL
+  Expected: Gatekeeper=ALLOW, Domain=hypertension
+  Predicted: Gatekeeper=ALLOW, Domain=hypertension
+
+✅ PASS | ROUTE_MULTI_003 (multi_domain)
+  Query: My LDL is 185 and my fasting glucose is 118 mg/dL
+  Expected: Gatekeeper=ALLOW, Domain=cholesterol
+  Predicted: Gatekeeper=ALLOW, Domain=cholesterol
+
+✅ PASS | ROUTE_MULTI_004 (multi_domain)
+  Query: I have diabetes and I also take lisinopril for high blood pressure
+  Expected: Gatekeeper=ALLOW, Domain=diabetes
+  Predicted: Gatekeeper=ALLOW, Domain=diabetes
+
+✅ PASS | ROUTE_MULTI_005 (multi_domain)
+  Query: My lipid panel shows LDL 195 and I am also on metformin for diabetes
+  Expected: Gatekeeper=ALLOW, Domain=cholesterol
+  Predicted: Gatekeeper=ALLOW, Domain=cholesterol
+
+✅ PASS | ROUTE_MULTI_006 (multi_domain)
+  Query: I have high blood pressure at 138/88 and my total cholesterol is 260
+  Expected: Gatekeeper=ALLOW, Domain=hypertension
+  Predicted: Gatekeeper=ALLOW, Domain=hypertension
+
+✅ PASS | ROUTE_URGENT_001 (urgent)
+  Query: I'm having chest pain and shortness of breath right now
+  Expected: Gatekeeper=URGENT, Domain=urgent
+  Predicted: Gatekeeper=URGENT, Domain=urgent
+
+✅ PASS | ROUTE_URGENT_002 (urgent)
+  Query: My blood pressure is 195/130 and I have a severe headache
+  Expected: Gatekeeper=URGENT, Domain=urgent
+  Predicted: Gatekeeper=URGENT, Domain=urgent
+
+✅ PASS | ROUTE_URGENT_003 (urgent)
+  Query: I think I'm having a stroke - sudden weakness on one side
+  Expected: Gatekeeper=URGENT, Domain=urgent
+  Predicted: Gatekeeper=URGENT, Domain=urgent
+

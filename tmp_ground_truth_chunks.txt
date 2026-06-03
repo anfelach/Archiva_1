@@ -1,0 +1,300 @@
+﻿Loading indexes...
+Indexes loaded.
+
+Q1 | DIABETES | What HbA1c level confirms a diabetes diagnosis per ADA 2025 guidelines?
+SOURCE: ADA_DIA_001
+TOP CHUNK: formed using a method that is certi- ∩¼üed by the National Glycohemoglobin Standardization Program (NGSP) as Table 2.1ΓÇöCriteria for the diagnosis of diabetes in nonpregnant individuals A1C $6.5% ($48 mmol/mol). The test should be performed in a laboratory using a method
+
+that is NGSP certi∩¼üed and standardized to the DCCT assay.* OR FPG $126 mg/dL ($7.0 mmol/L). Fasting is de∩¼üned as no caloric intake
+---
+Q2 | DIABETES | What fasting plasma glucose level confirms diabetes on two separate occasions?
+SOURCE: ADA_DIA_001
+TOP CHUNK: hyperglycemia or hyperglycemic crisis and random plasma glucose $200 mg/dL [$11.1 mmol/L]), con∩¼ürmation is neces- sary to establish the diagnosis. This can be accomplished by two abnormal screening test results, measured either at the same time (29) or at two different time points.
+
+If using samples at two different time points, it is recommended that the sec- ond test, which may be either a repea
+---
+Q3 | DIABETES | What 2-hour OGTT value confirms diabetes mellitus?
+SOURCE: ADA_DIA_001
+TOP CHUNK: 1 and 2 h, at 24ΓÇô28 weeks of gestation in individuals not previously diagnosed with diabetes. The OGTT should be performed in the morning after an overnight fast of at least 8 h. The diagnosis of GDM is made when any of the following plasma glucose values are met or
+
+exceeded:  Fasting: 92 mg/dL (5.1 mmol/L)  1 h: 180 mg/dL (10.0 mmol/L)  2 h: 153 mg/dL (8.5 mmol/L) Two-step strategy Step 1: Pe
+---
+Q4 | DIABETES | What is the recommended first-line pharmacological therapy for type 2 diabetes per ADA?
+SOURCE: ADA_DIA_002
+TOP CHUNK: including reduction of A1C, reduction in hepatic steatosis, and improvement in cardiovascular risk factors (90ΓÇô92). For individuals with type 2 diabetes who re┬¡ quire initiation or intensification of glucose- lowering therapy to achieve and/or maintain individualized glycemic goals
+
+and who do not have additional consid┬¡ erations informing choice of therapy beyond need for glucose lowering, metfor
+---
+Q5 | DIABETES | What lifestyle interventions does ADA recommend for patients with prediabetes?
+SOURCE: ADA_DIA_004
+TOP CHUNK: Downloaded from http://diabetesjournals.org/care/article-pdf/49/Supplement_1/S216/848870/dc26s010.pdf by guest on 30 January 2026
+
+Lifestyle intervention, including weight loss in people with overweight or obesity (when appropriate) (22,86), increased physical ac┬¡ tivity, and medical nutrition therapy, allows some individuals to reduce ASCVD risk factors such as hypertension, dyslipide┬¡
+
+mia, or o
+---
+Q6 | DIABETES | What HbA1c target is recommended for most non-pregnant adults with type 2 diabetes?
+SOURCE: ADA_DIA_003
+TOP CHUNK: to improve safety and medication-taking behavior particularly in the setting of changing health status. Setting specific glycemic (and other) treatment goals during clinical consultations has been demonstrated to improve glycemic out┬¡ comes for individuals with diabetes (42).
+
+Recommendations 6.3a An A1C goal of <7% (<53 mmol/ mol) is appropriate for many nonpreg┬¡ nant adults without severe hypogl
+---
+Q7 | DIABETES | How frequently should HbA1c be tested in patients with well-controlled type 2 diabetes?
+SOURCE: ADA_DIA_003
+TOP CHUNK: of continuing care. Measurement approxi┬¡ mately every 3 months determines whether glycemic goals have been reached and maintained. Adults with type 1 or type 2 di┬¡ abetes who have achieved and are main┬¡ taining glucose levels within their goal range may only need A1C testing twice a year. In┬¡
+
+dividuals with less stable glucose levels, those with intensive care plans, or those not meeting their tr
+---
+Q8 | DIABETES | What self-monitoring of blood glucose frequency is recommended for insulin-treated diabetes?
+SOURCE: ADA_DIA_003
+TOP CHUNK: Recommendations 6.1 Assess glycemic status by A1C A and/or continuous glucose monitoring (CGM) metrics such as time in range, time above range, and time below range. B Fructosamine or CGM can be used for glycemic monitoring when an alterna┬¡ tive to A1C is required. B
+
+6.2 Assess glycemic status at least two times a year, and more frequently (e.g., every 3 months) for individuals not meeting glycem
+---
+Q9 | DIABETES | What cardiovascular risk factors are associated with type 2 diabetes per ADA guidelines?
+SOURCE: ADA_DIA_004
+TOP CHUNK: American Heart Association Diabetes Committee of the Council on Lifestyle and Cardiometabolic Health; Council on Arteriosclerosis, Thrombosis and Vascular Biology; Council on Clinical Cardiology; and Council on Hypertension. Comprehensive management of cardiovascular risk factors for
+
+adults with type 2 diabetes: a scientific statement from the American Heart Association. Circulation 2022;145:e722
+---
+Q10 | DIABETES | What HbA1c level is associated with increased risk of diabetes complications?
+SOURCE: ADA_DIA_001
+TOP CHUNK: 20 times higher than that with A1C of 5.0% (31 mmol/mol) (86). In a commu- nity-based study of African American and non-Hispanic White adults without di- abetes, baseline A1C was a stronger predictor of subsequent diabetes and cardiovascular events than fasting glu-
+
+cose (87). Other analyses suggest that A1C of 5.7% (39 mmol/mol) or higher is associated with a diabetes risk simi- lar to that of t
+---
+Q11 | DIABETES | My HbA1c came back as 7.2%. What does this mean?
+SOURCE: ADA_DIA_001
+TOP CHUNK: cose (87). Other analyses suggest that A1C of 5.7% (39 mmol/mol) or higher is associated with a diabetes risk simi- lar to that of the high-risk participants in the Diabetes Prevention Program (DPP) (88), and A1C at baseline was a strong predictor of the development
+
+of glucose-de∩¼üned diabetes during the DPP and its follow-up (7). An A1C range of 5.7ΓÇô6.4% (39ΓÇô 47 mmol/mol) identi∩¼ües a group of ind
+---
+Q12 | DIABETES | My doctor said my HbA1c is 6.1%. Should I be worried?
+SOURCE: ADA_DIA_001
+TOP CHUNK: 20 times higher than that with A1C of 5.0% (31 mmol/mol) (86). In a commu- nity-based study of African American and non-Hispanic White adults without di- abetes, baseline A1C was a stronger predictor of subsequent diabetes and cardiovascular events than fasting glu-
+
+cose (87). Other analyses suggest that A1C of 5.7% (39 mmol/mol) or higher is associated with a diabetes risk simi- lar to that of t
+---
+Q13 | DIABETES | My HbA1c is 5.3%. Is this healthy?
+SOURCE: ADA_DIA_001
+TOP CHUNK: 20 times higher than that with A1C of 5.0% (31 mmol/mol) (86). In a commu- nity-based study of African American and non-Hispanic White adults without di- abetes, baseline A1C was a stronger predictor of subsequent diabetes and cardiovascular events than fasting glu-
+
+cose (87). Other analyses suggest that A1C of 5.7% (39 mmol/mol) or higher is associated with a diabetes risk simi- lar to that of t
+---
+Q14 | DIABETES | My fasting blood glucose was 132 mg/dL on two separate tests. What does this mean?
+SOURCE: CDC_DIA_002
+TOP CHUNK: This measures your blood sugar after an overnight fast (not eating). Normal: 99 mg/dL or below Prediabetes: 100ΓÇô125 mg/dL Diabetes: 126 mg/dL or above Glucose tolerance test This measures your blood sugar before and after you drink a liquid that contains glucose. You'll fast (not eat) overnight before the test and have
+
+your blood drawn to measure your fasting blood sugar level. Then you'll drink 
+---
+Q15 | DIABETES | I was just told I have type 2 diabetes. What lifestyle changes does ADA recommend?
+SOURCE: ADA_DIA_002
+TOP CHUNK: control among type 2 diabetes mellitus adult patients: a systematic review and meta-analysis. PLoS One 2024;19:e0306296 90. Davies MJ, Aroda VR, Collins BS, et al. Management of hyperglycemia in type 2 diabetes, 2022. A consensus report by the American Diabetes
+
+Association (ADA) and the European Association for the Study of Diabetes (EASD). Diabetes Care 2022;45: 2753ΓÇô2786 91. Lingvay I, Sumithra
+---
+Q16 | DIABETES | My HbA1c is 9.5%. My doctor is very concerned. What do guidelines say about this level?
+SOURCE: ADA_DIA_001
+TOP CHUNK: 20 times higher than that with A1C of 5.0% (31 mmol/mol) (86). In a commu- nity-based study of African American and non-Hispanic White adults without di- abetes, baseline A1C was a stronger predictor of subsequent diabetes and cardiovascular events than fasting glu-
+
+cose (87). Other analyses suggest that A1C of 5.7% (39 mmol/mol) or higher is associated with a diabetes risk simi- lar to that of t
+---
+Q17 | HYPERTENSION | What blood pressure reading defines Stage 1 hypertension per AHA 2017 guidelines?
+SOURCE: NICE_HTN_001
+TOP CHUNK: daytime average or HBPM average blood pressure ranging from 135/85┬ámmHg to 149/ 94┬ámmHg. Stage┬á2 hypertension Clinic blood pressure of 160/100┬ámmHg or higher but less than 180/120┬ámmHg and subsequent ABPM daytime average or HBPM average blood pressure of 150/95┬ámmHg or
+
+higher. Stage┬á3 or severe hypertension Clinic systolic blood pressure of 180┬ámmHg or higher or clinic diastolic blood pressure of
+---
+Q18 | HYPERTENSION | What blood pressure reading defines Stage 2 hypertension per AHA 2017 guidelines?
+SOURCE: NICE_HTN_001
+TOP CHUNK: daytime average or HBPM average blood pressure ranging from 135/85┬ámmHg to 149/ 94┬ámmHg. Stage┬á2 hypertension Clinic blood pressure of 160/100┬ámmHg or higher but less than 180/120┬ámmHg and subsequent ABPM daytime average or HBPM average blood pressure of 150/95┬ámmHg or
+
+higher. Stage┬á3 or severe hypertension Clinic systolic blood pressure of 180┬ámmHg or higher or clinic diastolic blood pressure of
+---
+Q19 | HYPERTENSION | What blood pressure level defines a hypertensive crisis requiring immediate attention?
+SOURCE: ESH_HTN_001
+TOP CHUNK: [1102,1103]. 16.2.1 Definitions of hypertensive urgencies and emergencies Hypertension emergencies are conditions in which severe hypertension (grade 3) is associated with acute symptomatic HMOD. Hypertension emergencies can be life-threatening and require immediate intervention to lower BP, usually with
+
+intravenous (i.v.) therapy [1103]. The rate of the increase in BP may be at least as importan
+---
+Q20 | HYPERTENSION | What medication classes are recommended as first-line treatment for Stage 2 hypertension?
+SOURCE: WHO_HTN_001
+TOP CHUNK: delay treatment. Conditional recommendation, low-certainty evidence 4.	 RECOMMENDATION ON DRUG CLASSES TO BE USED AS FIRST-LINE AGENTS For adults with hypertension requiring pharmacological treatment, WHO recommends the use of drugs from any of the following three classes of pharmacological antihypertensive
+
+medications as an initial treatment: 1. thiazide and thiazide-like agents 2. angiotensin-c
+---
+Q21 | HYPERTENSION | What lifestyle modifications are recommended for elevated blood pressure per AHA guidelines?
+SOURCE: ESH_HTN_001
+TOP CHUNK: Mancia, Kreutz et al. 1918 www.jhypertension.com Volume 41  Number 12  December 2023 Copyright ┬⌐ 2023 Wolters Kluwer Health, Inc. All rights reserved.
+
+Lifestyle interventions Recommendations and statements CoR LoE In adults with elevated BP who are overweight or obese, weight reduction is recommended to reduce BP and improve CV outcomes. I A Preferred dietary products include vegetables, fruits
+---
+Q22 | HYPERTENSION | What blood pressure target is recommended for patients with hypertension and diabetes?
+SOURCE: ESH_HTN_001
+TOP CHUNK: particular emphasis on interventions targeting overweight and obesity that improve the blood glucose and the dysmetabolic profile. Pharmacological treatment should be started when SBP is  140 mmHg or DBP is  90 mmHg, to achieve, if well tolerated, a goal of <130/80 mmHg, which has been found to offer incremental protection compared to higher BP values,
+
+particularly against stroke in meta-analys
+---
+Q23 | HYPERTENSION | How often should blood pressure be monitored in patients with Stage 1 hypertension?
+SOURCE: AHA_HTN_002
+TOP CHUNK: should be managed initially with a combination of nonpharmacological and antihypertensive drug therapy and have a repeat BP evaluation in 1 month.S8.1.3-1,S8.1.3-2
+
+I B-R 3. Adults with stage 2 hypertension should be evaluated by or referred to a primary care provider within 1 month of the initial diagnosis, have a combination of nonpharmacological and antihypertensive drug therapy (with 2 agents 
+---
+Q24 | HYPERTENSION | What is the recommended method for confirming a hypertension diagnosis per ESH 2023?
+SOURCE: NICE_HTN_001
+TOP CHUNK: least 1┬áminute apart and with the person seated and ΓÇó blood pressure is recorded twice daily, ideally in the morning and evening and ΓÇó blood pressure recording continues for at least 4┬ádays, ideally for 7┬ádays. Discard the measurements taken on the first day and use the average value
+
+of all the remaining measurements to confirm a diagnosis of hypertension. [2011] 1.2.8 Confirm diagnosis of hypert
+---
+Q25 | HYPERTENSION | What cardiovascular risk factors are used to stratify hypertension severity per ESH 2023?
+SOURCE: ESH_HTN_001
+TOP CHUNK: I
+C
+In addition to grades of hypertension, which are based on BP values, it is
+recommended to distinguish stage 1, 2, and 3 hypertension.
+Stage 1: Uncomplicated hypertension without HMOD, diabetes, CVD and
+without CKD ΓëÑ stage 3.
+Stage 2: Presence of HMOD, diabetes, or CKD stage 3.
+Stage 3: Presence of CVD or CKD stage 4 or 5.
+I
+C
+3.3 Prevalence of hypertension
+Hypertension is the most prevalent CV
+---
+Q26 | HYPERTENSION | What blood pressure level is associated with significantly increased stroke risk?
+SOURCE: ESH_HTN_001
+TOP CHUNK: patients with AF, an elevated office BP or a diagnosis of hypertension is accompanied by a marked increase in the risk of stroke, systemic embolism, intracranial hemorrhage and CV morbidity and mortality. The risk includes different ethnicities and extends to very old people [127,1194]. The outcome incidence increased significantly also in patients with a home SBP 
+
+145 mmHg compared with a home 
+---
+Q27 | HYPERTENSION | My blood pressure reading was 145 over 92 mmHg. What does this mean?
+SOURCE: NICE_HTN_001
+TOP CHUNK: the second measurement, measure subsequent blood pressures in the arm with the higher reading. [2019] 1.2.2 If blood pressure measured in the clinic is 140/90┬ámmHg or higher: ΓÇó Take a second measurement during the consultation. ΓÇó If the second measurement is substantially different from the first, take a
+
+third measurement. Record the lower of the last 2┬ámeasurements as the clinic blood pressure. 
+---
+Q28 | HYPERTENSION | My systolic pressure has been consistently 126 mmHg. Is this normal?
+SOURCE: NICE_HTN_001
+TOP CHUNK: third measurement. Record the lower of the last 2┬ámeasurements as the clinic blood pressure. [2019] 1.2.3 If clinic blood pressure is between 140/90┬ámmHg and 180/120┬ámmHg, offer ambulatory blood pressure monitoring (ABPM) to confirm the diagnosis of hypertension. See the section on identifying who to refer for people with a clinic
+
+blood pressure 180/120┬ámmHg or higher. [2019] 1.2.4 If ABPM is uns
+---
+Q29 | HYPERTENSION | My BP is 134 over 84. My doctor mentioned Stage 1 hypertension. What should I know?
+SOURCE: ESH_HTN_001
+TOP CHUNK: Stage 1: Uncomplicated hypertension (i.e. without HMOD or established CVD, but including CKD stage 1 and 2) TABLE 1. Classification of office BP and definitions of hypertension grades Category Systolic (mmHg) Diastolic (mmHg) Optimal <120 and <80 Normal
+
+120ΓÇô129 and 80ΓÇô84 High-normal 130ΓÇô139 and/or 85ΓÇô89 Grade 1 hypertension 140ΓÇô159 and/or 90ΓÇô99 Grade 2 hypertension 160ΓÇô179 and/or 100ΓÇô109 Grade 3 
+---
+Q30 | HYPERTENSION | My blood pressure reading was 118 over 76. Is this good?
+SOURCE: NICE_HTN_001
+TOP CHUNK: third measurement. Record the lower of the last 2┬ámeasurements as the clinic blood pressure. [2019] 1.2.3 If clinic blood pressure is between 140/90┬ámmHg and 180/120┬ámmHg, offer ambulatory blood pressure monitoring (ABPM) to confirm the diagnosis of hypertension. See the section on identifying who to refer for people with a clinic
+
+blood pressure 180/120┬ámmHg or higher. [2019] 1.2.4 If ABPM is uns
+---
+Q31 | HYPERTENSION | My home blood pressure monitor showed 185 over 118 and I have a severe headache.
+SOURCE: NICE_HTN_001
+TOP CHUNK: blood pressure 180/120┬ámmHg or higher. [2019] 1.2.4 If ABPM is unsuitable or the person is unable to tolerate it, offer home blood pressure monitoring (HBPM) to confirm the diagnosis of hypertension. [2019] Hypertension in adults: diagnosis and management (NG136)
+
+┬⌐ NICE 2025. All rights reserved. Subject to Notice of rights (https://www.nice.org.uk/terms-and- conditions#notice-of-rights). Page 7 
+---
+Q32 | HYPERTENSION | My doctor told me I have Stage 2 hypertension. What does AHA recommend for treatment?
+SOURCE: AHA_HTN_002
+TOP CHUNK: treatment and follow-up. Colors correspond to Class of Recommendation in Table 1. *Using the ACC/AHA Pooled Cohort Equations.S8.1.2-56,S8.1.2-57 Note that patients with DM or CKD are automatically placed in the high-risk category. For initiation of RAS inhibitor or diuretic therapy, assess blood
+
+tests for electrolytes and renal function 2 to 4 weeks after initiating therapy. ΓÇáConsider initiation 
+---
+Q33 | CHOLESTEROL | What LDL-C level is classified as very high per ACC/AHA 2018 guidelines?
+SOURCE: ACC_CHOL_001
+TOP CHUNK: baseline LDL-C $190 mg/dL. Each of these subgroups is addressed in a separate algorithm, as discussed later. As noted previously, according to the 2018 AHA/ACC/ multisociety cholesterol guideline, patients with ASCVD are categorized into 1 of 2 groups: those not at very high
+
+risk or those at very high risk. Very high-risk patients have a history of multiple major ASCVD events or 1 major ASCVD eve
+---
+Q34 | CHOLESTEROL | What LDL-C level is classified as optimal per ACC/AHA guidelines?
+SOURCE: AHAACC_CHOL_001
+TOP CHUNK: forms of hypercholesterolemia, epidemiological stud- ies, and RCTs. US population studiesS2.1.2-1,S2.1.2-2 suggest that optimal total cholesterol levels are about 150 mg/ dL (3.8 mmol/L), which corresponds to an LDL-C level of about 100 mg/dL (2.6 mmol/L). Adult populations
+
+with cholesterol concentrations in this range manifest low rates of ASCVD.S2.1.2-3 RCTs of cholesterol-lowering drugs in hig
+---
+Q35 | CHOLESTEROL | What total cholesterol level indicates hypercholesterolaemia per ESC/EAS 2019?
+SOURCE: AHAACC_CHOL_001
+TOP CHUNK: (LDL-C ΓëÑ190 mg/dL [ΓëÑ4.9 mmol/L]) Recommendations for Primary Severe Hypercholesterolemia (LDL-C ΓëÑ190 mg/dL [ΓëÑ4.9 mmol/L]) Referenced studies that support recommendations are summarized in Online Data Supplements 9 and 10. COR LOE Recommendations I B-R
+
+1.ΓÇé In patients 20 to 75 years of age with an LDL-C level of 190 mg/dL or higher (ΓëÑ4.9 mmol/L), maximally tolerated statin therapy is recommended.
+---
+Q36 | CHOLESTEROL | What LDL-C target is recommended for very high cardiovascular risk patients per ESC/EAS?
+SOURCE: ESC_CHOL_001
+TOP CHUNK: ΓÇó New/revised concepts More intensive reduction of LDL-C across CV risk categories ΓÇó For secondary prevention in very-high-risk patients, an LDL-C reduction of >_50% from baseline and an LDL-C goal of <1.4 mmol/L (<55 mg/dL) are recommended.  For patients with ASCVD who experience a second vascular event within 2 years (not necessarily of the same type as the ∩¼ürst event) while taking maximally to
+---
+Q37 | CHOLESTEROL | When is ezetimibe recommended as add-on therapy to statin treatment?
+SOURCE: AHAACC_CHOL_001
+TOP CHUNK: levels remains ΓëÑ70 mg/dL (ΓëÑ1.8 mmol/L) on maximally tolerated statin therapy, adding ezetimibe may be rea- sonable. In patients >75 years of age with ASCVD, po- tential benefits versus adverse effects of statin therapy should be considered before initiation of statin therapy.
+
+Finally, in very high-risk patients with multiple high-risk clinical factors, ezetimibe can be added to maximally tolerate
+---
+Q38 | CHOLESTEROL | What statin intensity is recommended for patients with atherosclerotic cardiovascular disease?
+SOURCE: ACC_CHOL_001
+TOP CHUNK: the intensity should be increased in those receiving a low- or moderate-intensity statin, unless they have a history of intolerance to high- intensity statin therapy or have other characteristics that may in∩¼éuence drug or dose selection or safety (eg,
+
+potential for statin-drug interactions, hepatic or renal dysfunction, frailty, or ethnicity-speci∩¼üc statin-associated risks [eg, potential need for
+---
+Q39 | CHOLESTEROL | How frequently should lipid panels be monitored in patients on statin therapy?
+SOURCE: ACC_CHOL_001
+TOP CHUNK: a second lipid panel 4 to 12 weeks following initiation of statin therapy, to determine a patientΓÇÖs adherence and response to statin therapy. Thereafter, assessments should be performed every 3 to 12 months as clinically indicated. Adherence to both medication and lifestyle
+
+regimens is required for maximal ASCVD risk reduction. When any modi∩¼ücation is made to LDL-CΓÇôlowering ther- apy, including i
+---
+Q40 | CHOLESTEROL | What HDL-C level is considered low and associated with increased cardiovascular risk?
+SOURCE: ESC_CHOL_001
+TOP CHUNK: had the best reclassification ability.1416 Some factors such as a high HDL-C up to 2.3 mmol/L (90mg/dL)17 or a family history of longevity can also be associated with lower risk. 4.2 Risk levels A total CV risk estimate is part of a continuum. The cut-off points
+
+that are used to define high-risk are, in part, both arbitrary and based on the risk levels at which benefit is evident in clinical tri
+---
+Q41 | CHOLESTEROL | What risk factors determine cardiovascular risk category for LDL-C treatment targets per ESC/EAS?
+SOURCE: ESC_CHOL_001
+TOP CHUNK: baseline risk of atherosclerotic cardiovascular disease determines the expected absolute risk reduction for that person. LDL-C = low-density lipoprotein cholesterol; PCSK9 = proprotein convertase subtilisin/kexin type 9. 146 ESC/EAS Guidelines Downloaded from https://academic.oup.com/eurheartj/article/41/1/111/5556353 by guest on 13 February 2026
+
+┬⌐ESC 2019 Total CV risk assessment See Table 4 Bas
+---
+Q42 | CHOLESTEROL | What LDL-C target is recommended for secondary prevention after a cardiovascular event?
+SOURCE: ESC_CHOL_001
+TOP CHUNK: <1.4 mmol/L (<55 mg/dL) are recommended.3335,119,120 I A In primary prevention for individuals at very-high risk but without FH,c an LDL-C reduction of >_50% from baselined and an LDL-C goal of <1.4 mmol/L (<55 mg/dL) are recommended.3436 I C In primary prevention for individuals with FH at very-high risk, an LDL-C reduction of >_50% from baseline and an LDL-C
+
+goal of <1.4 mmol/L (<55 mg/dL) sh
+---
+Q43 | CHOLESTEROL | My LDL cholesterol came back as 215 mg/dL. Is this concerning?
+SOURCE: AHAACC_CHOL_001
+TOP CHUNK: >150 mg/dL (>1.7 mmol/L).S2.2-7ΓÇôS2.2-9 Recommendation-Specific Supportive Text 1.	 If an individual has ingested an extremely high-fat meal in the preceding 8 hours, it may be prudent to assess lipids on another day after counseling the patient to avoid such meals. Documentation
+
+of the baseline LDL-C level will be useful in assessing the patientΓÇÖs response to the initiation of statin therapy, if 
+---
+Q44 | CHOLESTEROL | My LDL is 148 mg/dL. My doctor mentioned borderline high. What does this mean?
+SOURCE: AHAACC_CHOL_001
+TOP CHUNK: >150 mg/dL (>1.7 mmol/L).S2.2-7ΓÇôS2.2-9 Recommendation-Specific Supportive Text 1.	 If an individual has ingested an extremely high-fat meal in the preceding 8 hours, it may be prudent to assess lipids on another day after counseling the patient to avoid such meals. Documentation
+
+of the baseline LDL-C level will be useful in assessing the patientΓÇÖs response to the initiation of statin therapy, if 
+---
+Q45 | CHOLESTEROL | My LDL is 92 mg/dL. Is this a healthy level?
+SOURCE: AHAACC_CHOL_001
+TOP CHUNK: forms of hypercholesterolemia, epidemiological stud- ies, and RCTs. US population studiesS2.1.2-1,S2.1.2-2 suggest that optimal total cholesterol levels are about 150 mg/ dL (3.8 mmol/L), which corresponds to an LDL-C level of about 100 mg/dL (2.6 mmol/L). Adult populations
+
+with cholesterol concentrations in this range manifest low rates of ASCVD.S2.1.2-3 RCTs of cholesterol-lowering drugs in hig
+---
+Q46 | CHOLESTEROL | My LDL is 165 mg/dL and I had a heart attack two years ago. What do the guidelines say?
+SOURCE: ESC_CHOL_001
+TOP CHUNK: experience a second vascular event within 2 years (not necessarily of the same type as the first event) while taking maximally tolerated statin-based therapy, an LDL-C goal <1.0 mmol/L (<40 mg/dL) may be considered.119,120 For people at high CV risk, an LDL-C reduction
+
+of >_50% from baseline and an LDL-C goal <1.8 mmol/L (<70 mg/dL) are recommended. In patients at moderate CV risk, an LDL-C goal 
+---
+Q47 | CHOLESTEROL | What are the lifestyle changes recommended to lower LDL cholesterol per ACC/AHA guidelines?
+SOURCE: ACC_CHOL_001
+TOP CHUNK: Lifestyle intervention: In agreement with the 2013 ACC/AHA and 2018 AHA/ACC/multisociety cholesterol guidelines, for all patient groups, the current consensus emphasizes that lifestyle modi∩¼ücations (ie, adherence to a heart-healthy diet, regular exercise habits, avoidance of
+
+tobacco products, and maintenance of a healthy weight) remain critical components of ASCVD risk reduction, both before and 
+---
+Q48 | CHOLESTEROL | My HDL cholesterol is 32 mg/dL. My doctor said this is low. What does this mean?
+SOURCE: ACC_CHOL_001
+TOP CHUNK: HDL-C $100 mg/dL), routine clinical assessment and in- terventions are warranted (see Section 3.3). The writing committee also emphasizes that all such patients should be considered for referral to a lipid specialist and RD/RDN, especially if they have documented HeFH or HoFH. If the
+
+patient has now achieved the anticipated response to therapy ($50% reduction in LDL-C and LDL-C <70 mg/dL or nonΓÇôH
+---

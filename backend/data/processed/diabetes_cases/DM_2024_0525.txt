@@ -1,0 +1,17 @@
+Case ID: DM_2024_0525
+Category: Suboptimally Controlled Diabetes
+
+Clinical Presentation:
+A 69-year-old male patient presented for evaluation. He has no significant past medical history. The patient has a history of smoking. 
+
+Physical Examination:
+Physical examination revealed a BMI of 24.48 kg/m² (normal weight). 
+
+Laboratory Findings:
+Laboratory results showed an HbA1c level of 8.2% (meeting diagnostic criteria for diabetes (≥6.5%)) and fasting blood glucose of 200 mg/dL (meeting diagnostic criteria for diabetes (≥126 mg/dL)). 
+
+Assessment:
+The combination of HbA1c ≥6.5% and fasting glucose ≥126 mg/dL meets American Diabetes Association (ADA) diagnostic criteria for Type 2 diabetes mellitus. 
+
+Clinical Significance:
+This case illustrates that Type 2 diabetes can occur in normal-weight individuals, emphasizing the importance of screening regardless of body habitus.

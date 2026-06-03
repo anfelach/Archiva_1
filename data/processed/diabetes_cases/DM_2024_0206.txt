@@ -1,0 +1,14 @@
+Case ID: DM_2024_0206
+Category: Newly Diagnosed Type 2 Diabetes
+
+Clinical Presentation:
+A 62-year-old female patient presented for evaluation. She has no significant past medical history. The patient previously smoked but quit. 
+
+Physical Examination:
+Physical examination revealed a BMI of 32.91 kg/m² (obese). 
+
+Laboratory Findings:
+Laboratory results showed an HbA1c level of 6.6% (meeting diagnostic criteria for diabetes (≥6.5%)) and fasting blood glucose of 160 mg/dL (meeting diagnostic criteria for diabetes (≥126 mg/dL)). 
+
+Assessment:
+The combination of HbA1c ≥6.5% and fasting glucose ≥126 mg/dL meets American Diabetes Association (ADA) diagnostic criteria for Type 2 diabetes mellitus. 

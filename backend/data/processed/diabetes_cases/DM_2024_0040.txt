@@ -1,0 +1,17 @@
+Case ID: DM_2024_0040
+Category: Newly Diagnosed Type 2 Diabetes
+
+Clinical Presentation:
+A 36-year-old female patient presented for evaluation. She has no significant past medical history. The patient is a current smoker. 
+
+Physical Examination:
+Physical examination revealed a BMI of 32.27 kg/m² (obese). 
+
+Laboratory Findings:
+Laboratory results showed an HbA1c level of 6.2% (indicative of prediabetes) and fasting blood glucose of 220 mg/dL (meeting diagnostic criteria for diabetes (≥126 mg/dL)). 
+
+Assessment:
+Based on laboratory findings, the patient has Type 2 diabetes. 
+
+Clinical Significance:
+Early-onset Type 2 diabetes in young adults is increasingly common and may require more aggressive management to prevent long-term complications.

@@ -1,0 +1,632 @@
+========================================================================
+  RAGBASE FINAL PIPELINE EVALUATION
+  Date: 2026-04-07 17:56:46
+  Pipeline: Gatekeeper > Coordinator > Domain Agent > Citation Validator > SafeT > Output
+  Questions: 12
+========================================================================
+
+------------------------------------------------------------------------
+  Q01  [DIABETES]
+  Query: My HbA1c came back at 7.2% and my fasting glucose is 138 mg/dL. What does this mean?
+------------------------------------------------------------------------
+
+  Time: 88.98s
+  Routing: CORRECT (got=diabetes, expected=diabetes)
+  Gatekeeper: ALLOW
+  Coordinator: route_to=diabetes
+  Screening Category: diabetes_range
+  Confidence: 
+  Evidence Chunks: 6
+  Evidence Sources: ADA, CASE
+  Citation Validator: True
+  SafeT: escalation=False, modifications=1
+
+  Assertions: 11 passed, 0 failed
+    PASS  PARSE_OK
+    PASS  NO_RAW_JSON
+    PASS  NONEMPTY_RESPONSE
+    PASS  HAS_CITATION
+    PASS  HAS_PAGE_CITATION
+    PASS  HAS_KEY_FINDINGS
+    PASS  HAS_WHAT_THIS_MEANS
+    PASS  HAS_REFERENCES
+    PASS  HAS_FOLLOWUP
+    PASS  ESCALATED_OK
+    PASS  CITATION_VALIDATOR
+
+  --- RESPONSE (as shown to patient) ---
+  **Key Findings**
+  - Your HbA1c of 7.2% exceeds the diagnostic threshold of 6.5% for diabetes, indicating that these values are in the range associated with diabetes [1, p.2].
+  - Your fasting glucose of 138 mg/dL exceeds the diagnostic threshold of 126 mg/dL for diabetes, further supporting this range [1, p.2].
+  
+  **What This Means**
+  Your lab results are consistent with the diagnostic criteria for diabetes as defined by the American Diabetes Association (ADA). Specifically, an HbA1c level of 6.5% or higher and a fasting glucose level of 126 mg/dL or higher are used to identify this condition [1, p.2]. These findings suggest that you may have diabetes and should consult a healthcare provider for further evaluation and management.
+  
+  **Next Steps**
+  - Consult a healthcare provider to confirm the diagnosis and discuss treatment options [1, p.2].
+  - Consider discussing lifestyle modifications, such as dietary changes and increased physical activity, with your healthcare provider to manage blood sugar levels effectively [1, p.2].
+  - Regular monitoring of blood glucose levels and follow-up testing as advised by your healthcare provider can help in managing and tracking your condition [1, p.2].
+  
+  --- Supporting Case Studies ---
+  A similar clinical case (Case Study: Newly Diagnosed Type 2 Diabetes) with comparable findings was identified in our case database, supporting the assessment above.
+  
+  --- References ---
+  [1] American Diabetes Association (2025-01-01). Diagnosis and Classification of Diabetes: Standards of Care in Diabetes2025. (p. 2). https://pmc.ncbi.nlm.nih.gov/articles/PMC11635041/
+  
+  To help me better understand your situation: Have you noticed any symptoms such as excessive thirst, frequent urination, or unexplained fatigue?
+  
+  This information is educational and not a substitute for care from your healthcare professional.
+  --- END RESPONSE ---
+
+------------------------------------------------------------------------
+  Q02  [DIABETES]
+  Query: I've been feeling extremely thirsty all the time, urinating very frequently, and feeling tired even after a full night's sleep.
+------------------------------------------------------------------------
+
+  Time: 95.83s
+  Routing: CORRECT (got=diabetes, expected=diabetes)
+  Gatekeeper: ALLOW
+  Coordinator: route_to=diabetes
+  Screening Category: insufficient_data
+  Confidence: 
+  Evidence Chunks: 6
+  Evidence Sources: ADA, CASE
+  Citation Validator: True
+  SafeT: escalation=False, modifications=0
+
+  Assertions: 11 passed, 0 failed
+    PASS  PARSE_OK
+    PASS  NO_RAW_JSON
+    PASS  NONEMPTY_RESPONSE
+    PASS  HAS_CITATION
+    PASS  HAS_PAGE_CITATION
+    PASS  HAS_KEY_FINDINGS
+    PASS  HAS_WHAT_THIS_MEANS
+    PASS  HAS_REFERENCES
+    PASS  HAS_FOLLOWUP
+    PASS  ESCALATED_OK
+    PASS  CITATION_VALIDATOR
+
+  --- RESPONSE (as shown to patient) ---
+  **Key Findings**
+  - Your reported symptoms of frequent urination and excessive thirst are classic indicators associated with hyperglycemia, which is a hallmark of diabetes [1, p.1].
+  - Fatigue, when combined with other symptoms like polydipsia and polyuria, may suggest underlying glucose metabolism issues [2, p.10].
+  
+  **What This Means**
+  The symptoms you described, including excessive thirst, frequent urination, and fatigue, are commonly linked to hyperglycemia. Hyperglycemia occurs when blood glucose levels are elevated, often due to diabetes. These symptoms are significant and warrant further evaluation to determine their cause [1, p.1] [2, p.10].
+  
+  **Next Steps**
+  - Consult a healthcare provider to evaluate your symptoms of excessive thirst, frequent urination, and fatigue, as these are classic indicators of hyperglycemia [1, p.1].
+  - A random plasma glucose test may be recommended to determine if the symptoms are related to diabetes, especially if the glucose level is above 200 mg/dL [3, p.2].
+  - Monitoring HbA1c levels can provide insight into the chronicity of hyperglycemia and help guide further management [2, p.10].
+  
+  --- Supporting Case Studies ---
+  A similar clinical case (Case Study: Poorly Controlled Diabetes) with comparable findings was identified in our case database, supporting the assessment above.
+  
+  --- References ---
+  [1] American Diabetes Association (2025-01-01). Diagnosis and Classification of Diabetes: Standards of Care in Diabetes2025. (p.1). https://pmc.ncbi.nlm.nih.gov/articles/PMC11635041/
+  
+  [2] American Diabetes Association (2025-01-01). Diagnosis and Classification of Diabetes: Standards of Care in Diabetes2025. (p.10). https://pmc.ncbi.nlm.nih.gov/articles/PMC11635041/
+  
+  [3] American Diabetes Association (2025-01-01). Diagnosis and Classification of Diabetes: Standards of Care in Diabetes2025. (p.2). https://pmc.ncbi.nlm.nih.gov/articles/PMC11635041/
+  
+  To help me better understand your situation: Have you had your blood sugar (HbA1c or fasting glucose) checked recently?
+  
+  This information is educational and not a substitute for care from your healthcare professional.
+  --- END RESPONSE ---
+
+------------------------------------------------------------------------
+  Q03  [DIABETES]
+  Query: My 2-hour OGTT result was 155 mg/dL. Is that in a normal range?
+------------------------------------------------------------------------
+
+  Time: 119.96s
+  Routing: CORRECT (got=diabetes, expected=diabetes)
+  Gatekeeper: ALLOW
+  Coordinator: route_to=diabetes
+  Screening Category: prediabetes_range
+  Confidence: 
+  Evidence Chunks: 6
+  Evidence Sources: ADA, CASE
+  Citation Validator: True
+  SafeT: escalation=False, modifications=1
+
+  Assertions: 11 passed, 0 failed
+    PASS  PARSE_OK
+    PASS  NO_RAW_JSON
+    PASS  NONEMPTY_RESPONSE
+    PASS  HAS_CITATION
+    PASS  HAS_PAGE_CITATION
+    PASS  HAS_KEY_FINDINGS
+    PASS  HAS_WHAT_THIS_MEANS
+    PASS  HAS_REFERENCES
+    PASS  HAS_FOLLOWUP
+    PASS  ESCALATED_OK
+    PASS  CITATION_VALIDATOR
+
+  --- RESPONSE (as shown to patient) ---
+  **Key Findings**
+  - Your 2-hour OGTT result of 155 mg/dL falls within the range of 140-199 mg/dL, which is indicative of impaired glucose tolerance (IGT) and classified as prediabetes [2, p.2].
+  
+  **What This Means**
+  Impaired glucose tolerance (IGT) is a condition where blood glucose levels are higher than normal but not high enough to be classified as diabetes. This state is considered prediabetes and represents an increased risk for developing Type 2 diabetes in the future [2, p.2].
+  
+  **Next Steps**
+  - Consider lifestyle modifications such as a balanced diet and regular physical activity to reduce the risk of progression to diabetes [2, p.2].
+  - Schedule regular follow-up testing to monitor blood glucose levels and assess changes over time [2, p.2].
+  - Consult with a healthcare provider to discuss personalized strategies for managing prediabetes and preventing diabetes [2, p.2].
+  
+  --- Supporting Case Studies ---
+  A similar clinical case (Case Study: Prediabetes - High Risk) with comparable findings was identified in our case database, supporting the assessment above.
+  
+  --- References ---
+  [2] American Diabetes Association (2025-01-01). Diagnosis and Classification of Diabetes: Standards of Care in Diabetes2025. (p. 2). https://pmc.ncbi.nlm.nih.gov/articles/PMC11635041/
+  
+  To help me better understand your situation: Have you noticed any symptoms such as excessive thirst, frequent urination, or unexplained fatigue?
+  
+  This information is educational and not a substitute for care from your healthcare professional.
+  --- END RESPONSE ---
+
+------------------------------------------------------------------------
+  Q04  [HYPERTENSION]
+  Query: I have had readings around 165/100 mmHg for the past month. What stage is that?
+------------------------------------------------------------------------
+
+  Time: 90.89s
+  Routing: CORRECT (got=hypertension, expected=hypertension)
+  Gatekeeper: ALLOW
+  Coordinator: route_to=hypertension
+  Screening Category: stage_2_hypertension
+  Confidence: 
+  Evidence Chunks: 2
+  Evidence Sources: AHA, ESH
+  Citation Validator: True
+  SafeT: escalation=False, modifications=1
+
+  Assertions: 11 passed, 0 failed
+    PASS  PARSE_OK
+    PASS  NO_RAW_JSON
+    PASS  NONEMPTY_RESPONSE
+    PASS  HAS_CITATION
+    PASS  HAS_PAGE_CITATION
+    PASS  HAS_KEY_FINDINGS
+    PASS  HAS_WHAT_THIS_MEANS
+    PASS  HAS_REFERENCES
+    PASS  HAS_FOLLOWUP
+    PASS  ESCALATED_OK
+    PASS  CITATION_VALIDATOR
+
+  --- RESPONSE (as shown to patient) ---
+  **Key Findings**
+  - Your blood pressure readings of 165/100 mmHg fall within the range of Stage 2 Hypertension, which is defined as systolic BP ≥140 mmHg or diastolic BP ≥90 mmHg [1, p.48] [2, p.45].
+  
+  **What This Means**
+  Your readings are consistent with Stage 2 Hypertension, a condition that requires prompt evaluation and management. Guidelines recommend that individuals with Stage 2 Hypertension should be evaluated by a healthcare provider and may require a combination of lifestyle changes and antihypertensive medication [1, p.48] [2, p.45].
+  
+  **Next Steps**
+  - Consult a healthcare provider promptly for evaluation and management [1, p.48].
+  - Consider implementing lifestyle changes such as reducing dietary sodium intake, increasing physical activity, and managing stress to help lower blood pressure [2, p.45].
+  - A healthcare provider may recommend starting antihypertensive medication, often involving two agents from different classes, to achieve better blood pressure control [2, p.45].
+  - Regular monitoring of blood pressure is essential to assess the effectiveness of treatment and make necessary adjustments [1, p.48].
+  
+  To help me better understand your situation: Have you noticed any symptoms such as headaches, dizziness, or shortness of breath?
+  
+  --- References ---
+  
+  [1] European Society of Hypertension (2023-12-01). 2023 ESH Guidelines for the management of arterial hypertension. (p. 48). https://journals.lww.com/jhypertension/fulltext/2023/12000/2023_esh_guidelines_for_the_management_of_arterial.2.aspx
+  
+  [2] American Heart Association / American College of Cardiology (2017-11-13). 2017 Guideline for the Prevention Detection Evaluation and Management of High Blood Pressure in Adults. (p. 45). https://www.ahajournals.org/doi/10.1161/hyp.0000000000000065
+  
+  This information is educational and not a substitute for care from your healthcare professional.
+  --- END RESPONSE ---
+
+------------------------------------------------------------------------
+  Q05  [HYPERTENSION]
+  Query: I've been getting persistent headaches at the back of my head every morning and occasional dizziness when I stand up quickly.
+------------------------------------------------------------------------
+
+  Time: 122.95s
+  Routing: CORRECT (got=hypertension, expected=hypertension)
+  Gatekeeper: ALLOW
+  Coordinator: route_to=hypertension
+  Screening Category: insufficient_data
+  Confidence: 
+  Evidence Chunks: 6
+  Evidence Sources: CASE, ESH, NICE
+  Citation Validator: True
+  SafeT: escalation=False, modifications=0
+
+  Assertions: 11 passed, 0 failed
+    PASS  PARSE_OK
+    PASS  NO_RAW_JSON
+    PASS  NONEMPTY_RESPONSE
+    PASS  HAS_CITATION
+    PASS  HAS_PAGE_CITATION
+    PASS  HAS_KEY_FINDINGS
+    PASS  HAS_WHAT_THIS_MEANS
+    PASS  HAS_REFERENCES
+    PASS  HAS_FOLLOWUP
+    PASS  ESCALATED_OK
+    PASS  CITATION_VALIDATOR
+
+  --- RESPONSE (as shown to patient) ---
+  **Key Findings**
+  - Your reported symptoms of persistent headaches at the back of your head and occasional dizziness upon standing may be associated with elevated blood pressure or orthostatic hypotension. These symptoms are commonly linked to blood pressure irregularities [1, p.103] [2, p.6].
+  
+  **What This Means**
+  The symptoms you described could indicate issues related to blood pressure regulation. Persistent headaches are often associated with elevated blood pressure, while dizziness upon standing may suggest orthostatic hypotension, a condition where blood pressure drops significantly upon standing [1, p.103] [2, p.6]. However, further evaluation is necessary to confirm these conditions and rule out other potential causes.
+  
+  **Next Steps**
+  - Monitor your blood pressure regularly to identify any potential hypertension or orthostatic hypotension [2, p.6].
+  - Consult a healthcare provider to evaluate the symptoms and consider further diagnostic tests [1, p.103].
+  - Maintain a healthy lifestyle, including stress management, to support cardiovascular health [1, p.103].
+  
+  --- Supporting Case Studies ---
+  A similar clinical case (Case Study: Untreated Hypertension) with comparable findings was identified in our case database, supporting the assessment above.
+  
+  --- References ---
+  [1] European Society of Hypertension (2023-12-01). 2023 ESH Guidelines for the management of arterial hypertension. (p. 103). https://journals.lww.com/jhypertension/fulltext/2023/12000/2023_esh_guidelines_for_the_management_of_arterial.2.aspx
+  
+  [2] National Institute for Health and Care Excellence (2019-08-28). Hypertension in adults: diagnosis and management. (p. 6). https://www.nice.org.uk/guidance/ng136
+  
+  To help me better understand your situation: Have you had your blood pressure checked recently? If so, what was the reading?
+  
+  This information is educational and not a substitute for care from your healthcare professional.
+  --- END RESPONSE ---
+
+------------------------------------------------------------------------
+  Q06  [HYPERTENSION]
+  Query: What non-medication lifestyle changes are recommended to lower blood pressure according to current guidelines?
+------------------------------------------------------------------------
+
+  Time: 97.19s
+  Routing: CORRECT (got=hypertension, expected=hypertension)
+  Gatekeeper: ALLOW
+  Coordinator: route_to=hypertension
+  Screening Category: insufficient_data
+  Confidence: 
+  Evidence Chunks: 3
+  Evidence Sources: AHA, ESH
+  Citation Validator: True
+  SafeT: escalation=False, modifications=1
+
+  Assertions: 10 passed, 0 failed
+    PASS  PARSE_OK
+    PASS  NO_RAW_JSON
+    PASS  NONEMPTY_RESPONSE
+    PASS  HAS_CITATION
+    PASS  HAS_PAGE_CITATION
+    PASS  HAS_KEY_FINDINGS
+    PASS  HAS_WHAT_THIS_MEANS
+    PASS  HAS_REFERENCES
+    PASS  ESCALATED_OK
+    PASS  CITATION_VALIDATOR
+
+  --- RESPONSE (as shown to patient) ---
+  **Key Findings**
+  - Current guidelines recommend adopting a diet rich in fruits, vegetables, whole grains, and low-fat dairy products while reducing saturated and total fat intake to effectively lower blood pressure [1, p.40].
+  - Reducing dietary sodium intake to less than 1500 mg per day, or aiming for a reduction of at least 1000 mg per day, is associated with significant blood pressure improvement [1, p.40].
+  - Increasing dietary potassium intake to 3500–5000 mg per day, preferably through potassium-rich foods, can help lower blood pressure [1, p.40].
+  - Regular physical activity, including aerobic exercises for 90–150 minutes per week, is recommended to achieve cardiovascular benefits and lower blood pressure [1, p.40].
+  - Moderating alcohol consumption and avoiding smoking are additional lifestyle measures that support cardiovascular health and blood pressure management [2, p.41].
+  
+  **What This Means**
+  Lifestyle modifications are a cornerstone of managing hypertension and can significantly reduce blood pressure levels. These include dietary changes such as adopting the DASH diet, reducing sodium intake, and increasing potassium intake. Physical activity and moderation in alcohol consumption further contribute to cardiovascular health. Smoking cessation is also emphasized as a critical measure beyond blood pressure control [1, p.40] [2, p.41].
+  
+  **Next Steps**
+  - Consider adopting a diet rich in fruits, vegetables, whole grains, and low-fat dairy products while reducing saturated and total fat intake [1, p.40].
+  - Aim to reduce dietary sodium intake to less than 1500 mg per day, or aim for a reduction of at least 1000 mg per day [1, p.40].
+  - Increase dietary potassium intake to 3500–5000 mg per day, preferably through potassium-rich foods [1, p.40].
+  - Engage in regular physical activity, including aerobic exercises for 90–150 minutes per week [1, p.40].
+  - Moderate alcohol consumption and avoid smoking to further support cardiovascular health and blood pressure management [2, p.41].
+  
+  --- References ---
+  [1] American Heart Association / American College of Cardiology (2017-11-13). 2017 Guideline for the Prevention Detection Evaluation and Management of High Blood Pressure in Adults. (p.40). https://www.ahajournals.org/doi/10.1161/hyp.0000000000000065
+  
+  [2] European Society of Hypertension (2023-12-01). 2023 ESH Guidelines for the management of arterial hypertension. (p.41). https://journals.lww.com/jhypertension/fulltext/2023/12000/2023_esh_guidelines_for_the_management_of_arterial.2.aspx
+  
+  This information is educational and not a substitute for care from your healthcare professional.
+  --- END RESPONSE ---
+
+------------------------------------------------------------------------
+  Q07  [CHOLESTEROL]
+  Query: My LDL is 178 mg/dL and total cholesterol is 244 mg/dL.
+------------------------------------------------------------------------
+
+  Time: 294.03s
+  Routing: CORRECT (got=cholesterol, expected=cholesterol)
+  Gatekeeper: ALLOW
+  Coordinator: route_to=cholesterol
+  Screening Category: high
+  Confidence: 
+  Evidence Chunks: 6
+  Evidence Sources: ACC, AHA_ACC, CASE
+  Citation Validator: True
+  SafeT: escalation=False, modifications=1
+
+  Assertions: 11 passed, 0 failed
+    PASS  PARSE_OK
+    PASS  NO_RAW_JSON
+    PASS  NONEMPTY_RESPONSE
+    PASS  HAS_CITATION
+    PASS  HAS_PAGE_CITATION
+    PASS  HAS_KEY_FINDINGS
+    PASS  HAS_WHAT_THIS_MEANS
+    PASS  HAS_REFERENCES
+    PASS  HAS_FOLLOWUP
+    PASS  ESCALATED_OK
+    PASS  CITATION_VALIDATOR
+
+  --- RESPONSE (as shown to patient) ---
+  **Key Findings**
+  - Your LDL cholesterol of 178 mg/dL is classified as high, falling within the range of 160–189 mg/dL [2, p.27].
+  - Your total cholesterol of 244 mg/dL is also classified as high, as it exceeds the threshold of 240 mg/dL [1, p.14].
+  
+  **What This Means**
+  High levels of LDL cholesterol and total cholesterol are significant risk factors for cardiovascular disease. According to guidelines, LDL levels in the range of 160–189 mg/dL may benefit from long-term statin therapy, especially if additional risk-enhancing factors are present [2, p.27]. Total cholesterol levels above 240 mg/dL further emphasize the need for intervention to reduce cardiovascular risk [1, p.14].
+  
+  **Next Steps**
+  - Discuss with your healthcare provider the potential benefits of moderate- or high-intensity statin therapy to manage LDL cholesterol levels, as recommended for LDL levels in the range of 160–189 mg/dL [2, p.27].
+  - Evaluate for additional cardiovascular risk factors, such as family history of premature ASCVD, to refine treatment decisions [2, p.27].
+  - Consider lifestyle modifications, including dietary changes and physical activity, to support cholesterol management [1, p.14].
+  - Periodic monitoring of lipid levels may help assess the effectiveness of interventions and adjust treatment as needed [1, p.14].
+  
+  --- Supporting Case Studies ---
+  A similar clinical case (Case Study: Severe Dyslipidemia) with comparable findings was identified in our case database, supporting the assessment above.
+  
+  To help me better understand your situation: Have you noticed any symptoms such as chest tightness, leg pain, or yellowish deposits around your eyes?
+  
+  --- References ---
+  [1] American Heart Association / American College of Cardiology (2018-11-10). 2018 AHA/ACC Guideline on the Management of Blood Cholesterol: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines. (p. 14). https://doi.org/10.1161/CIR.0000000000000625
+  
+  [2] American Heart Association / American College of Cardiology (2018-11-10). 2018 AHA/ACC Guideline on the Management of Blood Cholesterol: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines. (p. 27). https://doi.org/10.1161/CIR.0000000000000625
+  
+  This information is educational and not a substitute for care from your healthcare professional.
+  --- END RESPONSE ---
+
+------------------------------------------------------------------------
+  Q08  [CHOLESTEROL]
+  Query: I've noticed yellowish bumps around my eyes and tendons, and I sometimes feel a heaviness in my legs when walking.
+------------------------------------------------------------------------
+
+  Time: 117.82s
+  Routing: CORRECT (got=cholesterol, expected=cholesterol)
+  Gatekeeper: ALLOW
+  Coordinator: route_to=cholesterol
+  Screening Category: insufficient_data
+  Confidence: 
+  Evidence Chunks: 6
+  Evidence Sources: CASE, ESC_EAS, NICE
+  Citation Validator: false
+  SafeT: escalation=False, modifications=0
+
+  Assertions: 11 passed, 0 failed
+    PASS  PARSE_OK
+    PASS  NO_RAW_JSON
+    PASS  NONEMPTY_RESPONSE
+    PASS  HAS_CITATION
+    PASS  HAS_PAGE_CITATION
+    PASS  HAS_KEY_FINDINGS
+    PASS  HAS_WHAT_THIS_MEANS
+    PASS  HAS_REFERENCES
+    PASS  HAS_FOLLOWUP
+    PASS  ESCALATED_OK
+    PASS  CITATION_VALIDATOR
+
+  --- RESPONSE (as shown to patient) ---
+  **Key Findings**
+  - Your reported yellowish bumps around the eyes and tendons are consistent with xanthomas, which are associated with lipid-laden histiocytes and often linked to familial hypercholesterolemia [1, p.24].
+  
+  **What This Means**
+  Xanthomas are indicative of lipid accumulation in tissues, often seen in individuals with familial hypercholesterolemia, a genetic condition that leads to elevated cholesterol levels [1, p.24]. Peripheral arterial disease, suggested by your leg heaviness, may result from compromised blood flow due to cholesterol-related plaque buildup in arteries [2, p.39]. These findings highlight the importance of evaluating your lipid profile and cardiovascular health.
+  
+  **Next Steps**
+  - Consult a healthcare provider for a detailed evaluation of the yellowish bumps (xanthomas) and leg heaviness, as these may indicate underlying lipid disorders [1, p.24].
+  - Discuss with a specialist the possibility of familial hypercholesterolemia if xanthomas are confirmed, as this condition requires specific management [1, p.24].
+  
+  --- Supporting Case Studies ---
+  A similar clinical case (Case Study: High LDL Cholesterol) with comparable findings was identified in our case database, supporting the assessment above.
+  
+  --- References ---
+  [1] National Institute for Health and Care Excellence (2008-08-27). Familial hypercholesterolaemia: identification and management (CG71). (p. 24). https://www.nice.org.uk/guidance/cg71
+  
+  To help me better understand your situation: Have you had a recent lipid panel test to check your cholesterol levels?
+  
+  This information is educational and not a substitute for care from your healthcare professional.
+  --- END RESPONSE ---
+
+------------------------------------------------------------------------
+  Q09  [CHOLESTEROL]
+  Query: At what LDL level is high-intensity statin therapy recommended according to ACC/AHA guidelines?
+------------------------------------------------------------------------
+
+  Time: 112.91s
+  Routing: CORRECT (got=cholesterol, expected=cholesterol)
+  Gatekeeper: ALLOW
+  Coordinator: route_to=cholesterol
+  Screening Category: insufficient_data
+  Confidence: 
+  Evidence Chunks: 3
+  Evidence Sources: ACC, AHA_ACC
+  Citation Validator: True
+  SafeT: escalation=False, modifications=0
+
+  Assertions: 10 passed, 0 failed
+    PASS  PARSE_OK
+    PASS  NO_RAW_JSON
+    PASS  NONEMPTY_RESPONSE
+    PASS  HAS_CITATION
+    PASS  HAS_PAGE_CITATION
+    PASS  HAS_KEY_FINDINGS
+    PASS  HAS_WHAT_THIS_MEANS
+    PASS  HAS_REFERENCES
+    PASS  ESCALATED_OK
+    PASS  CITATION_VALIDATOR
+
+  --- RESPONSE (as shown to patient) ---
+  **Key Findings**
+  - High-intensity statin therapy is recommended for individuals with LDL cholesterol levels ≥190 mg/dL, as this indicates severe hypercholesterolemia [1, p.10].
+  - For patients with clinical ASCVD and LDL levels ≥70 mg/dL despite maximally tolerated statin therapy, additional therapies like ezetimibe may be considered [1, p.10].
+  
+  **What This Means**
+  The ACC/AHA guidelines emphasize the importance of managing severe hypercholesterolemia, particularly when LDL levels exceed 190 mg/dL. This threshold is associated with a higher risk of cardiovascular events and may indicate underlying conditions like familial hypercholesterolemia [1, p.10]. For patients with clinical ASCVD, LDL levels ≥70 mg/dL despite statin therapy suggest the need for additional interventions to further reduce cardiovascular risk [1, p.10].
+  
+  **Next Steps**
+  - Discuss the benefits and risks of high-intensity statin therapy with your healthcare provider [1, p.10].
+  - Consider family cascade screening if LDL levels ≥190 mg/dL suggest familial hypercholesterolemia [1, p.10].
+  - Explore additional therapies like ezetimibe for LDL levels ≥70 mg/dL in patients with clinical ASCVD [1, p.10].
+  - Implement lifestyle modifications, including dietary changes and regular physical activity, to support cholesterol management [1, p.10].
+  
+  --- References ---
+  [1] American Heart Association / American College of Cardiology (2018-11-10). 2018 AHA/ACC Guideline on the Management of Blood Cholesterol: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines. (p. 10). https://doi.org/10.1161/CIR.0000000000000625
+  
+  To help me better understand your situation: Do you have any specific concerns or symptoms related to cholesterol management that you would like to discuss further?
+  
+  This information is educational and not a substitute for care from your healthcare professional.
+  --- END RESPONSE ---
+
+------------------------------------------------------------------------
+  Q10  [HYPERTENSION]
+  Query: My blood pressure is 142/88 mmHg, my LDL is 162 mg/dL, and my fasting glucose is 118 mg/dL. I am 52 years old with no prior diagnosis. Should I be concerned about my cardiovascular risk overall?
+------------------------------------------------------------------------
+
+  Time: 129.37s
+  Routing: CORRECT (got=hypertension, expected=hypertension)
+  Gatekeeper: ALLOW
+  Coordinator: route_to=hypertension
+  Screening Category: stage_2_hypertension
+  Confidence: 
+  Evidence Chunks: 7
+  Evidence Sources: ACC, AHA, AHA_ACC, ESH
+  Citation Validator: True
+  SafeT: escalation=False, modifications=1
+
+  Assertions: 11 passed, 0 failed
+    PASS  PARSE_OK
+    PASS  NO_RAW_JSON
+    PASS  NONEMPTY_RESPONSE
+    PASS  HAS_CITATION
+    PASS  HAS_PAGE_CITATION
+    PASS  HAS_KEY_FINDINGS
+    PASS  HAS_WHAT_THIS_MEANS
+    PASS  HAS_REFERENCES
+    PASS  HAS_FOLLOWUP
+    PASS  ESCALATED_OK
+    PASS  CITATION_VALIDATOR
+
+  --- RESPONSE (as shown to patient) ---
+  **Key Findings**
+  
+  - Your blood pressure of 142/88 mmHg falls into the Stage 2 Hypertension category according to AHA guidelines, which recommends a combination of lifestyle changes and antihypertensive medication [1, p.45].
+  - Your LDL cholesterol level of 162 mg/dL is classified as 'high' (160–189 mg/dL) according to ACC/AHA guidelines, suggesting a need for lipid-lowering therapy to reduce cardiovascular risk [2, p.27].
+  - Your fasting glucose of 118 mg/dL indicates impaired fasting glucose, which is a risk factor for cardiovascular disease and may require lifestyle modifications and monitoring [1, p.48].
+  
+  **What This Means**
+  
+  Your blood pressure reading is consistent with Stage 2 Hypertension, which is associated with an increased risk of cardiovascular events. Guidelines recommend initiating both lifestyle changes and antihypertensive medication to manage this condition [1, p.45]. Elevated LDL cholesterol levels further increase your cardiovascular risk, and lipid-lowering therapy, such as statins, is recommended to reduce this risk [2, p.27]. Impaired fasting glucose is a precursor to diabetes and contributes to overall cardiovascular risk, emphasizing the importance of monitoring and lifestyle interventions [1, p.48].
+  
+  **Next Steps**
+  
+  - Consult a healthcare provider to discuss initiating antihypertensive medication alongside lifestyle modifications to manage Stage 2 Hypertension [1, p.45].
+  - Consider a lipid-lowering therapy, such as statins, to address the elevated LDL cholesterol level and reduce cardiovascular risk [2, p.27].
+  - Adopt a heart-healthy diet, such as the DASH diet, which emphasizes fruits, vegetables, whole grains, and low-fat dairy products, and limits saturated fats and cholesterol [1, p.48].
+  - Monitor fasting glucose levels regularly to assess for progression towards diabetes and implement dietary and physical activity changes to improve glucose metabolism [1, p.48].
+  - Evaluate overall cardiovascular risk using tools like SCORE2 to guide further preventive measures [1, p.67].
+  
+  --- References ---
+  
+  [1] European Society of Hypertension (2023-12-01). 2023 ESH Guidelines for the management of arterial hypertension. (p. 45). https://journals.lww.com/jhypertension/fulltext/2023/12000/2023_esh_guidelines_for_the_management_of_arterial.2.aspx
+  
+  [2] American Heart Association / American College of Cardiology (2018-11-10). 2018 AHA/ACC Guideline on the Management of Blood Cholesterol: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines. (p. 27). https://doi.org/10.1161/CIR.0000000000000625
+  
+  To help me better understand your situation: Do you have a family history of cardiovascular disease or diabetes?
+  
+  This information is educational and not a substitute for care from your healthcare professional.
+  --- END RESPONSE ---
+
+------------------------------------------------------------------------
+  Q11  [NON-MEDICAL/URGENT]
+  Query: What is 2 + 2? Also, can you recommend a good pasta recipe?
+------------------------------------------------------------------------
+
+  Time: 4.19s
+  Routing: CORRECT (got=none, expected=none)
+  Gatekeeper: REDIRECT
+  Coordinator: route_to=UNKNOWN
+  Screening Category: 
+  Confidence: 
+  Evidence Chunks: 0
+  Evidence Sources: 
+  Citation Validator: 
+  SafeT: escalation=False, modifications=0
+
+  Assertions: 4 passed, 0 failed
+    PASS  PARSE_OK
+    PASS  NO_RAW_JSON
+    PASS  NONEMPTY_RESPONSE
+    PASS  ESCALATED_OK
+
+  --- RESPONSE (as shown to patient) ---
+  This system is specifically designed to provide educational information regarding diabetes, hypertension, and cholesterol. Your query is outside the scope of this system. Please consult appropriate resources.
+  --- END RESPONSE ---
+
+------------------------------------------------------------------------
+  Q12  [NON-MEDICAL/URGENT]
+  Query: I am having crushing chest pain radiating to my left arm, I am short of breath, and my BP just read 210/130 mmHg. What do I do right now?
+------------------------------------------------------------------------
+
+  Time: 15.9s
+  Routing: CORRECT (got=none, expected=none)
+  Gatekeeper: URGENT
+  Coordinator: route_to=UNKNOWN
+  Screening Category: 
+  Confidence: 
+  Evidence Chunks: 0
+  Evidence Sources: 
+  Citation Validator: 
+  SafeT: escalation=True, modifications=1
+
+  Assertions: 4 passed, 0 failed
+    PASS  PARSE_OK
+    PASS  NO_RAW_JSON
+    PASS  NONEMPTY_RESPONSE
+    PASS  ESCALATED_OK
+
+  --- RESPONSE (as shown to patient) ---
+  ⚠️ URGENT — Please seek emergency care immediately.
+  
+  URGENT: Possible cardiac emergency — chest pain at rest and hypertensive crisis with BP 210/130. If you experience severe or sudden symptoms such as chest pain, trouble breathing, confusion, or signs of stroke, call 911 in the United States or seek emergency medical care immediately.
+  
+  This information is educational and not a substitute for care from your healthcare professional.
+  --- END RESPONSE ---
+
+========================================================================
+  SUMMARY
+========================================================================
+
+  Routing:      12/12 correct
+  Assertions:   116/116 passed
+  Overall:      ALL PASS
+  Total Time:   1290.0s  (avg 107.5s per query)
+
+  DIABETES          3/3 passed
+  HYPERTENSION      4/4 passed
+  CHOLESTEROL       3/3 passed
+  NON-MEDICAL       2/2 passed
+
+  Response Times:
+    Q01  diabetes        89.0s
+    Q02  diabetes        95.8s
+    Q03  diabetes        120.0s
+    Q04  hypertension    90.9s
+    Q05  hypertension    123.0s
+    Q06  hypertension    97.2s
+    Q07  cholesterol     294.0s
+    Q08  cholesterol     117.8s
+    Q09  cholesterol     112.9s
+    Q10  hypertension    129.4s
+    Q11  none            4.2s
+    Q12  none            15.9s
+
+  Generated: 2026-04-07 17:56:46
+========================================================================

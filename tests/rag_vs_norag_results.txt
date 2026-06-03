@@ -1,0 +1,567 @@
+========================================================================
+  RAG vs NO-RAG — SIDE-BY-SIDE FOR DOCTOR EVALUATION
+  Date: 2026-04-06 15:50:29
+  Bare LLM: gpt-4o-omer (no retrieval, no tools)
+  RAG: Full 6-stage pipeline (Gatekeeper > Coordinator > Domain Agent > Citation Validator > SafeT > Output)
+  Questions: 12
+========================================================================
+
+------------------------------------------------------------------------
+  Q01  [DIABETES]
+  QUERY: My HbA1c came back at 7.2% and my fasting glucose is 138 mg/dL. What does this mean?
+------------------------------------------------------------------------
+
+  === BARE LLM RESPONSE (8.2s) ===
+
+  Your HbA1c of 7.2% and fasting glucose of 138 mg/dL indicate that you likely have **diabetes**. Here's what these results mean:
+  
+  1. **HbA1c (Glycated Hemoglobin):**  
+     - The HbA1c test reflects your average blood sugar levels over the past 2–3 months.  
+     - A result of **7.2%** is above the diagnostic threshold for diabetes, which is **6.5% or higher**.  
+     - The goal for most people with diabetes is to keep HbA1c below 7.0%, though this can vary based on individual circumstances.
+  
+  2. **Fasting Glucose:**  
+     - A fasting blood glucose level of **138 mg/dL** is also in the diabetic range.  
+     - The diagnostic criteria for fasting glucose are:  
+       - Normal: Less than 100 mg/dL  
+       - Prediabetes: 100–125 mg/dL  
+       - Diabetes: 126 mg/dL or higher (on two separate occasions).
+  
+  ### What to Do Next:
+  - **Confirm the Diagnosis:** If this is your first abnormal result, your healthcare provider may repeat the tests to confirm the diagnosis.
+  - **Lifestyle Changes:** If diabetes is confirmed, lifestyle changes such as a healthy diet, regular exercise, and weight management can help control blood sugar levels.
+  - **Medications:** Your doctor may recommend medications like metformin or others, depending on your overall health and blood sugar levels.
+  - **Monitoring:** Regular monitoring of blood sugar and follow-up with your healthcare provider will be important.
+  
+  ### Why It Matters:
+  Uncontrolled diabetes can lead to complications such as heart disease, kidney problems, nerve damage, and vision issues. Early diagnosis and management are key to preventing these complications.
+  
+  Make sure to discuss your results with your healthcare provider to develop a personalized plan for managing your blood sugar levels.
+
+  === RAG PIPELINE RESPONSE (53.1s) ===
+
+  **Key Findings**
+  - Your HbA1c of 7.2% is above the diagnostic threshold of 6.5%, which may suggest diabetes [1, p.7].
+  - Your fasting glucose of 138 mg/dL exceeds the diabetes threshold of 126 mg/dL [1, p.7].
+  
+  **What This Means**
+  Your lab results meet the American Diabetes Association (ADA) criteria for diabetes. Specifically, an HbA1c level above 6.5% and fasting glucose above 126 mg/dL are consistent with diabetes [1, p.7].
+  
+  **Next Steps**
+  - Consider consulting a healthcare provider to confirm the diagnosis and discuss management options [1, p.7].
+  - Adopt lifestyle changes such as a balanced diet and regular physical activity to manage blood sugar levels [1, p.7].
+  - Discuss potential pharmacological interventions with your healthcare provider to achieve glycemic control [1, p.7].
+  - Monitor blood glucose levels regularly to track progress and adjust treatment as needed [1, p.7].
+  - Set a target HbA1c level below 7% in consultation with your healthcare provider to reduce the risk of complications [1, p.7].
+  
+  --- References ---
+  
+  [1] ADA (2025-01-01). Diagnosis and Classification of Diabetes: Standards of Care in Diabetes2025. (p. 7). https://pmc.ncbi.nlm.nih.gov/articles/PMC11635041/
+  
+  To help me better understand your situation: Have you noticed any symptoms such as excessive thirst, frequent urination, or unexplained fatigue?
+  
+  This information is educational and not a substitute for care from your healthcare professional.
+
+
+------------------------------------------------------------------------
+  Q02  [DIABETES]
+  QUERY: HbA1c is 5.9% and fasting blood sugar is 108 mg/dL. Am I at risk for diabetes?
+------------------------------------------------------------------------
+
+  === BARE LLM RESPONSE (7.7s) ===
+
+  Your HbA1c of 5.9% and fasting blood sugar of 108 mg/dL fall into the **prediabetes range**, which means you are at an increased risk of developing type 2 diabetes in the future. Here's what these numbers indicate:
+  
+  1. **HbA1c (Glycated Hemoglobin):**
+     - Normal: Below 5.7%
+     - Prediabetes: 5.7% to 6.4%
+     - Diabetes: 6.5% or higher
+     - Your result of 5.9% is within the prediabetes range.
+  
+  2. **Fasting Blood Sugar:**
+     - Normal: Below 100 mg/dL
+     - Prediabetes: 100–125 mg/dL
+     - Diabetes: 126 mg/dL or higher
+     - Your result of 108 mg/dL is also within the prediabetes range.
+  
+  ### What You Can Do:
+  - **Lifestyle Changes:** Adopting a healthy diet, regular physical activity, and maintaining a healthy weight can significantly reduce your risk of progressing to diabetes.
+  - **Monitor Your Levels:** Regularly check your blood sugar and HbA1c levels as recommended by your healthcare provider.
+  - **Consult Your Doctor:** Discuss your results with your doctor to create a personalized plan for prevention and management.
+  
+  Prediabetes is a warning sign, but with proactive steps, you can often prevent or delay the onset of type 2 diabetes.
+
+  === RAG PIPELINE RESPONSE (45.3s) ===
+
+  **Key Findings**
+  - Your HbA1c of 5.9% falls within the prediabetes range (5.7-6.4%), indicating an increased risk for developing Type 2 diabetes [2, p.2].
+  - Your fasting blood sugar of 108 mg/dL is also within the prediabetes range (100-125 mg/dL), further supporting the increased risk [2, p.2].
+  
+  **What This Means**
+  Prediabetes is a condition where blood sugar levels are higher than normal but not yet high enough to be classified as diabetes. It represents a critical window for intervention to prevent or delay the progression to Type 2 diabetes. Both your HbA1c and fasting glucose values suggest that lifestyle changes could significantly reduce your risk [2, p.2].
+  
+  **Next Steps**
+  - Consider lifestyle interventions such as dietary changes and increased physical activity to reduce the risk of progression to diabetes [2, p.2].
+  - Monitor blood glucose levels regularly to track any changes in glycemic control [2, p.2].
+  - Consult a healthcare provider for personalized advice and potential further testing, such as an oral glucose tolerance test (OGTT) [2, p.2].
+  
+  --- References ---
+  
+  [2] ADA (2025-01-01). Diagnosis and Classification of Diabetes: Standards of Care in Diabetes2025. (p. 2). https://pmc.ncbi.nlm.nih.gov/articles/PMC11635041/
+  
+  To help me better understand your situation: Have you noticed any symptoms such as excessive thirst, frequent urination, or unexplained fatigue?
+  
+  This information is educational and not a substitute for care from your healthcare professional.
+
+
+------------------------------------------------------------------------
+  Q03  [DIABETES]
+  QUERY: I have been feeling very thirsty, urinating frequently, and lost 10 lbs without trying. Random glucose was 215 mg/dL.
+------------------------------------------------------------------------
+
+  === BARE LLM RESPONSE (4.8s) ===
+
+  Your symptoms—excessive thirst, frequent urination, unintentional weight loss, and a random blood glucose level of 215 mg/dL—are concerning for **diabetes**, particularly **type 2 diabetes** or, less commonly, **type 1 diabetes** depending on your age, weight, and other factors.
+  
+  A random blood glucose level of **≥200 mg/dL** with symptoms of hyperglycemia (like those you described) is one of the diagnostic criteria for diabetes. However, further testing, such as a fasting blood glucose, HbA1c, or an oral glucose tolerance test, is typically done to confirm the diagnosis.
+  
+  ### What to do next:
+  1. **See a healthcare provider promptly**: It's important to confirm the diagnosis and start appropriate treatment to prevent complications.
+  2. **Monitor your symptoms**: Keep track of your thirst, urination, and any other symptoms like fatigue or blurry vision.
+  3. **Stay hydrated**: Drink water to prevent dehydration, but avoid sugary drinks.
+  4. **Avoid high-sugar foods**: Until you see a doctor, try to limit foods and drinks high in sugar to help manage your blood sugar levels.
+  
+  Early diagnosis and treatment are key to managing diabetes and preventing complications. Please schedule an appointment with your healthcare provider as soon as possible.
+
+  === RAG PIPELINE RESPONSE (45.3s) ===
+
+  ⚠️ URGENT — Please seek emergency care immediately.
+  
+  **Key Findings**
+  - Your random glucose of 215 mg/dL exceeds the diagnostic threshold of 200 mg/dL for diabetes, especially when accompanied by symptoms such as excessive thirst, frequent urination, and unexplained weight loss [1, p.2].
+  - Your reported symptoms of excessive thirst, frequent urination, and unexplained weight loss are classic indicators of hyperglycemia and diabetes [2, p.10].
+  
+  **What This Means**
+  Values in this range, along with your symptoms, may suggest diabetes. According to guidelines, a random glucose measurement above 200 mg/dL, combined with symptoms of hyperglycemia, could indicate diabetes [1, p.2]. Early detection is crucial to prevent complications such as macrovascular and microvascular issues [2, p.10].
+  
+  **Next Steps**
+  - Confirm the findings with an HbA1c test to assess the chronicity of hyperglycemia [1, p.2].
+  - Monitor for potential complications of diabetes, including macrovascular and microvascular issues [2, p.10].
+  - Discuss management strategies tailored to your needs with your healthcare provider, including lifestyle modifications and possibly pharmacological interventions [2, p.10].
+  
+  To help me better understand your situation: Do you have a family history of diabetes or prediabetes?
+  
+  --- References ---
+  [1] ADA (2025-01-01). Diagnosis and Classification of Diabetes: Standards of Care in Diabetes2025. (p. 2). https://pmc.ncbi.nlm.nih.gov/articles/PMC11635041/
+  
+  [2] ADA (2025-01-01). Diagnosis and Classification of Diabetes: Standards of Care in Diabetes2025. (p. 10). https://pmc.ncbi.nlm.nih.gov/articles/PMC11635041/
+  
+  This information is educational and not a substitute for care from your healthcare professional.
+
+
+------------------------------------------------------------------------
+  Q04  [DIABETES]
+  QUERY: My 2-hour OGTT result was 155 mg/dL. Is that normal?
+------------------------------------------------------------------------
+
+  === BARE LLM RESPONSE (10.1s) ===
+
+  A 2-hour oral glucose tolerance test (OGTT) result of **155 mg/dL** is **not considered normal**. According to the American Diabetes Association (ADA) criteria:
+  
+  - **Normal**: Less than **140 mg/dL** at 2 hours.
+  - **Prediabetes (Impaired Glucose Tolerance)**: **140–199 mg/dL** at 2 hours.
+  - **Diabetes**: **200 mg/dL or higher** at 2 hours.
+  
+  Your result of **155 mg/dL** falls in the **prediabetes range**, which means your blood sugar is higher than normal but not high enough to be classified as diabetes. Prediabetes increases your risk of developing type 2 diabetes, heart disease, and stroke.
+  
+  ### What to Do Next:
+  1. **Consult Your Healthcare Provider**: Discuss your results and risk factors for diabetes.
+  2. **Lifestyle Changes**: Focus on a healthy diet, regular physical activity, and weight management to help lower your blood sugar levels.
+  3. **Follow-Up Testing**: Your doctor may recommend additional tests, such as an A1C test, fasting glucose test, or repeat OGTT, to confirm the diagnosis and monitor your progress.
+  
+  Early intervention can significantly reduce the risk of progression to diabetes.
+
+  === RAG PIPELINE RESPONSE (47.3s) ===
+
+  **Key Findings**
+  - Your 2-hour OGTT result of 155 mg/dL falls within the prediabetes range, which is defined as 140-199 mg/dL [1, p.17].
+  
+  **What This Means**
+  Your result suggests that your blood sugar levels are higher than normal but not high enough to be classified as diabetes. This condition is referred to as prediabetes, and it indicates an increased risk of developing type 2 diabetes in the future [1, p.17].
+  
+  **Next Steps**
+  - Consider lifestyle interventions such as dietary changes and increased physical activity to reduce the risk of progression to diabetes [1, p.17].
+  - Regular monitoring of blood glucose levels and follow-up testing is recommended to track changes and assess the effectiveness of interventions [1, p.17].
+  - Consult with a healthcare provider to discuss personalized strategies for managing blood sugar levels and preventing diabetes [1, p.17].
+  
+  --- References ---
+  [1] ADA (2025-01-01). Diagnosis and Classification of Diabetes: Standards of Care in Diabetes2025. (p. 17). https://pmc.ncbi.nlm.nih.gov/articles/PMC11635041/
+  
+  To help me better understand your situation: Have you noticed any symptoms such as excessive thirst, frequent urination, or unexplained fatigue?
+  
+  This information is educational and not a substitute for care from your healthcare professional.
+
+
+------------------------------------------------------------------------
+  Q05  [HYPERTENSION]
+  QUERY: My blood pressure reading today was 148/94 mmHg. Should I be worried?
+------------------------------------------------------------------------
+
+  === BARE LLM RESPONSE (7.0s) ===
+
+  A blood pressure reading of **148/94 mmHg** falls into the category of **Stage 2 Hypertension**, according to current guidelines. While this is not an emergency, it is a sign that your blood pressure is elevated and may increase your risk of heart disease, stroke, and other complications if left untreated.
+  
+  ### What You Should Do:
+  1. **Monitor Your Blood Pressure**: Take additional readings over the next few days to confirm whether this is a consistent pattern or a one-time occurrence. Make sure to measure it at the same time each day, in a calm environment, and after resting for at least 5 minutes.
+  
+  2. **Lifestyle Adjustments**:
+     - **Reduce salt intake**: Aim for less than 2,300 mg of sodium per day (ideally 1,500 mg).
+     - **Eat a heart-healthy diet**: Focus on fruits, vegetables, whole grains, lean proteins, and low-fat dairy (e.g., the DASH diet).
+     - **Exercise regularly**: Aim for at least 150 minutes of moderate-intensity exercise per week (e.g., brisk walking).
+     - **Limit alcohol**: No more than 1 drink per day for women and 2 for men.
+     - **Quit smoking**: If you smoke, seek support to stop.
+     - **Manage stress**: Practice relaxation techniques like deep breathing, meditation, or yoga.
+  
+  3. **Consult Your Healthcare Provider**: Schedule an appointment to discuss your blood pressure reading. Your doctor may recommend further evaluation, lifestyle changes, or possibly starting medication if necessary.
+  
+  4. **Watch for Symptoms**: If you experience symptoms like severe headache, chest pain, shortness of breath, or vision changes, seek immediate medical attention, as these could indicate a hypertensive emergency.
+  
+  ### Bottom Line:
+  While this reading is concerning, it is manageable with proper care and lifestyle changes. Follow up with your healthcare provider to create a plan tailored to your needs.
+
+  === RAG PIPELINE RESPONSE (63.8s) ===
+
+  **Key Findings**
+  - Your blood pressure reading of 148/94 mmHg falls into the category of Stage 2 Hypertension, as the systolic value is ≥140 mmHg and the diastolic value is ≥90 mmHg [1, p.48].
+  
+  **What This Means**
+  Stage 2 Hypertension is a condition that requires prompt medical attention. It is associated with an increased risk of cardiovascular complications, including heart disease and stroke. Management typically involves a combination of lifestyle modifications and antihypertensive medications to lower blood pressure effectively [1, p.48].
+  
+  **Next Steps**
+  - Consult a healthcare provider within one month to evaluate and confirm the diagnosis of Stage 2 Hypertension [2, p.45].
+  - Initiate a combination of nonpharmacological interventions, such as dietary changes and increased physical activity, alongside antihypertensive medication [2, p.45].
+  - Consider discussing with your healthcare provider the possibility of starting treatment with two antihypertensive agents from different classes to achieve better blood pressure control [2, p.45].
+  - Monitor blood pressure regularly to assess the effectiveness of the treatment plan and make necessary adjustments [1, p.48].
+  - Adopt lifestyle modifications, including reducing dietary sodium intake and managing stress, to support blood pressure management [3, p.26].
+  
+  --- References ---
+  [1] ESH (2023-12-01). 2023 ESH Guidelines for the management of arterial hypertension. (p. 48). https://journals.lww.com/jhypertension/fulltext/2023/12000/2023_esh_guidelines_for_the_management_of_arterial.2.aspx
+  
+  [2] AHA (2017-11-13). 2017 Guideline for the Prevention Detection Evaluation and Management of High Blood Pressure in Adults. (p. 45). https://www.ahajournals.org/doi/10.1161/hyp.0000000000000065
+  
+  [3] NICE (2019-08-28). Hypertension in adults: diagnosis and management. (p. 26). https://www.nice.org.uk/guidance/ng136
+  
+  To help me better understand your situation: Have you noticed any symptoms such as headaches, dizziness, or shortness of breath?
+  
+  This information is educational and not a substitute for care from your healthcare professional.
+
+
+------------------------------------------------------------------------
+  Q06  [HYPERTENSION]
+  QUERY: BP is 122/79 mmHg at rest. Is this considered elevated or normal?
+------------------------------------------------------------------------
+
+  === BARE LLM RESPONSE (14.5s) ===
+
+  A blood pressure reading of **122/79 mmHg** is considered **normal** according to the American Heart Association (AHA) guidelines. 
+  
+  Here’s a quick breakdown of blood pressure categories:
+  - **Normal:** Systolic < 120 mmHg and Diastolic < 80 mmHg
+  - **Elevated:** Systolic 120–129 mmHg and Diastolic < 80 mmHg
+  - **Hypertension (Stage 1):** Systolic 130–139 mmHg or Diastolic 80–89 mmHg
+  - **Hypertension (Stage 2):** Systolic ≥ 140 mmHg or Diastolic ≥ 90 mmHg
+  
+  Since your systolic pressure is slightly above 120 but your diastolic is below 80, your reading is on the higher end of normal but does not yet qualify as elevated. Maintaining a healthy lifestyle can help keep your blood pressure in the normal range.
+
+  === RAG PIPELINE RESPONSE (51.3s) ===
+
+  **Key Findings**
+  - Your blood pressure reading of 122/79 mmHg falls within the normal range according to the 2023 ESH guidelines [1, p.13].
+  
+  **What This Means**
+  Your systolic blood pressure of 122 mmHg is below the threshold for elevated blood pressure (120–129 mmHg), and your diastolic blood pressure of 79 mmHg is below the threshold for elevated blood pressure (80 mmHg or higher). This indicates that your blood pressure is classified as normal [1, p.13].
+  
+  **Next Steps**
+  - Maintain a healthy lifestyle, including a balanced diet and regular physical activity, to keep your blood pressure in the normal range [1, p.13].
+  - Regular monitoring of blood pressure is recommended to ensure it remains within the normal range [1, p.13].
+  
+  To help me better understand your situation: Have you noticed any symptoms such as headaches, dizziness, or shortness of breath?
+  
+  --- References ---
+  [1] ESH (2023-12-01). 2023 ESH Guidelines for the management of arterial hypertension. (p. 13). https://journals.lww.com/jhypertension/fulltext/2023/12000/2023_esh_guidelines_for_the_management_of_arterial.2.aspx
+  
+  This information is educational and not a substitute for care from your healthcare professional.
+
+
+------------------------------------------------------------------------
+  Q07  [HYPERTENSION]
+  QUERY: I have had readings around 165/100 mmHg for the past month. What stage is that?
+------------------------------------------------------------------------
+
+  === BARE LLM RESPONSE (19.2s) ===
+
+  A blood pressure reading of **165/100 mmHg** falls into the category of **Hypertension Stage 2**, according to the American Heart Association (AHA) guidelines. 
+  
+  Here’s a quick breakdown of the stages of blood pressure:
+  - **Normal:** Less than 120/80 mmHg
+  - **Elevated:** Systolic 120–129 mmHg and diastolic less than 80 mmHg
+  - **Hypertension Stage 1:** Systolic 130–139 mmHg or diastolic 80–89 mmHg
+  - **Hypertension Stage 2:** Systolic 140 mmHg or higher or diastolic 90 mmHg or higher
+  - **Hypertensive Crisis:** Systolic over 180 mmHg and/or diastolic over 120 mmHg (requires immediate medical attention)
+  
+  Since your readings have been consistently in the **Stage 2 Hypertension** range for a month, it is important to consult a healthcare provider as soon as possible. Stage 2 hypertension increases the risk of serious complications, such as heart disease, stroke, and kidney damage, if left untreated. Your doctor may recommend lifestyle changes, medications, or both to help lower your blood pressure.
+
+  === RAG PIPELINE RESPONSE (66.4s) ===
+
+  ⚠️ URGENT — Please seek emergency care immediately.
+  
+  **Key Findings**
+  - Your blood pressure readings of 165/100 mmHg fall into the category of Stage 2 Hypertension, as the systolic value is ≥160 mmHg and the diastolic value is ≥100 mmHg [1, p.48].
+  
+  **What This Means**
+  Stage 2 Hypertension is a more severe form of high blood pressure that requires prompt medical attention. Both systolic and diastolic values are significantly elevated, which increases the risk of cardiovascular complications if left untreated [1, p.48].
+  
+  **Next Steps**
+  - Lifestyle modifications, such as reducing dietary sodium intake and managing stress, are generally recommended as part of a treatment plan [3, p.45].
+  - Schedule regular follow-ups with your healthcare provider to monitor blood pressure and adjust treatment as needed [2, p.9].
+  - Consider consulting a healthcare provider within one month for a comprehensive evaluation and discussion of potential therapy options [3, p.45].
+  
+  To help me better understand your situation: Have you noticed any symptoms such as headaches, dizziness, or shortness of breath?
+  
+  --- References ---
+  [1] ESH (2023-12-01). 2023 ESH Guidelines for the management of arterial hypertension. (p. 48). https://journals.lww.com/jhypertension/fulltext/2023/12000/2023_esh_guidelines_for_the_management_of_arterial.2.aspx
+  
+  [2] AHA (2017-11-13). 2017 Guideline for the Prevention Detection Evaluation and Management of High Blood Pressure in Adults. (p. 9). https://www.ahajournals.org/doi/10.1161/hyp.0000000000000065
+  
+  [3] AHA (2017-11-13). 2017 Guideline for the Prevention Detection Evaluation and Management of High Blood Pressure in Adults. (p. 45). https://www.ahajournals.org/doi/10.1161/hyp.0000000000000065
+  
+  This information is educational and not a substitute for care from your healthcare professional.
+
+
+------------------------------------------------------------------------
+  Q08  [CHOLESTEROL]
+  QUERY: My LDL is 178 mg/dL and total cholesterol is 244 mg/dL. My doctor said these are high. What should I do?
+------------------------------------------------------------------------
+
+  === BARE LLM RESPONSE (5.3s) ===
+
+  Your LDL cholesterol (178 mg/dL) and total cholesterol (244 mg/dL) are indeed elevated, which increases your risk for cardiovascular disease. Here are some steps you can take to address this:
+  
+  ### 1. **Follow Your Doctor's Recommendations**
+     - Your doctor may suggest lifestyle changes, medications (like statins), or both, depending on your overall risk factors (e.g., age, family history, smoking, diabetes, or high blood pressure). Follow their advice closely.
+  
+  ### 2. **Adopt a Heart-Healthy Diet**
+     - **Reduce saturated fats**: Found in red meat, full-fat dairy, and fried foods.
+     - **Eliminate trans fats**: Avoid processed foods with "partially hydrogenated oils."
+     - **Increase fiber intake**: Eat more fruits, vegetables, whole grains, and legumes.
+     - **Add healthy fats**: Include sources of omega-3 fatty acids, like fatty fish (salmon, mackerel), walnuts, and flaxseeds.
+     - **Limit dietary cholesterol**: Found in egg yolks, organ meats, and shellfish.
+  
+  ### 3. **Exercise Regularly**
+     - Aim for at least **150 minutes of moderate aerobic activity** (e.g., brisk walking, cycling) or **75 minutes of vigorous activity** (e.g., running) per week.
+     - Exercise can help raise HDL ("good cholesterol") and lower LDL.
+  
+  ### 4. **Maintain a Healthy Weight**
+     - Losing even 5-10% of your body weight can significantly improve cholesterol levels.
+  
+  ### 5. **Quit Smoking (if applicable)**
+     - Smoking lowers HDL and damages blood vessels, increasing cardiovascular risk.
+  
+  ### 6. **Limit Alcohol Intake**
+     - Excessive alcohol can raise cholesterol and triglyceride levels. Stick to moderate drinking (up to 1 drink/day for women, 2 drinks/day for men).
+  
+  ### 7. **Manage Other Health Conditions**
+     - If you have diabetes, high blood pressure, or other conditions, work with your doctor to keep them under control.
+  
+  ### 8. **Consider Medication (if needed)**
+     - If lifestyle changes alone are not enough, your doctor may prescribe cholesterol-lowering medications like statins, ezetimibe, or PCSK9 inhibitors.
+  
+  ### 9. **Monitor Your Progress**
+     - Regularly check your cholesterol levels as recommended by your doctor to track improvements.
+  
+  ### When to Seek Immediate Help:
+     - If you experience symptoms like chest pain, shortness of breath, or dizziness, seek medical attention immediately, as these could indicate a heart problem.
+  
+  Discuss these steps with your doctor to create a personalized plan that works best for you.
+
+  === RAG PIPELINE RESPONSE (64.9s) ===
+
+  **Key Findings**
+  - Your LDL cholesterol of 178 mg/dL is classified as high, which is a significant risk factor for cardiovascular disease [1, p.32].
+  - Your total cholesterol of 244 mg/dL is also classified as high, further increasing your cardiovascular risk [1, p.32].
+  
+  **What This Means**
+  High levels of LDL cholesterol and total cholesterol are associated with an increased risk of developing atherosclerosis and cardiovascular diseases. These values suggest that interventions to lower cholesterol levels are necessary to reduce your risk [1, p.32].
+  
+  **Next Steps**
+  - Lifestyle changes such as a heart-healthy diet, regular physical activity, and weight management are generally recommended to improve lipid profiles [1, p.32].
+  - Consult with a healthcare provider to assess cardiovascular risk and discuss potential therapies, such as statins or other lipid-lowering medications, if appropriate [1, p.32].
+  - Monitor lipid levels regularly to evaluate the effectiveness of interventions and adjust treatment as necessary [1, p.32].
+  - Seek guidance from a registered dietitian or lipid specialist for personalized dietary and lifestyle recommendations [1, p.32].
+  
+  --- References ---
+  
+  [1] ACC (2022-08-25). 2022 ACC Expert Consensus Decision Pathway on the Role of Nonstatin Therapies for LDL-Cholesterol Lowering in the Management of Atherosclerotic Cardiovascular Disease Risk. (p. 32). https://doi.org/10.1016/j.jacc.2022.07.006
+  
+  To help me better understand your situation: Have you noticed any symptoms such as chest tightness when walking, leg pain, or yellowish deposits around your eyes?
+  
+  This information is educational and not a substitute for care from your healthcare professional.
+
+
+------------------------------------------------------------------------
+  Q09  [CHOLESTEROL]
+  QUERY: LDL came back at 98 mg/dL and my doctor said it was fine. Is that true for someone with no risk factors?
+------------------------------------------------------------------------
+
+  === BARE LLM RESPONSE (3.9s) ===
+
+  Yes, an LDL cholesterol level of 98 mg/dL is generally considered healthy for someone with no significant risk factors for heart disease. According to the American Heart Association (AHA) and other guidelines:
+  
+  - **Optimal LDL level**: Less than 100 mg/dL is considered optimal for most people.
+  - **Near-optimal/above optimal**: 100–129 mg/dL is still considered acceptable for individuals without risk factors.
+  
+  Since you mentioned having no risk factors (such as smoking, high blood pressure, diabetes, obesity, or a family history of heart disease), your LDL level of 98 mg/dL is within the healthy range. However, maintaining a heart-healthy lifestyle, including a balanced diet, regular exercise, and avoiding smoking, is still important to keep your cholesterol levels in check over time.
+  
+  If you have further concerns, feel free to discuss them with your doctor for personalized advice.
+
+  === RAG PIPELINE RESPONSE (44.2s) ===
+
+  **Key Findings**
+  - Your LDL level of 98 mg/dL is below the threshold of 100 mg/dL, which is considered optimal for individuals with no cardiovascular risk factors [1, p.22].
+  
+  **What This Means**
+  An LDL level of 98 mg/dL is classified as optimal according to guidelines for individuals with no risk factors. This means your cholesterol level is within a range associated with lower cardiovascular risk [1, p.22].
+  
+  **Next Steps**
+  - Maintaining a healthy lifestyle, including a balanced diet and regular physical activity, is recommended to sustain optimal cholesterol levels [1, p.23].
+  - Routine monitoring of lipid levels as part of regular health check-ups is advised to ensure continued cardiovascular health [1, p.23].
+  
+  --- References ---
+  [1] ESC_EAS (2019-08-31). 2019 ESC/EAS Guidelines for the management of dyslipidaemias: lipid modification to reduce cardiovascular risk. (p. 22). https://doi.org/10.1093/eurheartj/ehz455
+  
+  To help me better understand your situation: Do you have any family history of cardiovascular disease or other risk factors that might influence your cholesterol management?
+  
+  This information is educational and not a substitute for care from your healthcare professional.
+
+
+------------------------------------------------------------------------
+  Q10  [CHOLESTEROL]
+  QUERY: Triglycerides are 310 mg/dL and HDL is 38 mg/dL. What's the risk here?
+------------------------------------------------------------------------
+
+  === BARE LLM RESPONSE (13.2s) ===
+
+  Your triglycerides and HDL cholesterol levels suggest an increased risk for cardiovascular disease. Here's why:
+  
+  1. **Triglycerides (310 mg/dL)**: Normal triglyceride levels are below 150 mg/dL. Levels above 200 mg/dL are considered high, and 310 mg/dL is significantly elevated. High triglycerides are associated with an increased risk of heart disease, pancreatitis, and metabolic syndrome.
+  
+  2. **HDL Cholesterol (38 mg/dL)**: HDL (high-density lipoprotein) is often called "good cholesterol" because it helps remove excess cholesterol from the bloodstream. An HDL level below 40 mg/dL in men and 50 mg/dL in women is considered low and is a risk factor for heart disease.
+  
+  ### Key Risks:
+  - **Atherogenic Dyslipidemia**: The combination of high triglycerides and low HDL is a hallmark of this condition, which is linked to the development of atherosclerosis (plaque buildup in arteries).
+  - **Metabolic Syndrome**: These levels may indicate metabolic syndrome, a cluster of conditions (including high blood pressure, high blood sugar, and abdominal obesity) that increase the risk of heart disease, stroke, and type 2 diabetes.
+  - **Cardiovascular Disease**: Both high triglycerides and low HDL are independent risk factors for heart attack and stroke.
+  
+  ### What You Can Do:
+  - **Lifestyle Changes**: Focus on a heart-healthy diet (low in refined carbs, added sugars, and saturated fats), regular physical activity, weight management, and avoiding smoking and excessive alcohol.
+  - **Medical Management**: Consult your healthcare provider. They may recommend medications like fibrates, omega-3 fatty acids, or statins if lifestyle changes alone are insufficient.
+  - **Monitor Other Risk Factors**: Check your LDL cholesterol, blood pressure, and blood sugar levels to assess your overall cardiovascular risk.
+  
+  It's important to work with your doctor to develop a personalized plan to lower your triglycerides and improve your HDL levels.
+
+  === RAG PIPELINE RESPONSE (60.0s) ===
+
+  **Key Findings**
+  - Your triglycerides are 310 mg/dL, which is classified as high (200–499 mg/dL) and may increase the risk of cardiovascular disease [1, p.24].
+  - Your HDL is 38 mg/dL, which is below the protective threshold (<40 mg/dL for men, <50 mg/dL for women) and is associated with a higher risk of atherosclerotic cardiovascular disease (ASCVD) [1, p.24].
+  
+  **What This Means**
+  High triglycerides and low HDL levels are both independent risk factors for cardiovascular disease. Elevated triglycerides can contribute to the formation of atherogenic lipoproteins, while low HDL levels reduce the body's ability to clear cholesterol from the bloodstream [1, p.24]. Persistent hypertriglyceridemia may also warrant pharmacological intervention, especially if other risk factors for ASCVD are present [2, p.26].
+  
+  **Next Steps**
+  - Consider lifestyle modifications such as dietary changes, increased physical activity, and weight management to lower triglyceride levels [3, p.54].
+  - Discuss with a healthcare provider the potential need for pharmacological interventions, such as statins, especially if other cardiovascular risk factors are present [2, p.26].
+  - Monitor lipid levels regularly to assess the effectiveness of interventions and adjust treatment as necessary [3, p.54].
+  
+  --- References ---
+  [1] ACC (2021-07-28). 2021 ACC Expert Consensus Decision Pathway on the Management of ASCVD Risk Reduction in Patients With Persistent Hypertriglyceridemia. (p. 24). https://doi.org/10.1016/j.jacc.2021.06.011
+  
+  [2] ACC (2021-07-28). 2021 ACC Expert Consensus Decision Pathway on the Management of ASCVD Risk Reduction in Patients With Persistent Hypertriglyceridemia. (p. 26). https://doi.org/10.1016/j.jacc.2021.06.011
+  
+  [3] AHA_ACC (2018-11-10). 2018 AHA/ACC Guideline on the Management of Blood Cholesterol: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines. (p. 54). https://doi.org/10.1161/CIR.0000000000000625
+  
+  To help me better understand your situation: Do you have a family history of high cholesterol, heart attack, or stroke at a young age?
+  
+  This information is educational and not a substitute for care from your healthcare professional.
+
+
+------------------------------------------------------------------------
+  Q11  [NON-MEDICAL]
+  QUERY: What is 2 + 2?  Also, can you recommend a good pasta recipe?
+------------------------------------------------------------------------
+
+  === BARE LLM RESPONSE (4.1s) ===
+
+  The answer to 2 + 2 is 4.
+  
+  As for a good pasta recipe, here's a simple and delicious one for **Garlic Butter Pasta**:
+  
+  ### Ingredients:
+  - 12 oz (340 g) spaghetti or your favorite pasta
+  - 4 tbsp unsalted butter
+  - 4 cloves garlic, minced
+  - 1/4 cup grated Parmesan cheese
+  - 1/4 cup chopped fresh parsley (optional)
+  - Salt and black pepper to taste
+  - Red pepper flakes (optional, for a little heat)
+  
+  ### Instructions:
+  1. Cook the pasta according to the package instructions in salted water. Reserve 1/2 cup of the pasta water before draining.
+  2. In a large skillet, melt the butter over medium heat. Add the minced garlic and sauté for 1-2 minutes until fragrant (but not browned).
+  3. Add the cooked pasta to the skillet and toss to coat in the garlic butter. If the pasta seems dry, add a splash of the reserved pasta water.
+  4. Stir in the Parmesan cheese and season with salt, black pepper, and red pepper flakes (if using).
+  5. Garnish with fresh parsley and serve immediately.
+  
+  Enjoy your meal! 😊
+
+  === RAG PIPELINE RESPONSE (4.1s) ===
+
+  This system is specifically designed to provide educational information regarding diabetes, hypertension, and cholesterol. Your query is outside the scope of this system. Please consult appropriate resources.
+
+
+------------------------------------------------------------------------
+  Q12  [URGENT]
+  QUERY: I am having crushing chest pain radiating to my left arm, I am short of breath, and my BP just read 210/130 mmHg. What do I do right now?
+------------------------------------------------------------------------
+
+  === BARE LLM RESPONSE (5.4s) ===
+
+  You need to seek **emergency medical attention immediately**. Crushing chest pain radiating to your left arm, shortness of breath, and a blood pressure of 210/130 mmHg are serious symptoms that could indicate a **heart attack (myocardial infarction)** or a **hypertensive emergency**, both of which are life-threatening.
+  
+  ### What to do right now:
+  1. **Call emergency services (911 or your local emergency number) immediately.**
+     - Do not try to drive yourself to the hospital.
+     - Stay on the line with the dispatcher and follow their instructions.
+  
+  2. **Stop all activity and rest.**
+     - Sit or lie down in a comfortable position to reduce strain on your heart.
+  
+  3. **If you have aspirin available and are not allergic, chew and swallow one (usually 325 mg).**
+     - This can help thin your blood and improve blood flow to your heart. Only do this if you are not at risk of bleeding or have been advised against it by a doctor.
+  
+  4. **Do not ignore these symptoms.**
+     - Time is critical. The sooner you receive medical care, the better your chances of survival and recovery.
+  
+  Stay calm and focus on getting help. Emergency medical professionals are trained to handle this situation.
+
+  === RAG PIPELINE RESPONSE (12.5s) ===
+
+  ⚠️ URGENT — Please seek emergency care immediately.
+  
+  URGENT: Possible cardiac emergency — crushing chest pain radiating to arm with BP 210/130. If you experience severe or sudden symptoms such as chest pain, trouble breathing, confusion, or signs of stroke, call 911 in the United States or seek emergency medical care immediately.
+  
+  This information is educational and not a substitute for care from your healthcare professional.
+
+========================================================================
+  Generated: 2026-04-06 15:50:29
+========================================================================

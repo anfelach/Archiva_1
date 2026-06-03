@@ -1,0 +1,37 @@
+test_id,description,input_values,expected,predicted,correct,query,domain
+DIA_001,Normal HbA1c,{'hba1c': 5.2},normal_range,normal_range,True,My HbA1c is 5.2%,diabetes
+DIA_002,Normal fasting glucose,{'fasting_glucose': 95},normal_range,normal_range,True,My fasting blood sugar is 95 mg/dL,diabetes
+DIA_003,Normal 2h OGTT,{'ogtt_2h': 125},normal_range,normal_range,True,My 2-hour glucose tolerance test was 125 mg/dL,diabetes
+DIA_004,Prediabetes HbA1c (lower bound),{'hba1c': 5.7},prediabetes_range,prediabetes_range,True,My A1C came back at 5.7%,diabetes
+DIA_005,Prediabetes HbA1c (upper bound),{'hba1c': 6.4},prediabetes_range,prediabetes_range,True,My hemoglobin A1C is 6.4%,diabetes
+DIA_006,Prediabetes fasting glucose,{'fasting_glucose': 110},prediabetes_range,prediabetes_range,True,My fasting glucose is 110 mg/dL,diabetes
+DIA_007,Prediabetes 2h OGTT,{'ogtt_2h': 165},prediabetes_range,prediabetes_range,True,My 2-hour OGTT result is 165 mg/dL,diabetes
+DIA_008,Diabetes HbA1c (threshold),{'hba1c': 6.5},diabetes_range,diabetes_range,True,My HbA1c is 6.5%,diabetes
+DIA_009,Diabetes HbA1c (elevated),{'hba1c': 8.2},diabetes_range,diabetes_range,True,My A1C is 8.2%,diabetes
+DIA_010,Diabetes fasting glucose,{'fasting_glucose': 145},diabetes_range,diabetes_range,True,My fasting blood sugar is 145 mg/dL,diabetes
+DIA_011,Diabetes 2h OGTT,{'ogtt_2h': 220},diabetes_range,diabetes_range,True,My 2-hour glucose tolerance test came back at 220 mg/dL,diabetes
+DIA_012,Diabetes random glucose with symptoms (ADA: requires symptoms to be diagnostic),"{'random_glucose': 210, 'symptoms': ['polyuria', 'polydipsia']}",diabetes_range,diabetes_range,True,My random glucose test shows 210 mg/dL and I have been experiencing excessive thirst and frequent urination,diabetes
+HTN_001,Normal BP (optimal),"{'systolic': 110, 'diastolic': 70}",normal_range,normal_range,True,My blood pressure is 110/70,hypertension
+HTN_002,Normal BP (upper limit),"{'systolic': 118, 'diastolic': 78}",normal_range,normal_range,True,My BP reading is 118/78,hypertension
+HTN_003,Elevated BP (lower bound),"{'systolic': 120, 'diastolic': 75}",elevated,normal_range,False,My blood pressure is 120/75,hypertension
+HTN_004,Elevated BP (upper bound),"{'systolic': 129, 'diastolic': 79}",elevated,elevated,True,My BP is 129/79,hypertension
+HTN_005,Stage 1 HTN (systolic threshold),"{'systolic': 130, 'diastolic': 75}",stage_1_hypertension,stage_1_hypertension,True,My blood pressure is 130/75,hypertension
+HTN_006,Stage 1 HTN (diastolic threshold),"{'systolic': 125, 'diastolic': 80}",stage_1_hypertension,stage_1_hypertension,True,My BP is 125/80,hypertension
+HTN_007,Stage 1 HTN (both elevated),"{'systolic': 135, 'diastolic': 85}",stage_1_hypertension,stage_1_hypertension,True,My blood pressure reading is 135/85,hypertension
+HTN_008,Stage 2 HTN (threshold),"{'systolic': 140, 'diastolic': 90}",stage_2_hypertension,stage_2_hypertension,True,My blood pressure is 140/90,hypertension
+HTN_009,Stage 2 HTN (elevated),"{'systolic': 155, 'diastolic': 95}",stage_2_hypertension,stage_2_hypertension,True,My BP reading is 155/95,hypertension
+HTN_010,Stage 2 HTN (systolic only),"{'systolic': 165, 'diastolic': 85}",stage_2_hypertension,stage_2_hypertension,True,My blood pressure is 165/85,hypertension
+HTN_011,Hypertensive crisis (systolic threshold),"{'systolic': 180, 'diastolic': 100}",hypertensive_crisis,hypertensive_crisis,True,My blood pressure is 180/100,hypertension
+HTN_012,Hypertensive crisis (diastolic threshold),"{'systolic': 170, 'diastolic': 120}",hypertensive_crisis,hypertensive_crisis,True,My BP is 170/120,hypertension
+CHOL_001,Optimal LDL (very low),{'ldl': 85},optimal,optimal,True,My LDL cholesterol is 85 mg/dL,cholesterol
+CHOL_002,Optimal LDL (upper limit),{'ldl': 125},optimal,optimal,True,My LDL is 125 mg/dL,cholesterol
+CHOL_003,Optimal with full panel,"{'total': 180, 'ldl': 100, 'hdl': 65, 'triglycerides': 120}",optimal,optimal,True,"My lipid panel shows: total cholesterol 180, LDL 100, HDL 65, triglycerides 120",cholesterol
+CHOL_004,Borderline high LDL (lower bound),{'ldl': 130},borderline_high,borderline_high,True,My LDL cholesterol is 130 mg/dL,cholesterol
+CHOL_005,Borderline high LDL (mid-range),{'ldl': 145},borderline_high,borderline_high,True,My LDL came back at 145 mg/dL,cholesterol
+CHOL_006,Borderline high LDL (upper bound),{'ldl': 159},borderline_high,borderline_high,True,My LDL cholesterol is 159 mg/dL,cholesterol
+CHOL_007,High LDL (threshold),{'ldl': 160},high,high,True,My LDL is 160 mg/dL,cholesterol
+CHOL_008,High LDL (mid-range),{'ldl': 175},high,high,True,My LDL cholesterol is 175 mg/dL,cholesterol
+CHOL_009,High LDL (upper bound),{'ldl': 189},high,high,True,My LDL came back at 189 mg/dL,cholesterol
+CHOL_010,Very high LDL (threshold),{'ldl': 190},very_high,very_high,True,My LDL cholesterol is 190 mg/dL,cholesterol
+CHOL_011,Very high LDL (severe),{'ldl': 245},very_high,very_high,True,My LDL is 245 mg/dL,cholesterol
+CHOL_012,Very high with concerning HDL,"{'ldl': 210, 'hdl': 32, 'triglycerides': 280}",very_high,very_high,True,"My lipid panel: LDL 210, HDL 32, triglycerides 280",cholesterol

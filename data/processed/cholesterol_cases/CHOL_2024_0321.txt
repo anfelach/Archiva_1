@@ -1,0 +1,23 @@
+Case ID: CHOL_2024_0321
+Category: High LDL Cholesterol
+
+Clinical Presentation:
+A 53-year-old female patient presented for cardiovascular risk assessment. The patient has no significant personal or family history of cardiovascular disease. 
+
+Lifestyle Assessment:
+The patient maintains moderate regular physical activity and has never smoked. 
+
+Physical Examination:
+Physical examination revealed a BMI of 36.10 kg/m² (obese), blood pressure 104/70 mmHg (normal). 
+
+Laboratory Findings:
+Lipid panel showed total cholesterol 280 mg/dL (high), LDL cholesterol 187 mg/dL (high), HDL cholesterol 63 mg/dL (high (cardioprotective)). Fasting blood glucose was nan mg/dL. 
+
+Cardiovascular Risk Assessment:
+Cardiovascular risk assessment yielded a risk score of 20.02, categorized as HIGH risk per ACC/AHA guidelines. 
+
+Assessment:
+Lipid profile is currently within acceptable ranges. Continued lifestyle optimization recommended. 
+
+Clinical Significance:
+Weight reduction of 5-10% can improve lipid profiles, with increases in HDL and decreases in triglycerides and LDL cholesterol.

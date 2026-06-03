@@ -1,0 +1,31 @@
+stage,domain,question_id,question,context_precision,context_recall,faithfulness,answer_relevancy
+2,diabetes,DIA_S1_Q01,What HbA1c level confirms a diabetes diagnosis per ADA 2025 guidelines?,,,0.75,0.9824617860331175
+2,diabetes,DIA_S1_Q02,What fasting plasma glucose level confirms diabetes on two separate occasions?,,,1.0,0.8227533971455935
+2,diabetes,DIA_S1_Q03,What 2-hour plasma glucose threshold during an OGTT confirms a diabetes diagnosis per ADA?,,,0.3333333333333333,0.8714575018195571
+2,diabetes,DIA_S1_Q04,What is the recommended first-line pharmacological therapy for type 2 diabetes when lifestyle modification alone is insufficient per ADA?,,,0.0,0.9596531154107311
+2,diabetes,DIA_S1_Q05,What lifestyle interventions does ADA recommend for patients with prediabetes?,,,1.0,0.8790250319053076
+2,diabetes,DIA_S1_Q06,What HbA1c target is recommended for most non-pregnant adults with type 2 diabetes?,,,0.8,0.7969180581872558
+2,diabetes,DIA_S1_Q07,How frequently should HbA1c be tested in patients with well-controlled type 2 diabetes?,,,1.0,0.7779529829628644
+2,diabetes,DIA_S1_Q08,What does ADA recommend as the preferred monitoring method over SMBG for most insulin-treated patients?,,,1.0,0.6823072383001332
+2,diabetes,DIA_S1_Q09,What minimum percentage of body weight loss does ADA recommend for overweight adults with type 2 diabetes?,,,1.0,0.6826057921927458
+2,diabetes,DIA_S1_Q10,What is the ADA recommended HbA1c target for most non-pregnant adults with type 2 diabetes to reduce microvascular complication risk?,,,1.0,0.8111794061189938
+2,hypertension,HTN_S1_Q11,What blood pressure reading defines Stage 1 hypertension per AHA 2017 guidelines?,,,1.0,0.7487730101043549
+2,hypertension,HTN_S1_Q12,What systolic blood pressure value defines Stage 2 hypertension per AHA 2017 guidelines?,,,0.6666666666666666,0.7226824867772176
+2,hypertension,HTN_S1_Q13,What systolic blood pressure level defines a hypertensive crisis per ESH guidelines?,,,0.0,0.8431651704781955
+2,hypertension,HTN_S1_Q14,What medication classes are recommended as first-line treatment for Stage 2 hypertension?,,,0.0,0.7862722603689335
+2,hypertension,HTN_S1_Q15,What named dietary pattern do AHA guidelines recommend for reducing blood pressure?,,,0.6666666666666666,0.8448831192398277
+2,hypertension,HTN_S1_Q16,What blood pressure target is recommended for patients with hypertension and diabetes?,,,0.0,0.8316284047953874
+2,hypertension,HTN_S1_Q17,How soon should blood pressure be re-evaluated after initiating antihypertensive medication per AHA guidelines?,,,0.0,0.9714351387258392
+2,hypertension,HTN_S1_Q18,What is the recommended method for confirming a hypertension diagnosis per ESH 2023?,,,0.5,0.7832721325751795
+2,hypertension,HTN_S1_Q19,What does ESH 2023 classify as Stage 1 uncomplicated hypertension in terms of organ damage?,,,1.0,0.6177781795456224
+2,hypertension,HTN_S1_Q20,What blood pressure level is associated with significantly increased stroke risk?,,,0.0,0.5978889936253391
+2,cholesterol,CHOL_S1_Q21,What LDL-C level is classified as very high per ACC/AHA 2018 guidelines?,,,0.0,0.9583549483069395
+2,cholesterol,CHOL_S1_Q22,What LDL-C level is classified as optimal per ACC/AHA guidelines?,,,0.0,0.885848024332542
+2,cholesterol,CHOL_S1_Q23,What LDL-C level triggers immediate high-intensity statin therapy regardless of 10-year ASCVD risk per ACC/AHA?,,,0.75,0.5638052358356092
+2,cholesterol,CHOL_S1_Q24,What LDL-C target is recommended for very high cardiovascular risk patients per ESC/EAS?,,,1.0,0.8375971118421752
+2,cholesterol,CHOL_S1_Q25,When is ezetimibe recommended as add-on therapy to statin treatment?,,,0.6666666666666666,0.7019391248627662
+2,cholesterol,CHOL_S1_Q26,What statin intensity is recommended for patients with atherosclerotic cardiovascular disease?,,,0.75,0.6772292732699801
+2,cholesterol,CHOL_S1_Q27,How frequently should lipid panels be monitored in patients on statin therapy?,,,1.0,0.7442538193693219
+2,cholesterol,CHOL_S1_Q28,What HDL-C threshold in mmol/L is classified as low risk per ESC/EAS 2019 lipid guidelines?,,,0.0,0.6702386759993368
+2,cholesterol,CHOL_S1_Q29,What LDL-C target is recommended for high cardiovascular risk patients per ESC/EAS 2019?,,,1.0,0.8369998707934118
+2,cholesterol,CHOL_S1_Q30,What LDL-C target is recommended for secondary prevention after a cardiovascular event?,,,1.0,0.7014317310682586

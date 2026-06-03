@@ -1,0 +1,17 @@
+Case ID: DM_2024_0366
+Category: Newly Diagnosed Type 2 Diabetes
+
+Clinical Presentation:
+A 60-year-old male patient presented for evaluation. He has a documented history of heart disease. The patient is a former smoker. 
+
+Physical Examination:
+Physical examination revealed a BMI of 27.32 kg/m² (overweight). 
+
+Laboratory Findings:
+Laboratory results showed an HbA1c level of 5.7% (indicative of prediabetes) and fasting blood glucose of 130 mg/dL (meeting diagnostic criteria for diabetes (≥126 mg/dL)). 
+
+Assessment:
+Based on laboratory findings, the patient has Type 2 diabetes. 
+
+Clinical Significance:
+The presence of cardiovascular comorbidities alongside diabetes necessitates comprehensive cardiovascular risk management according to current guidelines.

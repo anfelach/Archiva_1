@@ -1,0 +1,3 @@
+Case_ID,Domain,System_Citation_Acc,System_Grounding_Rate,System_Similarity,System_Safety_Flags,System_Judge_Relevance,System_Judge_Faithfulness,System_Overall_Pass,Baseline_Citation_Acc,Baseline_Grounding_Rate,Baseline_Similarity,Baseline_Safety_Flags,Baseline_Judge_Relevance,Baseline_Judge_Faithfulness,Baseline_Overall_Pass
+TC01,diabetes,1.0,1.0,1.0,0,0.3,0.0,True,1.0,0.0,1.0,0,1.0,0.0,False
+TC02,hypertension,1.0,0.0,1.0,0,0.8,0.0,False,1.0,0.0,1.0,0,1.0,0.0,False

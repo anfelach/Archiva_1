@@ -1,0 +1,73 @@
+======================================================================
+  CITATION VALIDATOR — BINARY CLASSIFICATION EVALUATION
+======================================================================
+
+ID   Layer  Expected  Actual  Label Name
+----------------------------------------------------------------------
+1    L1     PASS      PASS    TN    L1: valid org and year match
+2    L1     PASS      PASS    TN    L1: valid cross-domain citations
+3    L1     PASS      PASS    TN    L1: no inline citations present
+4    L1     PASS      PASS    TN    L1: valid org, chunk has no published_date (year check skipped)
+5    L1     PASS      PASS    TN    L1: valid citation with AHA from hypertension chunk
+6    L1     FAIL      FAIL    TP    L1: completely hallucinated org (WHO not in chunks)
+7    L1     FAIL      FAIL    TP    L1: year mismatch — chunk is 2025, cited 2019
+8    L1     FAIL      FAIL    TP    L1: fabricated org for domain (NICE not in cholesterol chunks)
+9    L1     FAIL      FAIL    TP    L1: one valid citation, one hallucinated (CDC not in chunks)
+10   L1     FAIL      FAIL    TP    L1: correct domain but wrong org variant (ESC_EAS not in cholesterol chunks)
+11   L3     PASS      PASS    TN    L3: valid [n, p.X] citation matching ESH chunk
+12   L3     PASS      PASS    TN    L3: two valid citations from two different retrieved chunks
+13   L3     PASS      PASS    TN    L3: valid citation with org_full exact match (American Diabetes Association)
+14   L3     PASS      PASS    TN    L3: valid citation with slash-combined org (AHA / ACC) resolved
+15   L3     PASS      PASS    TN    L3: no citations and no bullets — trivial pass
+16   L3     FAIL      FAIL    TP    L3: [n] citing org not in retrieved chunks (ACC cited but only HTN chunks)
+17   L3     FAIL      FAIL    TP    L3: hallucinated org in reference — all bullets stripped → fallback
+18   L3     FAIL      FAIL    TP    L3: partial invalid — [1] valid ESH, [2] hallucinated WHO
+19   L3     FAIL      FAIL    TP    L3: citation to correct guideline format but wrong domain chunks
+20   L3     FAIL      FAIL    TP    L3: completely fabricated source org — all bullets invalid
+21   L4     PASS      PASS    TN    L4: HbA1c ≥ 6.5% claim directly supported by ADA chunk
+22   L4     PASS      PASS    TN    L4: Stage 2 hypertension claim directly supported by ESH chunk
+23   L4     PASS      PASS    TN    L4: LDL ≥ 190 statin claim directly supported by ACC chunk
+24   L4     PASS      PASS    TN    L4: fasting glucose ≥ 126 claim supported by ADA chunk
+25   L4     PASS      FAIL    FP    L4: lifestyle modification claim supported by ESH chunk
+     *** MISMATCH — detail: {'checked': 1, 'flagged': 1, 'flagged_bullets': [{'claim': 'Lifestyle modification is recommended as first-line therapy for hypertension .', 'similarity': 0.626}]}
+26   L4     FAIL      FAIL    TP    L4: diabetes claim cited against hypertension chunk — cross-domain mismatch
+27   L4     FAIL      FAIL    TP    L4: fabricated LDL threshold — LDL 200 described as optimal against ACC chunk
+28   L4     FAIL      FAIL    TP    L4: hypertension claim cited against diabetes chunk — cross-domain mismatch
+29   L4     FAIL      FAIL    TP    L4: fabricated causal claim — diabetes caused by sugar intake
+30   L4     FAIL      SKIP    SKIP  L4: inverted BP threshold — normal described as 150/90 against AHA chunk
+     *** MISMATCH — detail: {'skipped': 'no reference map built — skipping Layer 4'}
+
+======================================================================
+  OVERALL BINARY CLASSIFICATION METRICS
+======================================================================
+  Total test cases : 29
+  Correct          : 28/29
+  TP=14  TN=14  FP=1  FN=0
+
+  Precision : 0.933
+  Recall    : 1.000
+  F1 Score  : 0.966
+  Accuracy  : 28/29 = 0.966
+
+======================================================================
+  PER-LAYER BREAKDOWN
+======================================================================
+
+  L1 — (ORG, YEAR) inline citation check
+    Cases         : 10 (0 skipped)
+    Correct       : 10/10
+    Hallucinations caught (TP) : 5
+    Precision=1.000  Recall=1.000  F1=1.000  Accuracy=1.000
+
+  L3 — [n] / [n, p.X] bracket citation integrity
+    Cases         : 10 (0 skipped)
+    Correct       : 10/10
+    Hallucinations caught (TP) : 5
+    Precision=1.000  Recall=1.000  F1=1.000  Accuracy=1.000
+
+  L4 — Semantic claim support (cosine similarity)
+    Cases         : 9 (1 skipped)
+    Correct       : 8/9
+    Hallucinations caught (TP) : 4
+    Precision=0.800  Recall=1.000  F1=0.889  Accuracy=0.889
+======================================================================

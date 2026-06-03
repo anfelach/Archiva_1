@@ -1,0 +1,23 @@
+Case ID: HTN_2024_0289
+Category: Untreated Hypertension
+
+Clinical Presentation:
+A 63-year-old patient presented for blood pressure evaluation. The patient has family history of hypertension. The patient is not currently taking antihypertensive medications. 
+
+Lifestyle Assessment:
+The patient has variable physical activity levels, is an active smoker, sleeps approximately 7.4 hours per night. 
+
+Dietary Assessment:
+Dietary assessment revealed an average daily salt intake of 4.0 g/day (well below recommended limits). 
+
+Physical Examination:
+Physical examination showed a BMI of 21.50 kg/m² (normal weight). 
+
+Psychosocial Factors:
+The patient reported a stress level of 7/10 (high stress). 
+
+Assessment:
+The patient has hypertension that is not currently being treated pharmacologically. Lifestyle interventions and possible medication initiation should be considered. 
+
+Clinical Significance:
+Chronic stress contributes to hypertension development and poor blood pressure control. Stress management techniques should be incorporated.

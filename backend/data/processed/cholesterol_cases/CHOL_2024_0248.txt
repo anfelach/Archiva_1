@@ -1,0 +1,23 @@
+Case ID: CHOL_2024_0248
+Category: Severe Dyslipidemia
+
+Clinical Presentation:
+A 56-year-old male patient presented for cardiovascular risk assessment. The patient has no significant personal or family history of cardiovascular disease. 
+
+Lifestyle Assessment:
+The patient maintains moderate regular physical activity and has never smoked. 
+
+Physical Examination:
+Physical examination revealed a BMI of 22.70 kg/m² (normal weight), blood pressure 150/97 mmHg (stage 2 hypertension). 
+
+Laboratory Findings:
+Lipid panel showed total cholesterol 295 mg/dL (high), LDL cholesterol 208 mg/dL (very high), HDL cholesterol 57 mg/dL (within normal range). Fasting blood glucose was 93 mg/dL. 
+
+Cardiovascular Risk Assessment:
+Cardiovascular risk assessment yielded a risk score of 19.94, categorized as INTERMEDIARY risk per ACC/AHA guidelines. 
+
+Assessment:
+The LDL cholesterol ≥190 mg/dL meets criteria for severe hypercholesterolemia. High-intensity statin therapy is recommended per ACC/AHA guidelines regardless of risk score. 
+
+Clinical Significance:
+Primary hypercholesterolemia with LDL ≥190 mg/dL may indicate familial hypercholesterolemia, which requires family cascade screening and aggressive lipid management. Concurrent hypertension and dyslipidemia amplify cardiovascular risk and require comprehensive management of both conditions.

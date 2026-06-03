@@ -1,0 +1,23 @@
+Case ID: CHOL_2024_0445
+Category: Low HDL Cholesterol
+
+Clinical Presentation:
+A 37-year-old male patient presented for cardiovascular risk assessment. The patient has no significant personal or family history of cardiovascular disease. 
+
+Lifestyle Assessment:
+The patient maintains moderate regular physical activity and has never smoked. 
+
+Physical Examination:
+Physical examination revealed a BMI of 33.40 kg/m² (obese), blood pressure 131/69 mmHg (stage 1 hypertension). 
+
+Laboratory Findings:
+Lipid panel showed total cholesterol 215 mg/dL (borderline high), LDL cholesterol 152 mg/dL (borderline high), HDL cholesterol 33 mg/dL (low (increased CVD risk)). Fasting blood glucose was 70 mg/dL. 
+
+Cardiovascular Risk Assessment:
+Cardiovascular risk assessment yielded a risk score of 19.53, categorized as HIGH risk per ACC/AHA guidelines. 
+
+Assessment:
+Low HDL cholesterol represents an independent cardiovascular risk factor. Therapeutic lifestyle changes including aerobic exercise and smoking cessation (if applicable) can raise HDL levels. 
+
+Clinical Significance:
+Low HDL cholesterol (<40 mg/dL men, <50 mg/dL women) is an independent risk factor and may indicate metabolic syndrome when combined with other risk factors. Concurrent hypertension and dyslipidemia amplify cardiovascular risk and require comprehensive management of both conditions. Weight reduction of 5-10% can improve lipid profiles, with increases in HDL and decreases in triglycerides and LDL cholesterol.

@@ -1,0 +1,23 @@
+Case ID: CHOL_2024_0311
+Category: High LDL Cholesterol
+
+Clinical Presentation:
+A 30-year-old male patient presented for cardiovascular risk assessment. The patient has no significant personal or family history of cardiovascular disease. 
+
+Lifestyle Assessment:
+The patient has variable physical activity and has never smoked. 
+
+Physical Examination:
+Physical examination revealed a BMI of 21.40 kg/m² (normal weight), blood pressure 148/nan mmHg (stage 2 hypertension). 
+
+Laboratory Findings:
+Lipid panel showed total cholesterol 254 mg/dL (high), LDL cholesterol 178 mg/dL (high), HDL cholesterol 46 mg/dL (within normal range). Fasting blood glucose was 89 mg/dL. 
+
+Cardiovascular Risk Assessment:
+Cardiovascular risk assessment yielded a risk score of 18.76, categorized as INTERMEDIARY risk per ACC/AHA guidelines. 
+
+Assessment:
+Lipid profile is currently within acceptable ranges. Continued lifestyle optimization recommended. 
+
+Clinical Significance:
+Concurrent hypertension and dyslipidemia amplify cardiovascular risk and require comprehensive management of both conditions.

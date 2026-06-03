@@ -1,0 +1,14 @@
+Case ID: DM_2024_0042
+Category: Newly Diagnosed Type 2 Diabetes
+
+Clinical Presentation:
+A 59-year-old male patient presented for evaluation. He has no significant past medical history. The patient has an unknown smoking history. 
+
+Physical Examination:
+Physical examination revealed a BMI of 31.12 kg/m² (obese). 
+
+Laboratory Findings:
+Laboratory results showed an HbA1c level of 6.0% (indicative of prediabetes) and fasting blood glucose of 240 mg/dL (meeting diagnostic criteria for diabetes (≥126 mg/dL)). 
+
+Assessment:
+Based on laboratory findings, the patient has Type 2 diabetes. 

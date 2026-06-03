@@ -1,0 +1,14 @@
+Case ID: DM_2024_0123
+Category: Normal Glucose Metabolism
+
+Clinical Presentation:
+A 74-year-old female patient presented for evaluation. She has a documented history of hypertension. The patient is a former smoker. 
+
+Physical Examination:
+Physical examination revealed a BMI of 28.22 kg/m² (overweight). 
+
+Laboratory Findings:
+Laboratory results showed an HbA1c level of 5.0% (within normal range) and fasting blood glucose of 80 mg/dL (within normal range). 
+
+Assessment:
+Laboratory findings are within normal limits, indicating normal glucose metabolism. 

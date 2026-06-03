@@ -1,0 +1,14 @@
+Case ID: DM_2024_0266
+Category: Newly Diagnosed Type 2 Diabetes
+
+Clinical Presentation:
+A 65-year-old female patient presented for evaluation. She has no significant past medical history. The patient has an unknown smoking history. 
+
+Physical Examination:
+Physical examination revealed a BMI of 43.03 kg/m² (obese). 
+
+Laboratory Findings:
+Laboratory results showed an HbA1c level of 5.8% (indicative of prediabetes) and fasting blood glucose of 145 mg/dL (meeting diagnostic criteria for diabetes (≥126 mg/dL)). 
+
+Assessment:
+Based on laboratory findings, the patient has Type 2 diabetes. 

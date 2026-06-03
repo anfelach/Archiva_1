@@ -1,0 +1,31 @@
+id,name,layer,expected,actual,correct,label
+1,L1: valid org and year match,L1,PASS,PASS,True,TN
+2,L1: valid cross-domain citations,L1,PASS,PASS,True,TN
+3,L1: no inline citations present,L1,PASS,PASS,True,TN
+4,"L1: valid org, chunk has no published_date (year check skipped)",L1,PASS,PASS,True,TN
+5,L1: valid citation with AHA from hypertension chunk,L1,PASS,PASS,True,TN
+6,L1: completely hallucinated org (WHO not in chunks),L1,FAIL,FAIL,True,TP
+7,"L1: year mismatch — chunk is 2025, cited 2019",L1,FAIL,FAIL,True,TP
+8,L1: fabricated org for domain (NICE not in cholesterol chunks),L1,FAIL,FAIL,True,TP
+9,"L1: one valid citation, one hallucinated (CDC not in chunks)",L1,FAIL,FAIL,True,TP
+10,L1: correct domain but wrong org variant (ESC_EAS not in cholesterol chunks),L1,FAIL,FAIL,True,TP
+11,"L3: valid [n, p.X] citation matching ESH chunk",L3,PASS,PASS,True,TN
+12,L3: two valid citations from two different retrieved chunks,L3,PASS,PASS,True,TN
+13,L3: valid citation with org_full exact match (American Diabetes Association),L3,PASS,PASS,True,TN
+14,L3: valid citation with slash-combined org (AHA / ACC) resolved,L3,PASS,PASS,True,TN
+15,L3: no citations and no bullets — trivial pass,L3,PASS,PASS,True,TN
+16,L3: [n] citing org not in retrieved chunks (ACC cited but only HTN chunks),L3,FAIL,FAIL,True,TP
+17,L3: hallucinated org in reference — all bullets stripped → fallback,L3,FAIL,FAIL,True,TP
+18,"L3: partial invalid — [1] valid ESH, [2] hallucinated WHO",L3,FAIL,FAIL,True,TP
+19,L3: citation to correct guideline format but wrong domain chunks,L3,FAIL,FAIL,True,TP
+20,L3: completely fabricated source org — all bullets invalid,L3,FAIL,FAIL,True,TP
+21,L4: HbA1c ≥ 6.5% claim directly supported by ADA chunk,L4,PASS,PASS,True,TN
+22,L4: Stage 2 hypertension claim directly supported by ESH chunk,L4,PASS,PASS,True,TN
+23,L4: LDL ≥ 190 statin claim directly supported by ACC chunk,L4,PASS,PASS,True,TN
+24,L4: fasting glucose ≥ 126 claim supported by ADA chunk,L4,PASS,PASS,True,TN
+25,L4: lifestyle modification claim supported by ESH chunk,L4,PASS,FAIL,False,FP
+26,L4: diabetes claim cited against hypertension chunk — cross-domain mismatch,L4,FAIL,FAIL,True,TP
+27,L4: fabricated LDL threshold — LDL 200 described as optimal against ACC chunk,L4,FAIL,FAIL,True,TP
+28,L4: hypertension claim cited against diabetes chunk — cross-domain mismatch,L4,FAIL,FAIL,True,TP
+29,L4: fabricated causal claim — diabetes caused by sugar intake,L4,FAIL,FAIL,True,TP
+30,L4: inverted BP threshold — normal described as 150/90 against AHA chunk,L4,FAIL,SKIP,,SKIP

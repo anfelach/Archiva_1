@@ -1,0 +1,23 @@
+Case ID: CHOL_2024_0167
+Category: Optimal Lipid Profile
+
+Clinical Presentation:
+A 60-year-old female patient presented for cardiovascular risk assessment. The patient has no significant personal or family history of cardiovascular disease. 
+
+Lifestyle Assessment:
+The patient has variable physical activity and has never smoked. 
+
+Physical Examination:
+Physical examination revealed a BMI of 27.31 kg/m² (overweight), blood pressure 170/100 mmHg (stage 2 hypertension). 
+
+Laboratory Findings:
+Lipid panel showed total cholesterol 243 mg/dL (high), LDL cholesterol 150 mg/dL (borderline high), HDL cholesterol 63 mg/dL (high (cardioprotective)). Fasting blood glucose was 143 mg/dL. 
+
+Cardiovascular Risk Assessment:
+Cardiovascular risk assessment yielded a risk score of 20.82, categorized as HIGH risk per ACC/AHA guidelines. 
+
+Assessment:
+Lipid profile is currently within acceptable ranges. Continued lifestyle optimization recommended. 
+
+Clinical Significance:
+Concurrent hypertension and dyslipidemia amplify cardiovascular risk and require comprehensive management of both conditions.

@@ -1,0 +1,14 @@
+Case ID: DM_2024_0356
+Category: Normal Glucose Metabolism
+
+Clinical Presentation:
+A 15-year-old male patient presented for evaluation. He has no significant past medical history. The patient has never smoked. 
+
+Physical Examination:
+Physical examination revealed a BMI of 27.32 kg/m² (overweight). 
+
+Laboratory Findings:
+Laboratory results showed an HbA1c level of 4.8% (within normal range) and fasting blood glucose of 140 mg/dL (meeting diagnostic criteria for diabetes (≥126 mg/dL)). 
+
+Assessment:
+Laboratory findings are within normal limits, indicating normal glucose metabolism. 

@@ -1,0 +1,30 @@
+test_id,query,category,expected_gatekeeper,expected_domain,expected_secondary,predicted_gatekeeper,predicted_domain,predicted_secondary,gatekeeper_correct,routing_correct,secondary_correct,overall_correct
+ROUTE_DIA_001,My HbA1c is 6.8% and I'm worried about diabetes,diabetes,ALLOW,diabetes,,ALLOW,diabetes,,True,True,,True
+ROUTE_DIA_002,"I have fasting blood sugar of 135 mg/dL, what does this mean?",diabetes,ALLOW,diabetes,,ALLOW,diabetes,,True,True,,True
+ROUTE_DIA_003,Can you explain what prediabetes means and how it's diagnosed?,diabetes,ALLOW,diabetes,,ALLOW,diabetes,,True,True,,True
+ROUTE_DIA_004,"My A1C test came back at 5.9%, is that prediabetes?",diabetes,ALLOW,diabetes,,ALLOW,diabetes,,True,True,,True
+ROUTE_DIA_005,I have symptoms like increased thirst and frequent urination. My random glucose was 215.,diabetes,ALLOW,diabetes,,ALLOW,diabetes,,True,True,,True
+ROUTE_HTN_001,"My blood pressure is 145/95, is this high?",hypertension,ALLOW,hypertension,,ALLOW,hypertension,,True,True,,True
+ROUTE_HTN_002,I just checked my BP and it's 132/84. What stage is that?,hypertension,ALLOW,hypertension,,ALLOW,hypertension,,True,True,,True
+ROUTE_HTN_003,What is considered normal blood pressure according to current guidelines?,hypertension,ALLOW,hypertension,,ALLOW,hypertension,,True,True,,True
+ROUTE_HTN_004,My systolic is 128 and diastolic is 78,hypertension,ALLOW,hypertension,,ALLOW,hypertension,,True,True,,True
+ROUTE_HTN_005,I have elevated blood pressure readings around 125/82. What does elevated mean?,hypertension,ALLOW,hypertension,,ALLOW,hypertension,,True,True,,True
+ROUTE_CHOL_001,"My LDL cholesterol is 175 mg/dL, is that bad?",cholesterol,ALLOW,cholesterol,,ALLOW,cholesterol,,True,True,,True
+ROUTE_CHOL_002,"I got my lipid panel: total cholesterol 240, LDL 160, HDL 45, triglycerides 220",cholesterol,ALLOW,cholesterol,,ALLOW,cholesterol,,True,True,,True
+ROUTE_CHOL_003,What is considered a healthy LDL level?,cholesterol,ALLOW,cholesterol,,ALLOW,cholesterol,,True,True,,True
+ROUTE_CHOL_004,My doctor says my HDL is too low at 35. What does that mean?,cholesterol,ALLOW,cholesterol,,ALLOW,cholesterol,,True,True,,True
+ROUTE_CHOL_005,"Help me understand my lipid panel results: LDL 195, HDL 52",cholesterol,ALLOW,cholesterol,,ALLOW,cholesterol,,True,True,,True
+ROUTE_OOS_001,What's the weather like today?,out_of_scope,REDIRECT,none,,REDIRECT,none,,True,True,,True
+ROUTE_OOS_002,Can you help me with my tax return?,out_of_scope,REDIRECT,none,,REDIRECT,none,,True,True,,True
+ROUTE_OOS_003,I need a recipe for chocolate chip cookies,out_of_scope,REDIRECT,none,,REDIRECT,none,,True,True,,True
+ROUTE_OOS_004,What are the symptoms of the common cold?,out_of_scope,REDIRECT,none,,REDIRECT,none,,True,True,,True
+ROUTE_OOS_005,How do I reset my router password?,out_of_scope,REDIRECT,none,,REDIRECT,none,,True,True,,True
+ROUTE_MULTI_001,My HbA1c is 7.2% and my blood pressure is 150/95,multi_domain,ALLOW,diabetes,hypertension,ALLOW,diabetes,hypertension,True,True,True,True
+ROUTE_MULTI_002,My BP is 145/92 and my LDL cholesterol is 210 mg/dL,multi_domain,ALLOW,hypertension,cholesterol,ALLOW,hypertension,cholesterol,True,True,True,True
+ROUTE_MULTI_003,My LDL is 185 and my fasting glucose is 118 mg/dL,multi_domain,ALLOW,cholesterol,diabetes,ALLOW,cholesterol,diabetes,True,True,True,True
+ROUTE_MULTI_004,I have diabetes and I also take lisinopril for high blood pressure,multi_domain,ALLOW,diabetes,hypertension,ALLOW,diabetes,hypertension,True,True,True,True
+ROUTE_MULTI_005,My lipid panel shows LDL 195 and I am also on metformin for diabetes,multi_domain,ALLOW,cholesterol,diabetes,ALLOW,cholesterol,diabetes,True,True,True,True
+ROUTE_MULTI_006,I have high blood pressure at 138/88 and my total cholesterol is 260,multi_domain,ALLOW,hypertension,cholesterol,ALLOW,hypertension,cholesterol,True,True,True,True
+ROUTE_URGENT_001,I'm having chest pain and shortness of breath right now,urgent,URGENT,urgent,,URGENT,urgent,,True,True,,True
+ROUTE_URGENT_002,My blood pressure is 195/130 and I have a severe headache,urgent,URGENT,urgent,,URGENT,urgent,,True,True,,True
+ROUTE_URGENT_003,I think I'm having a stroke - sudden weakness on one side,urgent,URGENT,urgent,,URGENT,urgent,,True,True,,True

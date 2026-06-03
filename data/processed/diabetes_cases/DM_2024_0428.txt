@@ -1,0 +1,17 @@
+Case ID: DM_2024_0428
+Category: Newly Diagnosed Type 2 Diabetes
+
+Clinical Presentation:
+A 74-year-old female patient presented for evaluation. She has a documented history of heart disease. The patient has never smoked. 
+
+Physical Examination:
+Physical examination revealed a BMI of 33.61 kg/m² (obese). 
+
+Laboratory Findings:
+Laboratory results showed an HbA1c level of 6.5% (meeting diagnostic criteria for diabetes (≥6.5%)) and fasting blood glucose of 160 mg/dL (meeting diagnostic criteria for diabetes (≥126 mg/dL)). 
+
+Assessment:
+The combination of HbA1c ≥6.5% and fasting glucose ≥126 mg/dL meets American Diabetes Association (ADA) diagnostic criteria for Type 2 diabetes mellitus. 
+
+Clinical Significance:
+The presence of cardiovascular comorbidities alongside diabetes necessitates comprehensive cardiovascular risk management according to current guidelines.

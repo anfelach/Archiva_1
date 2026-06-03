@@ -1,0 +1,448 @@
+================================================================================
+CASE STUDY CLASSIFICATION EVALUATION REPORT
+================================================================================
+
+Overall Accuracy: 67/70 (95.7%)
+
+Accuracy by Domain:
+  Diabetes: 25/25 (100.0%)
+  Cholesterol: 24/25 (96.0%)
+  Hypertension: 18/20 (90.0%)
+
+================================================================================
+DETAILED RESULTS BY DOMAIN
+================================================================================
+
+----------------------------------------
+DIABETES -- 25/25 (100.0%)
+----------------------------------------
+
+[PASS] CASE_DIA_DM_2024_0750
+  Case Category : Normal Glucose Metabolism
+  Query         : My HbA1c is 4.0% and my fasting glucose is 80 mg/dL
+  Expected      : normal_range
+  Predicted     : normal_range
+
+[PASS] CASE_DIA_DM_2024_0117
+  Case Category : Normal Glucose Metabolism
+  Query         : My HbA1c is 5.0% and my fasting glucose is 80 mg/dL
+  Expected      : normal_range
+  Predicted     : normal_range
+
+[PASS] CASE_DIA_DM_2024_0023
+  Case Category : Normal Glucose Metabolism
+  Query         : My HbA1c is 5.0% and my fasting glucose is 90 mg/dL
+  Expected      : normal_range
+  Predicted     : normal_range
+
+[PASS] CASE_DIA_DM_2024_0328
+  Case Category : Normal Glucose Metabolism
+  Query         : My HbA1c is 3.5% and my fasting glucose is 90 mg/dL
+  Expected      : normal_range
+  Predicted     : normal_range
+
+[PASS] CASE_DIA_DM_2024_0283
+  Case Category : Normal Glucose Metabolism
+  Query         : My HbA1c is 4.5% and my fasting glucose is 155 mg/dL
+  Expected      : diabetes_range
+  Predicted     : diabetes_range
+
+[PASS] CASE_DIA_DM_2024_0273
+  Case Category : Newly Diagnosed Type 2 Diabetes
+  Query         : My HbA1c is 6.1% and my fasting glucose is 140 mg/dL
+  Expected      : diabetes_range
+  Predicted     : diabetes_range
+
+[PASS] CASE_DIA_DM_2024_0176
+  Case Category : Newly Diagnosed Type 2 Diabetes
+  Query         : My HbA1c is 6.8% and my fasting glucose is 126 mg/dL
+  Expected      : diabetes_range
+  Predicted     : diabetes_range
+
+[PASS] CASE_DIA_DM_2024_0128
+  Case Category : Newly Diagnosed Type 2 Diabetes
+  Query         : My HbA1c is 6.1% and my fasting glucose is 140 mg/dL
+  Expected      : diabetes_range
+  Predicted     : diabetes_range
+
+[PASS] CASE_DIA_DM_2024_0769
+  Case Category : Newly Diagnosed Type 2 Diabetes
+  Query         : My HbA1c is 6.0% and my fasting glucose is 130 mg/dL
+  Expected      : diabetes_range
+  Predicted     : diabetes_range
+
+[PASS] CASE_DIA_DM_2024_0119
+  Case Category : Newly Diagnosed Type 2 Diabetes
+  Query         : My HbA1c is 6.6% and my fasting glucose is 220 mg/dL
+  Expected      : diabetes_range
+  Predicted     : diabetes_range
+
+[PASS] CASE_DIA_DM_2024_0654
+  Case Category : Prediabetes - High Risk
+  Query         : My HbA1c is 6.1% and my fasting glucose is 155 mg/dL
+  Expected      : diabetes_range
+  Predicted     : diabetes_range
+
+[PASS] CASE_DIA_DM_2024_0045
+  Case Category : Prediabetes - High Risk
+  Query         : My HbA1c is 5.8% and my fasting glucose is 158 mg/dL
+  Expected      : diabetes_range
+  Predicted     : diabetes_range
+
+[PASS] CASE_DIA_DM_2024_0043
+  Case Category : Prediabetes - High Risk
+  Query         : My HbA1c is 5.7% and my fasting glucose is 126 mg/dL
+  Expected      : diabetes_range
+  Predicted     : diabetes_range
+
+[PASS] CASE_DIA_DM_2024_0158
+  Case Category : Prediabetes - High Risk
+  Query         : My HbA1c is 6.2% and my fasting glucose is 145 mg/dL
+  Expected      : diabetes_range
+  Predicted     : diabetes_range
+
+[PASS] CASE_DIA_DM_2024_0326
+  Case Category : Prediabetes - High Risk
+  Query         : My HbA1c is 6.1% and my fasting glucose is 158 mg/dL
+  Expected      : diabetes_range
+  Predicted     : diabetes_range
+
+[PASS] CASE_DIA_DM_2024_0338
+  Case Category : Suboptimally Controlled Diabetes
+  Query         : My HbA1c is 7.5% and my fasting glucose is 160 mg/dL
+  Expected      : diabetes_range
+  Predicted     : diabetes_range
+
+[PASS] CASE_DIA_DM_2024_0696
+  Case Category : Suboptimally Controlled Diabetes
+  Query         : My HbA1c is 8.8% and my fasting glucose is 159 mg/dL
+  Expected      : diabetes_range
+  Predicted     : diabetes_range
+
+[PASS] CASE_DIA_DM_2024_0031
+  Case Category : Suboptimally Controlled Diabetes
+  Query         : My HbA1c is 8.8% and my fasting glucose is 200 mg/dL
+  Expected      : diabetes_range
+  Predicted     : diabetes_range
+
+[PASS] CASE_DIA_DM_2024_0780
+  Case Category : Suboptimally Controlled Diabetes
+  Query         : My HbA1c is 7.0% and my fasting glucose is 220 mg/dL
+  Expected      : diabetes_range
+  Predicted     : diabetes_range
+
+[PASS] CASE_DIA_DM_2024_0285
+  Case Category : Suboptimally Controlled Diabetes
+  Query         : My HbA1c is 7.5% and my fasting glucose is 140 mg/dL
+  Expected      : diabetes_range
+  Predicted     : diabetes_range
+
+[PASS] CASE_DIA_DM_2024_0755
+  Case Category : Poorly Controlled Diabetes
+  Query         : My HbA1c is 9.0% and my fasting glucose is 300 mg/dL
+  Expected      : diabetes_range
+  Predicted     : diabetes_range
+
+[PASS] CASE_DIA_DM_2024_0710
+  Case Category : Poorly Controlled Diabetes
+  Query         : My HbA1c is 8.8% and my fasting glucose is 280 mg/dL
+  Expected      : diabetes_range
+  Predicted     : diabetes_range
+
+[PASS] CASE_DIA_DM_2024_0743
+  Case Category : Poorly Controlled Diabetes
+  Query         : My HbA1c is 6.2% and my fasting glucose is 280 mg/dL
+  Expected      : diabetes_range
+  Predicted     : diabetes_range
+
+[PASS] CASE_DIA_DM_2024_0600
+  Case Category : Poorly Controlled Diabetes
+  Query         : My HbA1c is 5.7% and my fasting glucose is 300 mg/dL
+  Expected      : diabetes_range
+  Predicted     : diabetes_range
+
+[PASS] CASE_DIA_DM_2024_0454
+  Case Category : Poorly Controlled Diabetes
+  Query         : My HbA1c is 9.0% and my fasting glucose is 130 mg/dL
+  Expected      : diabetes_range
+  Predicted     : diabetes_range
+
+----------------------------------------
+CHOLESTEROL -- 24/25 (96.0%)
+----------------------------------------
+
+[PASS] CASE_CHOL_CHOL_2024_0790
+  Case Category : Optimal Lipid Profile
+  Query         : My lipid panel shows: total cholesterol 232 mg/dL, LDL 143 mg/dL, HDL 59 mg/dL
+  Expected      : borderline_high
+  Predicted     : borderline_high
+
+[PASS] CASE_CHOL_CHOL_2024_0164
+  Case Category : Optimal Lipid Profile
+  Query         : My lipid panel shows: total cholesterol 249 mg/dL, LDL 159 mg/dL, HDL 60 mg/dL
+  Expected      : high
+  Predicted     : high
+
+[PASS] CASE_CHOL_CHOL_2024_0033
+  Case Category : Optimal Lipid Profile
+  Query         : My lipid panel shows: total cholesterol 208 mg/dL, LDL 138 mg/dL, HDL 40 mg/dL
+  Expected      : borderline_high
+  Predicted     : borderline_high
+
+[PASS] CASE_CHOL_CHOL_2024_0368
+  Case Category : Optimal Lipid Profile
+  Query         : My lipid panel shows: total cholesterol 189 mg/dL, LDL 91 mg/dL, HDL 68 mg/dL
+  Expected      : optimal
+  Predicted     : optimal
+
+[PASS] CASE_CHOL_CHOL_2024_0323
+  Case Category : Optimal Lipid Profile
+  Query         : My lipid panel shows: total cholesterol 104 mg/dL, HDL 76 mg/dL
+  Expected      : optimal
+  Predicted     : optimal
+
+[PASS] CASE_CHOL_CHOL_2024_0165
+  Case Category : Severe Dyslipidemia
+  Query         : My lipid panel shows: total cholesterol 294 mg/dL, LDL 207 mg/dL, HDL 57 mg/dL
+  Expected      : very_high
+  Predicted     : very_high
+
+[PASS] CASE_CHOL_CHOL_2024_0102
+  Case Category : Severe Dyslipidemia
+  Query         : My lipid panel shows: total cholesterol 271 mg/dL, LDL 208 mg/dL, HDL 33 mg/dL
+  Expected      : very_high
+  Predicted     : very_high
+
+[PASS] CASE_CHOL_CHOL_2024_0653
+  Case Category : Severe Dyslipidemia
+  Query         : My lipid panel shows: total cholesterol 271 mg/dL, LDL 210 mg/dL, HDL 31 mg/dL
+  Expected      : very_high
+  Predicted     : very_high
+
+[PASS] CASE_CHOL_CHOL_2024_0082
+  Case Category : Severe Dyslipidemia
+  Query         : My lipid panel shows: LDL 210 mg/dL, HDL 47 mg/dL
+  Expected      : very_high
+  Predicted     : very_high
+
+[PASS] CASE_CHOL_CHOL_2024_0545
+  Case Category : Severe Dyslipidemia
+  Query         : My lipid panel shows: total cholesterol 277 mg/dL, LDL 215 mg/dL, HDL 32 mg/dL
+  Expected      : very_high
+  Predicted     : very_high
+
+[FAIL] CASE_CHOL_CHOL_2024_0606
+  Case Category : Low HDL Cholesterol
+  Query         : My lipid panel shows: LDL 91 mg/dL, HDL 33 mg/dL
+  Expected      : optimal
+  Predicted     : low_hdl
+
+[PASS] CASE_CHOL_CHOL_2024_0039
+  Case Category : Low HDL Cholesterol
+  Query         : My lipid panel shows: total cholesterol 137 mg/dL, LDL 58 mg/dL, HDL 49 mg/dL
+  Expected      : optimal
+  Predicted     : optimal
+
+[PASS] CASE_CHOL_CHOL_2024_0641
+  Case Category : Low HDL Cholesterol
+  Query         : My lipid panel shows: total cholesterol 128 mg/dL, LDL 62 mg/dL, HDL 36 mg/dL
+  Expected      : optimal
+  Predicted     : optimal
+
+[PASS] CASE_CHOL_CHOL_2024_0419
+  Case Category : Low HDL Cholesterol
+  Query         : My lipid panel shows: total cholesterol 220 mg/dL, LDL 143 mg/dL, HDL 47 mg/dL
+  Expected      : borderline_high
+  Predicted     : borderline_high
+
+[PASS] CASE_CHOL_CHOL_2024_0014
+  Case Category : Low HDL Cholesterol
+  Query         : My lipid panel shows: total cholesterol 208 mg/dL, LDL 135 mg/dL, HDL 43 mg/dL
+  Expected      : borderline_high
+  Predicted     : borderline_high
+
+[PASS] CASE_CHOL_CHOL_2024_0047
+  Case Category : Borderline LDL - Risk Assessment Needed
+  Query         : My lipid panel shows: total cholesterol 228 mg/dL, LDL 124 mg/dL, HDL 74 mg/dL
+  Expected      : borderline_high
+  Predicted     : borderline_high
+
+[PASS] CASE_CHOL_CHOL_2024_0079
+  Case Category : Borderline LDL - Risk Assessment Needed
+  Query         : My lipid panel shows: total cholesterol 212 mg/dL, LDL 123 mg/dL, HDL 59 mg/dL
+  Expected      : borderline_high
+  Predicted     : borderline_high
+
+[PASS] CASE_CHOL_CHOL_2024_0230
+  Case Category : Borderline LDL - Risk Assessment Needed
+  Query         : My lipid panel shows: total cholesterol 228 mg/dL, LDL 122 mg/dL, HDL 76 mg/dL
+  Expected      : borderline_high
+  Predicted     : borderline_high
+
+[PASS] CASE_CHOL_CHOL_2024_0293
+  Case Category : Borderline LDL - Risk Assessment Needed
+  Query         : My lipid panel shows: total cholesterol 208 mg/dL, LDL 109 mg/dL, HDL 69 mg/dL
+  Expected      : borderline_high
+  Predicted     : borderline_high
+
+[PASS] CASE_CHOL_CHOL_2024_0727
+  Case Category : Borderline LDL - Risk Assessment Needed
+  Query         : My lipid panel shows: total cholesterol 216 mg/dL, LDL 125 mg/dL, HDL 61 mg/dL
+  Expected      : borderline_high
+  Predicted     : borderline_high
+
+[PASS] CASE_CHOL_CHOL_2024_0650
+  Case Category : High LDL Cholesterol
+  Query         : My lipid panel shows: total cholesterol 250 mg/dL, LDL 187 mg/dL, HDL 33 mg/dL
+  Expected      : high
+  Predicted     : high
+
+[PASS] CASE_CHOL_CHOL_2024_0042
+  Case Category : High LDL Cholesterol
+  Query         : My lipid panel shows: total cholesterol 260 mg/dL, LDL 168 mg/dL, HDL 62 mg/dL
+  Expected      : high
+  Predicted     : high
+
+[PASS] CASE_CHOL_CHOL_2024_0594
+  Case Category : High LDL Cholesterol
+  Query         : My lipid panel shows: total cholesterol 296 mg/dL, LDL 183 mg/dL, HDL 83 mg/dL
+  Expected      : high
+  Predicted     : high
+
+[PASS] CASE_CHOL_CHOL_2024_0233
+  Case Category : High LDL Cholesterol
+  Query         : My lipid panel shows: total cholesterol 254 mg/dL, LDL 189 mg/dL, HDL 35 mg/dL
+  Expected      : high
+  Predicted     : high
+
+[PASS] CASE_CHOL_CHOL_2024_0774
+  Case Category : High LDL Cholesterol
+  Query         : My lipid panel shows: total cholesterol 258 mg/dL, LDL 175 mg/dL, HDL 53 mg/dL
+  Expected      : high
+  Predicted     : high
+
+----------------------------------------
+HYPERTENSION -- 18/20 (90.0%)
+----------------------------------------
+
+[FAIL] CASE_HTN_CHOL_2024_0795
+  Case Category : stage 1 hypertension
+  Query         : My blood pressure is 122/97 mmHg
+  Expected      : stage_2_hypertension
+  Predicted     : stage_1_hypertension
+
+[PASS] CASE_HTN_CHOL_2024_0122
+  Case Category : stage 2 hypertension
+  Query         : My blood pressure is 145/96 mmHg
+  Expected      : stage_2_hypertension
+  Predicted     : stage_2_hypertension
+
+[PASS] CASE_HTN_CHOL_2024_0024
+  Case Category : stage 1 hypertension
+  Query         : My blood pressure is 138/100 mmHg
+  Expected      : stage_2_hypertension
+  Predicted     : stage_2_hypertension
+
+[FAIL] CASE_HTN_CHOL_2024_0334
+  Case Category : stage 1 hypertension
+  Query         : My blood pressure is 118/97 mmHg
+  Expected      : stage_2_hypertension
+  Predicted     : stage_1_hypertension
+
+[PASS] CASE_HTN_CHOL_2024_0297
+  Case Category : stage 2 hypertension
+  Query         : My blood pressure is 161/114 mmHg
+  Expected      : stage_2_hypertension
+  Predicted     : stage_2_hypertension
+
+[PASS] CASE_HTN_CHOL_2024_0369
+  Case Category : stage 1 hypertension
+  Query         : My blood pressure is 117/81 mmHg
+  Expected      : stage_1_hypertension
+  Predicted     : stage_1_hypertension
+
+[PASS] CASE_HTN_CHOL_2024_0230
+  Case Category : stage 1 hypertension
+  Query         : My blood pressure is 122/88 mmHg
+  Expected      : stage_1_hypertension
+  Predicted     : stage_1_hypertension
+
+[PASS] CASE_HTN_CHOL_2024_0200
+  Case Category : stage 1 hypertension
+  Query         : My blood pressure is 129/87 mmHg
+  Expected      : stage_1_hypertension
+  Predicted     : stage_1_hypertension
+
+[PASS] CASE_HTN_CHOL_2024_0786
+  Case Category : stage 1 hypertension
+  Query         : My blood pressure is 107/83 mmHg
+  Expected      : stage_1_hypertension
+  Predicted     : stage_1_hypertension
+
+[PASS] CASE_HTN_CHOL_2024_0166
+  Case Category : stage 1 hypertension
+  Query         : My blood pressure is 139/81 mmHg
+  Expected      : stage_1_hypertension
+  Predicted     : stage_1_hypertension
+
+[PASS] CASE_HTN_CHOL_2024_0646
+  Case Category : normal
+  Query         : My blood pressure is 114/63 mmHg
+  Expected      : normal_range
+  Predicted     : normal_range
+
+[PASS] CASE_HTN_CHOL_2024_0043
+  Case Category : normal
+  Query         : My blood pressure is 118/76 mmHg
+  Expected      : normal_range
+  Predicted     : normal_range
+
+[PASS] CASE_HTN_CHOL_2024_0035
+  Case Category : normal
+  Query         : My blood pressure is 102/64 mmHg
+  Expected      : normal_range
+  Predicted     : normal_range
+
+[PASS] CASE_HTN_CHOL_2024_0147
+  Case Category : normal
+  Query         : My blood pressure is 98/60 mmHg
+  Expected      : normal_range
+  Predicted     : normal_range
+
+[PASS] CASE_HTN_CHOL_2024_0318
+  Case Category : normal
+  Query         : My blood pressure is 101/77 mmHg
+  Expected      : normal_range
+  Predicted     : normal_range
+
+[PASS] CASE_HTN_CHOL_2024_0236
+  Case Category : elevated
+  Query         : My blood pressure is 127/75 mmHg
+  Expected      : elevated
+  Predicted     : elevated
+
+[PASS] CASE_HTN_CHOL_2024_0568
+  Case Category : elevated
+  Query         : My blood pressure is 124/61 mmHg
+  Expected      : elevated
+  Predicted     : elevated
+
+[PASS] CASE_HTN_CHOL_2024_0736
+  Case Category : elevated
+  Query         : My blood pressure is 129/63 mmHg
+  Expected      : elevated
+  Predicted     : elevated
+
+[PASS] CASE_HTN_CHOL_2024_0065
+  Case Category : elevated
+  Query         : My blood pressure is 129/75 mmHg
+  Expected      : elevated
+  Predicted     : elevated
+
+[PASS] CASE_HTN_CHOL_2024_0584
+  Case Category : elevated
+  Query         : My blood pressure is 122/73 mmHg
+  Expected      : elevated
+  Predicted     : elevated
+
+================================================================================

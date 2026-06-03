@@ -1,0 +1,17 @@
+Case ID: DM_2024_0667
+Category: Poorly Controlled Diabetes
+
+Clinical Presentation:
+A 62-year-old male patient presented for evaluation. He has no significant past medical history. The patient is a current smoker. 
+
+Physical Examination:
+Physical examination revealed a BMI of 23.32 kg/m² (normal weight). 
+
+Laboratory Findings:
+Laboratory results showed an HbA1c level of 6.1% (indicative of prediabetes) and fasting blood glucose of 300 mg/dL (meeting diagnostic criteria for diabetes (≥126 mg/dL)). 
+
+Assessment:
+Based on laboratory findings, the patient has Type 2 diabetes. 
+
+Clinical Significance:
+This case illustrates that Type 2 diabetes can occur in normal-weight individuals, emphasizing the importance of screening regardless of body habitus.

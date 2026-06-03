@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About - Synergistic AI</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-left">
+      <div class="logo-wrap">
+        <img src="images/logo.png" alt="Synergistic AI Logo" class="logo-img" />
+        <div class="logo-text">
+          <span class="logo-black">Synergistic</span>
+          <span class="logo-blue">AI</span>
+        </div>
+      </div>
+    </div>
+
+    <nav class="nav-center">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="consultation.html" class="nav-link">Consultation</a>
+      <a href="about.html" class="nav-link active">About</a>
+    </nav>
+
+    <div class="nav-right">
+      <a href="consultation.html" class="btn btn-small">Start Consultation</a>
+    </div>
+  </header>
+
+  <main class="page-wrap about-page">
+    <section class="section-header about-hero">
+      <p class="hero-tag">About the Project</p>
+      <h1 class="section-title">About Synergistic AI</h1>
+      <p class="section-subtitle about-intro">
+        Synergistic AI is a multi-agent, evidence-grounded healthcare education
+        system designed to provide reliable and transparent medical explanations.
+        The system currently focuses on diabetes, hypertension, and cholesterol.
+      </p>
+    </section>
+
+    <section class="about-grid">
+      <div class="about-card">
+        <h2 class="about-title">Project Overview</h2>
+        <p class="about-text">
+          Synergistic AI was developed to demonstrate how multiple specialized AI
+          agents can work together in a structured healthcare education setting.
+          Instead of relying on a single model, the system uses domain-specific
+          agents, retrieval-augmented generation, and safety rules to improve
+          reliability and transparency.
+        </p>
+      </div>
+
+      <div class="about-card">
+        <h2 class="about-title">Supported Domains</h2>
+        <ul class="about-list">
+          <li>Diabetes</li>
+          <li>Hypertension</li>
+          <li>Cholesterol</li>
+        </ul>
+        <p class="about-text small-text">
+          These domains were selected to support focused, evidence-based
+          educational consultation using specialized retrieval pipelines.
+        </p>
+      </div>
+
+      <div class="about-card">
+        <h2 class="about-title">Problem Statement</h2>
+        <p class="about-text">
+          Traditional AI systems in healthcare often depend on a single language
+          model, which may produce hallucinated, overly confident, or
+          non-specialized responses. This can reduce trust and make medical
+          explanations unclear or unsafe.
+        </p>
+      </div>
+
+      <div class="about-card">
+        <h2 class="about-title">Our Solution</h2>
+        <p class="about-text">
+          Synergistic AI addresses these limitations using a multi-agent
+          architecture combined with Retrieval-Augmented Generation (RAG). Each
+          agent is responsible for a specific medical domain and retrieves
+          evidence from trusted medical sources before generating responses.
+        </p>
+      </div>
+
+      <div class="about-card full-width-card">
+        <h2 class="about-title">System Architecture</h2>
+        <div class="architecture-grid">
+          <div class="mini-card mini-blue">
+            <h3>Gatekeeper Agent</h3>
+            <p>Filters unsafe, irrelevant, or out-of-scope queries.</p>
+          </div>
+          <div class="mini-card mini-green">
+            <h3>Coordinator Agent</h3>
+            <p>Routes valid queries to the correct medical domain agent.</p>
+          </div>
+          <div class="mini-card mini-blue">
+            <h3>Diagnosis Agents</h3>
+            <p>Specialized agents for diabetes, hypertension, and cholesterol.</p>
+          </div>
+          <div class="mini-card mini-gray">
+            <h3>RAG Pipeline</h3>
+            <p>Retrieves supporting evidence using FAISS and validated sources.</p>
+          </div>
+          <div class="mini-card mini-green">
+            <h3>Output Logic</h3>
+            <p>Combines structured agent outputs into a clear educational response.</p>
+          </div>
+          <div class="mini-card mini-red">
+            <h3>Safety Layer</h3>
+            <p>Prevents unsafe, diagnostic, or prescriptive medical responses.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-card">
+        <h2 class="about-title">Data Sources</h2>
+        <p class="about-text">
+          The system is designed to use verified and publicly accessible sources
+          such as WHO, NIH, UCI datasets, and PubMed abstracts. This helps ensure
+          that responses are grounded in reliable medical knowledge.
+        </p>
+      </div>
+
+      <div class="about-card">
+        <h2 class="about-title">Technologies Used</h2>
+        <ul class="about-list">
+          <li>Python</li>
+          <li>Flask</li>
+          <li>FAISS</li>
+          <li>Azure OpenAI</li>
+          <li>HTML, CSS, JavaScript</li>
+        </ul>
+      </div>
+
+      <div class="about-card full-width-card warning-card">
+        <h2 class="about-title">Disclaimer</h2>
+        <p class="about-text">
+          This system is intended for educational purposes only and does not
+          provide medical diagnosis, treatment recommendations, or emergency care.
+          Users should always consult a qualified healthcare professional for
+          medical advice.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

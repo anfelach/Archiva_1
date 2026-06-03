@@ -1,0 +1,71 @@
+test_id,case_id,domain,case_category,expected_category,predicted_category,correct,query
+CASE_DIA_DM_2024_0750,DM_2024_0750,diabetes,Normal Glucose Metabolism,normal_range,normal_range,True,My HbA1c is 4.0% and my fasting glucose is 80 mg/dL
+CASE_DIA_DM_2024_0117,DM_2024_0117,diabetes,Normal Glucose Metabolism,normal_range,normal_range,True,My HbA1c is 5.0% and my fasting glucose is 80 mg/dL
+CASE_DIA_DM_2024_0023,DM_2024_0023,diabetes,Normal Glucose Metabolism,normal_range,normal_range,True,My HbA1c is 5.0% and my fasting glucose is 90 mg/dL
+CASE_DIA_DM_2024_0328,DM_2024_0328,diabetes,Normal Glucose Metabolism,normal_range,normal_range,True,My HbA1c is 3.5% and my fasting glucose is 90 mg/dL
+CASE_DIA_DM_2024_0283,DM_2024_0283,diabetes,Normal Glucose Metabolism,diabetes_range,diabetes_range,True,My HbA1c is 4.5% and my fasting glucose is 155 mg/dL
+CASE_DIA_DM_2024_0273,DM_2024_0273,diabetes,Newly Diagnosed Type 2 Diabetes,diabetes_range,diabetes_range,True,My HbA1c is 6.1% and my fasting glucose is 140 mg/dL
+CASE_DIA_DM_2024_0176,DM_2024_0176,diabetes,Newly Diagnosed Type 2 Diabetes,diabetes_range,diabetes_range,True,My HbA1c is 6.8% and my fasting glucose is 126 mg/dL
+CASE_DIA_DM_2024_0128,DM_2024_0128,diabetes,Newly Diagnosed Type 2 Diabetes,diabetes_range,diabetes_range,True,My HbA1c is 6.1% and my fasting glucose is 140 mg/dL
+CASE_DIA_DM_2024_0769,DM_2024_0769,diabetes,Newly Diagnosed Type 2 Diabetes,diabetes_range,diabetes_range,True,My HbA1c is 6.0% and my fasting glucose is 130 mg/dL
+CASE_DIA_DM_2024_0119,DM_2024_0119,diabetes,Newly Diagnosed Type 2 Diabetes,diabetes_range,diabetes_range,True,My HbA1c is 6.6% and my fasting glucose is 220 mg/dL
+CASE_DIA_DM_2024_0654,DM_2024_0654,diabetes,Prediabetes - High Risk,diabetes_range,diabetes_range,True,My HbA1c is 6.1% and my fasting glucose is 155 mg/dL
+CASE_DIA_DM_2024_0045,DM_2024_0045,diabetes,Prediabetes - High Risk,diabetes_range,diabetes_range,True,My HbA1c is 5.8% and my fasting glucose is 158 mg/dL
+CASE_DIA_DM_2024_0043,DM_2024_0043,diabetes,Prediabetes - High Risk,diabetes_range,diabetes_range,True,My HbA1c is 5.7% and my fasting glucose is 126 mg/dL
+CASE_DIA_DM_2024_0158,DM_2024_0158,diabetes,Prediabetes - High Risk,diabetes_range,diabetes_range,True,My HbA1c is 6.2% and my fasting glucose is 145 mg/dL
+CASE_DIA_DM_2024_0326,DM_2024_0326,diabetes,Prediabetes - High Risk,diabetes_range,diabetes_range,True,My HbA1c is 6.1% and my fasting glucose is 158 mg/dL
+CASE_DIA_DM_2024_0338,DM_2024_0338,diabetes,Suboptimally Controlled Diabetes,diabetes_range,diabetes_range,True,My HbA1c is 7.5% and my fasting glucose is 160 mg/dL
+CASE_DIA_DM_2024_0696,DM_2024_0696,diabetes,Suboptimally Controlled Diabetes,diabetes_range,diabetes_range,True,My HbA1c is 8.8% and my fasting glucose is 159 mg/dL
+CASE_DIA_DM_2024_0031,DM_2024_0031,diabetes,Suboptimally Controlled Diabetes,diabetes_range,diabetes_range,True,My HbA1c is 8.8% and my fasting glucose is 200 mg/dL
+CASE_DIA_DM_2024_0780,DM_2024_0780,diabetes,Suboptimally Controlled Diabetes,diabetes_range,diabetes_range,True,My HbA1c is 7.0% and my fasting glucose is 220 mg/dL
+CASE_DIA_DM_2024_0285,DM_2024_0285,diabetes,Suboptimally Controlled Diabetes,diabetes_range,diabetes_range,True,My HbA1c is 7.5% and my fasting glucose is 140 mg/dL
+CASE_DIA_DM_2024_0755,DM_2024_0755,diabetes,Poorly Controlled Diabetes,diabetes_range,diabetes_range,True,My HbA1c is 9.0% and my fasting glucose is 300 mg/dL
+CASE_DIA_DM_2024_0710,DM_2024_0710,diabetes,Poorly Controlled Diabetes,diabetes_range,diabetes_range,True,My HbA1c is 8.8% and my fasting glucose is 280 mg/dL
+CASE_DIA_DM_2024_0743,DM_2024_0743,diabetes,Poorly Controlled Diabetes,diabetes_range,diabetes_range,True,My HbA1c is 6.2% and my fasting glucose is 280 mg/dL
+CASE_DIA_DM_2024_0600,DM_2024_0600,diabetes,Poorly Controlled Diabetes,diabetes_range,diabetes_range,True,My HbA1c is 5.7% and my fasting glucose is 300 mg/dL
+CASE_DIA_DM_2024_0454,DM_2024_0454,diabetes,Poorly Controlled Diabetes,diabetes_range,diabetes_range,True,My HbA1c is 9.0% and my fasting glucose is 130 mg/dL
+CASE_CHOL_CHOL_2024_0790,CHOL_2024_0790,cholesterol,Optimal Lipid Profile,borderline_high,borderline_high,True,"My lipid panel shows: total cholesterol 232 mg/dL, LDL 143 mg/dL, HDL 59 mg/dL"
+CASE_CHOL_CHOL_2024_0164,CHOL_2024_0164,cholesterol,Optimal Lipid Profile,high,high,True,"My lipid panel shows: total cholesterol 249 mg/dL, LDL 159 mg/dL, HDL 60 mg/dL"
+CASE_CHOL_CHOL_2024_0033,CHOL_2024_0033,cholesterol,Optimal Lipid Profile,borderline_high,borderline_high,True,"My lipid panel shows: total cholesterol 208 mg/dL, LDL 138 mg/dL, HDL 40 mg/dL"
+CASE_CHOL_CHOL_2024_0368,CHOL_2024_0368,cholesterol,Optimal Lipid Profile,optimal,optimal,True,"My lipid panel shows: total cholesterol 189 mg/dL, LDL 91 mg/dL, HDL 68 mg/dL"
+CASE_CHOL_CHOL_2024_0323,CHOL_2024_0323,cholesterol,Optimal Lipid Profile,optimal,optimal,True,"My lipid panel shows: total cholesterol 104 mg/dL, HDL 76 mg/dL"
+CASE_CHOL_CHOL_2024_0165,CHOL_2024_0165,cholesterol,Severe Dyslipidemia,very_high,very_high,True,"My lipid panel shows: total cholesterol 294 mg/dL, LDL 207 mg/dL, HDL 57 mg/dL"
+CASE_CHOL_CHOL_2024_0102,CHOL_2024_0102,cholesterol,Severe Dyslipidemia,very_high,very_high,True,"My lipid panel shows: total cholesterol 271 mg/dL, LDL 208 mg/dL, HDL 33 mg/dL"
+CASE_CHOL_CHOL_2024_0653,CHOL_2024_0653,cholesterol,Severe Dyslipidemia,very_high,very_high,True,"My lipid panel shows: total cholesterol 271 mg/dL, LDL 210 mg/dL, HDL 31 mg/dL"
+CASE_CHOL_CHOL_2024_0082,CHOL_2024_0082,cholesterol,Severe Dyslipidemia,very_high,very_high,True,"My lipid panel shows: LDL 210 mg/dL, HDL 47 mg/dL"
+CASE_CHOL_CHOL_2024_0545,CHOL_2024_0545,cholesterol,Severe Dyslipidemia,very_high,very_high,True,"My lipid panel shows: total cholesterol 277 mg/dL, LDL 215 mg/dL, HDL 32 mg/dL"
+CASE_CHOL_CHOL_2024_0606,CHOL_2024_0606,cholesterol,Low HDL Cholesterol,optimal,low_hdl,False,"My lipid panel shows: LDL 91 mg/dL, HDL 33 mg/dL"
+CASE_CHOL_CHOL_2024_0039,CHOL_2024_0039,cholesterol,Low HDL Cholesterol,optimal,optimal,True,"My lipid panel shows: total cholesterol 137 mg/dL, LDL 58 mg/dL, HDL 49 mg/dL"
+CASE_CHOL_CHOL_2024_0641,CHOL_2024_0641,cholesterol,Low HDL Cholesterol,optimal,optimal,True,"My lipid panel shows: total cholesterol 128 mg/dL, LDL 62 mg/dL, HDL 36 mg/dL"
+CASE_CHOL_CHOL_2024_0419,CHOL_2024_0419,cholesterol,Low HDL Cholesterol,borderline_high,borderline_high,True,"My lipid panel shows: total cholesterol 220 mg/dL, LDL 143 mg/dL, HDL 47 mg/dL"
+CASE_CHOL_CHOL_2024_0014,CHOL_2024_0014,cholesterol,Low HDL Cholesterol,borderline_high,borderline_high,True,"My lipid panel shows: total cholesterol 208 mg/dL, LDL 135 mg/dL, HDL 43 mg/dL"
+CASE_CHOL_CHOL_2024_0047,CHOL_2024_0047,cholesterol,Borderline LDL - Risk Assessment Needed,borderline_high,borderline_high,True,"My lipid panel shows: total cholesterol 228 mg/dL, LDL 124 mg/dL, HDL 74 mg/dL"
+CASE_CHOL_CHOL_2024_0079,CHOL_2024_0079,cholesterol,Borderline LDL - Risk Assessment Needed,borderline_high,borderline_high,True,"My lipid panel shows: total cholesterol 212 mg/dL, LDL 123 mg/dL, HDL 59 mg/dL"
+CASE_CHOL_CHOL_2024_0230,CHOL_2024_0230,cholesterol,Borderline LDL - Risk Assessment Needed,borderline_high,borderline_high,True,"My lipid panel shows: total cholesterol 228 mg/dL, LDL 122 mg/dL, HDL 76 mg/dL"
+CASE_CHOL_CHOL_2024_0293,CHOL_2024_0293,cholesterol,Borderline LDL - Risk Assessment Needed,borderline_high,borderline_high,True,"My lipid panel shows: total cholesterol 208 mg/dL, LDL 109 mg/dL, HDL 69 mg/dL"
+CASE_CHOL_CHOL_2024_0727,CHOL_2024_0727,cholesterol,Borderline LDL - Risk Assessment Needed,borderline_high,borderline_high,True,"My lipid panel shows: total cholesterol 216 mg/dL, LDL 125 mg/dL, HDL 61 mg/dL"
+CASE_CHOL_CHOL_2024_0650,CHOL_2024_0650,cholesterol,High LDL Cholesterol,high,high,True,"My lipid panel shows: total cholesterol 250 mg/dL, LDL 187 mg/dL, HDL 33 mg/dL"
+CASE_CHOL_CHOL_2024_0042,CHOL_2024_0042,cholesterol,High LDL Cholesterol,high,high,True,"My lipid panel shows: total cholesterol 260 mg/dL, LDL 168 mg/dL, HDL 62 mg/dL"
+CASE_CHOL_CHOL_2024_0594,CHOL_2024_0594,cholesterol,High LDL Cholesterol,high,high,True,"My lipid panel shows: total cholesterol 296 mg/dL, LDL 183 mg/dL, HDL 83 mg/dL"
+CASE_CHOL_CHOL_2024_0233,CHOL_2024_0233,cholesterol,High LDL Cholesterol,high,high,True,"My lipid panel shows: total cholesterol 254 mg/dL, LDL 189 mg/dL, HDL 35 mg/dL"
+CASE_CHOL_CHOL_2024_0774,CHOL_2024_0774,cholesterol,High LDL Cholesterol,high,high,True,"My lipid panel shows: total cholesterol 258 mg/dL, LDL 175 mg/dL, HDL 53 mg/dL"
+CASE_HTN_CHOL_2024_0795,CHOL_2024_0795,hypertension,stage 1 hypertension,stage_2_hypertension,stage_1_hypertension,False,My blood pressure is 122/97 mmHg
+CASE_HTN_CHOL_2024_0122,CHOL_2024_0122,hypertension,stage 2 hypertension,stage_2_hypertension,stage_2_hypertension,True,My blood pressure is 145/96 mmHg
+CASE_HTN_CHOL_2024_0024,CHOL_2024_0024,hypertension,stage 1 hypertension,stage_2_hypertension,stage_2_hypertension,True,My blood pressure is 138/100 mmHg
+CASE_HTN_CHOL_2024_0334,CHOL_2024_0334,hypertension,stage 1 hypertension,stage_2_hypertension,stage_1_hypertension,False,My blood pressure is 118/97 mmHg
+CASE_HTN_CHOL_2024_0297,CHOL_2024_0297,hypertension,stage 2 hypertension,stage_2_hypertension,stage_2_hypertension,True,My blood pressure is 161/114 mmHg
+CASE_HTN_CHOL_2024_0369,CHOL_2024_0369,hypertension,stage 1 hypertension,stage_1_hypertension,stage_1_hypertension,True,My blood pressure is 117/81 mmHg
+CASE_HTN_CHOL_2024_0230,CHOL_2024_0230,hypertension,stage 1 hypertension,stage_1_hypertension,stage_1_hypertension,True,My blood pressure is 122/88 mmHg
+CASE_HTN_CHOL_2024_0200,CHOL_2024_0200,hypertension,stage 1 hypertension,stage_1_hypertension,stage_1_hypertension,True,My blood pressure is 129/87 mmHg
+CASE_HTN_CHOL_2024_0786,CHOL_2024_0786,hypertension,stage 1 hypertension,stage_1_hypertension,stage_1_hypertension,True,My blood pressure is 107/83 mmHg
+CASE_HTN_CHOL_2024_0166,CHOL_2024_0166,hypertension,stage 1 hypertension,stage_1_hypertension,stage_1_hypertension,True,My blood pressure is 139/81 mmHg
+CASE_HTN_CHOL_2024_0646,CHOL_2024_0646,hypertension,normal,normal_range,normal_range,True,My blood pressure is 114/63 mmHg
+CASE_HTN_CHOL_2024_0043,CHOL_2024_0043,hypertension,normal,normal_range,normal_range,True,My blood pressure is 118/76 mmHg
+CASE_HTN_CHOL_2024_0035,CHOL_2024_0035,hypertension,normal,normal_range,normal_range,True,My blood pressure is 102/64 mmHg
+CASE_HTN_CHOL_2024_0147,CHOL_2024_0147,hypertension,normal,normal_range,normal_range,True,My blood pressure is 98/60 mmHg
+CASE_HTN_CHOL_2024_0318,CHOL_2024_0318,hypertension,normal,normal_range,normal_range,True,My blood pressure is 101/77 mmHg
+CASE_HTN_CHOL_2024_0236,CHOL_2024_0236,hypertension,elevated,elevated,elevated,True,My blood pressure is 127/75 mmHg
+CASE_HTN_CHOL_2024_0568,CHOL_2024_0568,hypertension,elevated,elevated,elevated,True,My blood pressure is 124/61 mmHg
+CASE_HTN_CHOL_2024_0736,CHOL_2024_0736,hypertension,elevated,elevated,elevated,True,My blood pressure is 129/63 mmHg
+CASE_HTN_CHOL_2024_0065,CHOL_2024_0065,hypertension,elevated,elevated,elevated,True,My blood pressure is 129/75 mmHg
+CASE_HTN_CHOL_2024_0584,CHOL_2024_0584,hypertension,elevated,elevated,elevated,True,My blood pressure is 122/73 mmHg

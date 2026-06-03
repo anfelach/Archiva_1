@@ -1,0 +1,20 @@
+Case ID: CHOL_2024_0614
+Category: Borderline LDL - Risk Assessment Needed
+
+Clinical Presentation:
+A 51-year-old male patient presented for cardiovascular risk assessment. The patient has no significant personal or family history of cardiovascular disease. 
+
+Lifestyle Assessment:
+The patient has variable physical activity and has never smoked. 
+
+Physical Examination:
+Physical examination revealed a BMI of 36.40 kg/m² (obese), blood pressure 108/61 mmHg (normal). 
+
+Laboratory Findings:
+Lipid panel showed total cholesterol 213 mg/dL (borderline high), LDL cholesterol 119 mg/dL (near optimal/above optimal), HDL cholesterol 64 mg/dL (high (cardioprotective)). Fasting blood glucose was 135 mg/dL. 
+
+Cardiovascular Risk Assessment:
+Cardiovascular risk assessment yielded a risk score of 16.94, categorized as HIGH risk per ACC/AHA guidelines. 
+
+Assessment:
+Lipid profile is currently within acceptable ranges. Continued lifestyle optimization recommended. 

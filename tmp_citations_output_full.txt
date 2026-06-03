@@ -1,0 +1,95 @@
+
+--- Searching data/raw/diabetes/ADA/ADA_DIA_001.pdf ---
+- [Page 2] Found threshold **6.5%**:
+  > "Table 2.1Criteria for the diagnosis of diabetes in nonpregnant individuals A1C $6.5% ($48 mmol/mol). The test should be performed in a laboratory using a method that is NGSP certied and standardized to the DCCT assay.*"
+
+- [Page 2] Found threshold **5.7**:
+  > "Table 2.2Criteria dening prediabetes in nonpregnant individuals A1C 5.76.4% (3947 mmol/mol) OR"
+
+- [Page 2] Found threshold **6.4**:
+  > "Table 2.2Criteria dening prediabetes in nonpregnant individuals A1C 5.76.4% (3947 mmol/mol) OR"
+
+- [Page 2] Found threshold **126**:
+  > "OR FPG $126 mg/dL ($7.0 mmol/L). Fasting is dened as no caloric intake for at least 8 h.* OR"
+
+- [Page 2] Found threshold **100**:
+  > "OR FPG 100 mg/dL (5.6 mmol/L) to 125 mg/dL (6.9 mmol/L) (IFG) OR"
+
+- [Page 2] Found threshold **125**:
+  > "OR FPG 100 mg/dL (5.6 mmol/L) to 125 mg/dL (6.9 mmol/L) (IFG) OR"
+
+- [Page 2] Found threshold **200**:
+  > "perglycemia or hyperglycemic crisis plus random plasma glucose $200 mg/dL [$11.1 mmol/L]). In these cases, know-"
+
+- [Page 2] Found threshold **140**:
+  > "OR 2-h PG during 75-g OGTT 140 mg/dL (7.8 mmol/L) to 199 mg/dL (11.0 mmol/L) (IGT) For all three tests, risk is continuous, extending below the lower limit of the range and be-"
+
+- [Page 2] Found threshold **199**:
+  > "OR 2-h PG during 75-g OGTT 140 mg/dL (7.8 mmol/L) to 199 mg/dL (11.0 mmol/L) (IGT) For all three tests, risk is continuous, extending below the lower limit of the range and be-"
+
+
+--- Searching data/raw/hypertension/AHA/AHA_HTN_002.pdf ---
+- [Page 101] Found threshold **130**:
+  > "disease (ASCVD) risk of 10% or higher and an average SBP 130 mm Hg or higher or an average"
+
+- [Page 102] Found threshold **140**:
+  > "estimated 10-year ASCVD risk <10% and an SBP of 140 mm Hg or higher or a DBP of 90 mm Hg"
+
+- [Page 49] Found threshold **80**:
+  > "correct cuff size, such that the bladder encircles 80% of the arm, and note if a"
+
+- [Page 93] Found threshold **90**:
+  > "resistance 90150 min/wk50% 80% 1 rep maximum6"
+
+
+--- Searching data/raw/hypertension/AHA/AHA_HTN_001.pdf ---
+- [Page 9] Found threshold **130**:
+  > "to modulate pressure natriuresis.129 This cytokine stimu- lates vascular superoxide production,130 causes inhibitory phosphorylation of the endothelial NOS,131 and therefore,"
+
+- [Page 12] Found threshold **140**:
+  > "12.	 Page IH. Pathogenesis of arterial hypertension. J Am Med Assoc. 1949;140:451458. doi: 10.1001/jama.1949.02900400005002 13.	 McCubbin JW, DeMoura RS, Page IH, Olmsted F. Arterial hypertension"
+
+- [Page 3] Found threshold **180**:
+  > "Hypertension Compendium Circulation Research. 2021;128:847863. DOI: 10.1161/CIRCRESAHA.121.318082 April 2, 2021  849"
+
+- [Page 14] Found threshold **120**:
+  > "Increased vascular contractility in hypertension results from impaired endothelial calcium signaling. Hypertension. 2019;74:12001214. doi: 10.1161/HYPERTENSIONAHA.119.13791"
+
+- [Page 3] Found threshold **80**:
+  > "Hypertension Compendium Circulation Research. 2021;128:847863. DOI: 10.1161/CIRCRESAHA.121.318082 April 2, 2021  849"
+
+- [Page 4] Found threshold **90**:
+  > "by generating reflex signals via renal afferent nerves. Approximately 90% of renal nerves are efferent nerves sending sympathetic signals to the kidney, thereby"
+
+
+--- Searching data/raw/cholesterol/AHA_ACC/AHAACC_CHOL_001.pdf ---
+- [Page 2] Found threshold **190**:
+  > "4.2.	 Severe Hypercholesterolemia (LDL-C 190 mg/dL [4.9 mmol/L]) . . . . . . . . . . . . . . e1095 4.3.	 Diabetes Mellitus in Adults . . . . . . . . . . . . . . . e1097"
+
+- [Page 3] Found threshold **160**:
+  > "history of premature ASCVD; persistently ele- vated LDL-C levels 160 mg/dL (4.1 mmol/L); metabolic syndrome; chronic kidney disease; his-"
+
+- [Page 52] Found threshold **159**:
+  > "S4.4.4.3-17.	 Wald DS, Kasturiratne A, Godoy A, et al. Child-parent screening for familial hypercholesterolemia. J Pediatr. 2011;159:8657. S4.4.4.3-18.	 Wald DS, Bestwick JP, Morris JK, et al. Child-parent familial"
+
+- [Page 3] Found threshold **130**:
+  > "(1.97 mmol/L); and, if measured in selected indi- viduals, apolipoprotein B 130 mg/dL, high-sensi- tivity C-reactive protein 2.0 mg/L, ankle-brachial"
+
+- [Page 3] Found threshold **40**:
+  > "list prices. 5.	 In patients 40 to 75 years of age with dia- betes mellitus and LDL-C 70 mg/dL (1.8"
+
+- [Page 3] Found threshold **60**:
+  > "history of premature ASCVD; persistently ele- vated LDL-C levels 160 mg/dL (4.1 mmol/L); metabolic syndrome; chronic kidney disease; his-"
+
+- [Page 32] Found threshold **500**:
+  > "hypertriglyceridemia (fasting triglycerides 500 mg/dL [5.6 mmol/L]) and ASCVD risk of 7.5% or higher, it is reasonable to address"
+
+- [Page 8] Found threshold **200**:
+  > "reliable.S2.3-4 A relative indication for its measurement would be triglyceride 200 mg/dL. A level >130 mg/dL corresponds to an LDL-C level 160 mg/dL and consti-"
+
+- [Page 31] Found threshold **499**:
+  > "moderate hypertriglyceridemia (fasting or nonfasting triglycerides 175 to 499 mg/dL [2.0 to 5.6 mmol/L]), clinicians should address and"
+
+- [Page 6] Found threshold **150**:
+  > "ies, and RCTs. US population studiesS2.1.2-1,S2.1.2-2 suggest that optimal total cholesterol levels are about 150 mg/ dL (3.8 mmol/L), which corresponds to an LDL-C level"
+

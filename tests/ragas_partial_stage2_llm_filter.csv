@@ -1,0 +1,22 @@
+stage,domain,question_id,question,context_precision,context_recall,faithfulness,answer_relevancy
+2,diabetes,DIA_S2_Q01,My HbA1c came back as 7.2%. What does this mean?,,,1.0,0.8382927348838144
+2,diabetes,DIA_S2_Q02,My doctor said my HbA1c is 6.1%. Should I be worried?,,,1.0,0.7309387473832002
+2,diabetes,DIA_S2_Q03,My HbA1c is 5.3%. Is this healthy?,,,0.5,0.8027019404517018
+2,diabetes,DIA_S2_Q04,My fasting blood glucose was 132 mg/dL on two separate tests. What does this mean?,,,1.0,0.5073464102253212
+2,diabetes,DIA_S2_Q05,I was just told I have type 2 diabetes. What lifestyle changes does ADA recommend?,,,0.75,0.5221811098752558
+2,diabetes,DIA_S2_Q06,My HbA1c is 9.5%. My doctor is very concerned. What do guidelines say about this level?,,,1.0,0.7562218252154224
+2,hypertension,HTN_S2_Q07,My blood pressure reading was 145 over 92 mmHg. What does this mean?,,,0.0,0.40730215104641093
+2,hypertension,HTN_S2_Q08,My systolic pressure has been consistently 126 mmHg. Is this normal?,,,0.5,0.38775988785370813
+2,hypertension,HTN_S2_Q09,My BP is 134 over 84. My doctor mentioned Stage 1 hypertension. What should I know?,,,0.0,0.5318337752528374
+2,hypertension,HTN_S2_Q10,My blood pressure reading was 118 over 76. Is this good?,,,1.0,0.4533603819715162
+2,hypertension,HTN_S2_Q11,My home blood pressure monitor showed 185 over 118 and I have a severe headache.,,,,
+2,hypertension,HTN_S2_Q12,My doctor told me I have Stage 2 hypertension. What does AHA recommend for treatment?,,,1.0,0.858546901904686
+2,cholesterol,CHOL_S2_Q13,My LDL cholesterol came back as 215 mg/dL. Is this concerning?,,,1.0,0.5021939862031405
+2,cholesterol,CHOL_S2_Q14,My LDL is 148 mg/dL. My doctor mentioned borderline high. What does this mean?,,,0.0,0.7120612570021564
+2,cholesterol,CHOL_S2_Q15,My LDL is 92 mg/dL. Is this a healthy level?,,,0.5,0.765904573912048
+<<<<<<< Updated upstream
+2,cholesterol,CHOL_S2_Q16,My LDL is 165 mg/dL and I had a heart attack two years ago. What do the guidelines say?,,,0.5,0.848254479596151
+2,cholesterol,CHOL_S2_Q17,What are the lifestyle changes recommended to lower LDL cholesterol per ACC/AHA guidelines?,,,1.0,0.6791858444096343
+2,cholesterol,CHOL_S2_Q18,My HDL cholesterol is 32 mg/dL. My doctor said this is low. What does this mean?,,,1.0,0.5544508446651175
+=======
+>>>>>>> Stashed changes

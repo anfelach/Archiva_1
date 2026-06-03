@@ -1,0 +1,17 @@
+Case ID: DM_2024_0494
+Category: Suboptimally Controlled Diabetes
+
+Clinical Presentation:
+A 28-year-old female patient presented for evaluation. She has no significant past medical history. The patient has a history of smoking. 
+
+Physical Examination:
+Physical examination revealed a BMI of 40.10 kg/m² (obese). 
+
+Laboratory Findings:
+Laboratory results showed an HbA1c level of 7.5% (meeting diagnostic criteria for diabetes (≥6.5%)) and fasting blood glucose of 200 mg/dL (meeting diagnostic criteria for diabetes (≥126 mg/dL)). 
+
+Assessment:
+The combination of HbA1c ≥6.5% and fasting glucose ≥126 mg/dL meets American Diabetes Association (ADA) diagnostic criteria for Type 2 diabetes mellitus. 
+
+Clinical Significance:
+Early-onset Type 2 diabetes in young adults is increasingly common and may require more aggressive management to prevent long-term complications.

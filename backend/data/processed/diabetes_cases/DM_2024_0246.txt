@@ -1,0 +1,17 @@
+Case ID: DM_2024_0246
+Category: Poorly Controlled Diabetes
+
+Clinical Presentation:
+A 80-year-old female patient presented for evaluation. She has a documented history of hypertension and heart disease. The patient is a former smoker. 
+
+Physical Examination:
+Physical examination revealed a BMI of 27.03 kg/m² (overweight). 
+
+Laboratory Findings:
+Laboratory results showed an HbA1c level of 8.2% (meeting diagnostic criteria for diabetes (≥6.5%)) and fasting blood glucose of 280 mg/dL (meeting diagnostic criteria for diabetes (≥126 mg/dL)). 
+
+Assessment:
+The combination of HbA1c ≥6.5% and fasting glucose ≥126 mg/dL meets American Diabetes Association (ADA) diagnostic criteria for Type 2 diabetes mellitus. 
+
+Clinical Significance:
+The presence of cardiovascular comorbidities alongside diabetes necessitates comprehensive cardiovascular risk management according to current guidelines.

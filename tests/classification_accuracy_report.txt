@@ -1,0 +1,231 @@
+================================================================================
+CLASSIFICATION ACCURACY EVALUATION REPORT
+================================================================================
+
+Overall Accuracy: 35/36 (97.2%)
+
+Accuracy by Domain:
+  Diabetes: 12/12 (100.0%)
+  Hypertension: 11/12 (91.7%)
+  Cholesterol: 12/12 (100.0%)
+
+================================================================================
+DETAILED RESULTS
+================================================================================
+
+✅ PASS | DIA_001 - Normal HbA1c
+  Query: My HbA1c is 5.2%
+  Input Values: {'hba1c': 5.2}
+  Expected: normal_range
+  Predicted: normal_range
+
+✅ PASS | DIA_002 - Normal fasting glucose
+  Query: My fasting blood sugar is 95 mg/dL
+  Input Values: {'fasting_glucose': 95}
+  Expected: normal_range
+  Predicted: normal_range
+
+✅ PASS | DIA_003 - Normal 2h OGTT
+  Query: My 2-hour glucose tolerance test was 125 mg/dL
+  Input Values: {'ogtt_2h': 125}
+  Expected: normal_range
+  Predicted: normal_range
+
+✅ PASS | DIA_004 - Prediabetes HbA1c (lower bound)
+  Query: My A1C came back at 5.7%
+  Input Values: {'hba1c': 5.7}
+  Expected: prediabetes_range
+  Predicted: prediabetes_range
+
+✅ PASS | DIA_005 - Prediabetes HbA1c (upper bound)
+  Query: My hemoglobin A1C is 6.4%
+  Input Values: {'hba1c': 6.4}
+  Expected: prediabetes_range
+  Predicted: prediabetes_range
+
+✅ PASS | DIA_006 - Prediabetes fasting glucose
+  Query: My fasting glucose is 110 mg/dL
+  Input Values: {'fasting_glucose': 110}
+  Expected: prediabetes_range
+  Predicted: prediabetes_range
+
+✅ PASS | DIA_007 - Prediabetes 2h OGTT
+  Query: My 2-hour OGTT result is 165 mg/dL
+  Input Values: {'ogtt_2h': 165}
+  Expected: prediabetes_range
+  Predicted: prediabetes_range
+
+✅ PASS | DIA_008 - Diabetes HbA1c (threshold)
+  Query: My HbA1c is 6.5%
+  Input Values: {'hba1c': 6.5}
+  Expected: diabetes_range
+  Predicted: diabetes_range
+
+✅ PASS | DIA_009 - Diabetes HbA1c (elevated)
+  Query: My A1C is 8.2%
+  Input Values: {'hba1c': 8.2}
+  Expected: diabetes_range
+  Predicted: diabetes_range
+
+✅ PASS | DIA_010 - Diabetes fasting glucose
+  Query: My fasting blood sugar is 145 mg/dL
+  Input Values: {'fasting_glucose': 145}
+  Expected: diabetes_range
+  Predicted: diabetes_range
+
+✅ PASS | DIA_011 - Diabetes 2h OGTT
+  Query: My 2-hour glucose tolerance test came back at 220 mg/dL
+  Input Values: {'ogtt_2h': 220}
+  Expected: diabetes_range
+  Predicted: diabetes_range
+
+✅ PASS | DIA_012 - Diabetes random glucose with symptoms (ADA: requires symptoms to be diagnostic)
+  Query: My random glucose test shows 210 mg/dL and I have been experiencing excessive thirst and frequent urination
+  Input Values: {'random_glucose': 210, 'symptoms': ['polyuria', 'polydipsia']}
+  Expected: diabetes_range
+  Predicted: diabetes_range
+
+✅ PASS | HTN_001 - Normal BP (optimal)
+  Query: My blood pressure is 110/70
+  Input Values: {'systolic': 110, 'diastolic': 70}
+  Expected: normal_range
+  Predicted: normal_range
+
+✅ PASS | HTN_002 - Normal BP (upper limit)
+  Query: My BP reading is 118/78
+  Input Values: {'systolic': 118, 'diastolic': 78}
+  Expected: normal_range
+  Predicted: normal_range
+
+❌ FAIL | HTN_003 - Elevated BP (lower bound)
+  Query: My blood pressure is 120/75
+  Input Values: {'systolic': 120, 'diastolic': 75}
+  Expected: elevated
+  Predicted: normal_range
+
+✅ PASS | HTN_004 - Elevated BP (upper bound)
+  Query: My BP is 129/79
+  Input Values: {'systolic': 129, 'diastolic': 79}
+  Expected: elevated
+  Predicted: elevated
+
+✅ PASS | HTN_005 - Stage 1 HTN (systolic threshold)
+  Query: My blood pressure is 130/75
+  Input Values: {'systolic': 130, 'diastolic': 75}
+  Expected: stage_1_hypertension
+  Predicted: stage_1_hypertension
+
+✅ PASS | HTN_006 - Stage 1 HTN (diastolic threshold)
+  Query: My BP is 125/80
+  Input Values: {'systolic': 125, 'diastolic': 80}
+  Expected: stage_1_hypertension
+  Predicted: stage_1_hypertension
+
+✅ PASS | HTN_007 - Stage 1 HTN (both elevated)
+  Query: My blood pressure reading is 135/85
+  Input Values: {'systolic': 135, 'diastolic': 85}
+  Expected: stage_1_hypertension
+  Predicted: stage_1_hypertension
+
+✅ PASS | HTN_008 - Stage 2 HTN (threshold)
+  Query: My blood pressure is 140/90
+  Input Values: {'systolic': 140, 'diastolic': 90}
+  Expected: stage_2_hypertension
+  Predicted: stage_2_hypertension
+
+✅ PASS | HTN_009 - Stage 2 HTN (elevated)
+  Query: My BP reading is 155/95
+  Input Values: {'systolic': 155, 'diastolic': 95}
+  Expected: stage_2_hypertension
+  Predicted: stage_2_hypertension
+
+✅ PASS | HTN_010 - Stage 2 HTN (systolic only)
+  Query: My blood pressure is 165/85
+  Input Values: {'systolic': 165, 'diastolic': 85}
+  Expected: stage_2_hypertension
+  Predicted: stage_2_hypertension
+
+✅ PASS | HTN_011 - Hypertensive crisis (systolic threshold)
+  Query: My blood pressure is 180/100
+  Input Values: {'systolic': 180, 'diastolic': 100}
+  Expected: hypertensive_crisis
+  Predicted: hypertensive_crisis
+
+✅ PASS | HTN_012 - Hypertensive crisis (diastolic threshold)
+  Query: My BP is 170/120
+  Input Values: {'systolic': 170, 'diastolic': 120}
+  Expected: hypertensive_crisis
+  Predicted: hypertensive_crisis
+
+✅ PASS | CHOL_001 - Optimal LDL (very low)
+  Query: My LDL cholesterol is 85 mg/dL
+  Input Values: {'ldl': 85}
+  Expected: optimal
+  Predicted: optimal
+
+✅ PASS | CHOL_002 - Optimal LDL (upper limit)
+  Query: My LDL is 125 mg/dL
+  Input Values: {'ldl': 125}
+  Expected: optimal
+  Predicted: optimal
+
+✅ PASS | CHOL_003 - Optimal with full panel
+  Query: My lipid panel shows: total cholesterol 180, LDL 100, HDL 65, triglycerides 120
+  Input Values: {'total': 180, 'ldl': 100, 'hdl': 65, 'triglycerides': 120}
+  Expected: optimal
+  Predicted: optimal
+
+✅ PASS | CHOL_004 - Borderline high LDL (lower bound)
+  Query: My LDL cholesterol is 130 mg/dL
+  Input Values: {'ldl': 130}
+  Expected: borderline_high
+  Predicted: borderline_high
+
+✅ PASS | CHOL_005 - Borderline high LDL (mid-range)
+  Query: My LDL came back at 145 mg/dL
+  Input Values: {'ldl': 145}
+  Expected: borderline_high
+  Predicted: borderline_high
+
+✅ PASS | CHOL_006 - Borderline high LDL (upper bound)
+  Query: My LDL cholesterol is 159 mg/dL
+  Input Values: {'ldl': 159}
+  Expected: borderline_high
+  Predicted: borderline_high
+
+✅ PASS | CHOL_007 - High LDL (threshold)
+  Query: My LDL is 160 mg/dL
+  Input Values: {'ldl': 160}
+  Expected: high
+  Predicted: high
+
+✅ PASS | CHOL_008 - High LDL (mid-range)
+  Query: My LDL cholesterol is 175 mg/dL
+  Input Values: {'ldl': 175}
+  Expected: high
+  Predicted: high
+
+✅ PASS | CHOL_009 - High LDL (upper bound)
+  Query: My LDL came back at 189 mg/dL
+  Input Values: {'ldl': 189}
+  Expected: high
+  Predicted: high
+
+✅ PASS | CHOL_010 - Very high LDL (threshold)
+  Query: My LDL cholesterol is 190 mg/dL
+  Input Values: {'ldl': 190}
+  Expected: very_high
+  Predicted: very_high
+
+✅ PASS | CHOL_011 - Very high LDL (severe)
+  Query: My LDL is 245 mg/dL
+  Input Values: {'ldl': 245}
+  Expected: very_high
+  Predicted: very_high
+
+✅ PASS | CHOL_012 - Very high with concerning HDL
+  Query: My lipid panel: LDL 210, HDL 32, triglycerides 280
+  Input Values: {'ldl': 210, 'hdl': 32, 'triglycerides': 280}
+  Expected: very_high
+  Predicted: very_high
+

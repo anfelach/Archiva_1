@@ -1,0 +1,511 @@
+{
+  "metadata": {
+    "total_questions": 24,
+    "domains": [
+      "diabetes",
+      "hypertension",
+      "cholesterol"
+    ],
+    "k_values_evaluated": [
+      1,
+      3,
+      5
+    ],
+    "embedding_model": "text-embedding-3-large-omer"
+  },
+  "overall": {
+    "recall_at_1": 0.7916666666666666,
+    "recall_at_3": 0.875,
+    "recall_at_5": 0.875,
+    "mrr": 0.8263888888888888,
+    "hit_rate": 0.875
+  },
+  "by_domain": {
+    "diabetes": {
+      "n": 8,
+      "recall_at_1": 0.875,
+      "recall_at_3": 0.875,
+      "recall_at_5": 0.875,
+      "mrr": 0.875,
+      "hit_rate": 0.875
+    },
+    "hypertension": {
+      "n": 8,
+      "recall_at_1": 0.75,
+      "recall_at_3": 0.875,
+      "recall_at_5": 0.875,
+      "mrr": 0.8125,
+      "hit_rate": 0.875
+    },
+    "cholesterol": {
+      "n": 8,
+      "recall_at_1": 0.75,
+      "recall_at_3": 0.875,
+      "recall_at_5": 0.875,
+      "mrr": 0.7916666666666666,
+      "hit_rate": 0.875
+    }
+  },
+  "per_question": [
+    {
+      "question_id": 1,
+      "domain": "diabetes",
+      "topic": "Glycemic targets",
+      "query": "What is the HbA1c target for most non-pregnant adults with diabetes?",
+      "expected_source_ids": [
+        "ADA_DIA_003"
+      ],
+      "top3_retrieved": [
+        "ADA_DIA_003",
+        "ADA_DIA_003",
+        "ADA_DIA_003"
+      ],
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "hit": true
+    },
+    {
+      "question_id": 2,
+      "domain": "diabetes",
+      "topic": "First-line pharmacotherapy",
+      "query": "When should metformin be started and what is the recommended first-line treatment for type 2 diabetes?",
+      "expected_source_ids": [
+        "ADA_DIA_002"
+      ],
+      "top3_retrieved": [
+        "ADA_DIA_002",
+        "ADA_DIA_002",
+        "ADA_DIA_002"
+      ],
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "hit": true
+    },
+    {
+      "question_id": 3,
+      "domain": "diabetes",
+      "topic": "Diagnosis and classification",
+      "query": "What are the ADA diagnostic criteria for diabetes using HbA1c and fasting glucose?",
+      "expected_source_ids": [
+        "ADA_DIA_001"
+      ],
+      "top3_retrieved": [
+        "ADA_DIA_001",
+        "ADA_DIA_001",
+        "ADA_DIA_001"
+      ],
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "hit": true
+    },
+    {
+      "question_id": 4,
+      "domain": "diabetes",
+      "topic": "CVD risk management in diabetes",
+      "query": "How should blood pressure and cardiovascular risk be managed in patients with diabetes?",
+      "expected_source_ids": [
+        "ADA_DIA_004"
+      ],
+      "top3_retrieved": [
+        "ADA_DIA_004",
+        "ADA_DIA_004",
+        "ADA_DIA_004"
+      ],
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "hit": true
+    },
+    {
+      "question_id": 5,
+      "domain": "diabetes",
+      "topic": "Symptoms and risk factors",
+      "query": "What are the symptoms and risk factors for developing type 2 diabetes?",
+      "expected_source_ids": [
+        "CDC_DIA_001",
+        "WHO_DIA_001"
+      ],
+      "top3_retrieved": [
+        "CDC_DIA_001",
+        "WHO_DIA_001",
+        "WHO_DIA_001"
+      ],
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "hit": true
+    },
+    {
+      "question_id": 6,
+      "domain": "diabetes",
+      "topic": "A1C monitoring",
+      "query": "What does the A1C test measure and how is it used to monitor diabetes?",
+      "expected_source_ids": [
+        "CDC_DIA_002"
+      ],
+      "top3_retrieved": [
+        "ADA_DIA_003",
+        "ADA_DIA_003",
+        "ADA_DIA_003"
+      ],
+      "recall_at_1": 0.0,
+      "recall_at_3": 0.0,
+      "recall_at_5": 0.0,
+      "reciprocal_rank": 0.0,
+      "hit": false
+    },
+    {
+      "question_id": 7,
+      "domain": "diabetes",
+      "topic": "Pathophysiology",
+      "query": "What is the role of insulin resistance and beta cell dysfunction in type 2 diabetes pathophysiology?",
+      "expected_source_ids": [
+        "MDPI_DIA_001"
+      ],
+      "top3_retrieved": [
+        "MDPI_DIA_001",
+        "MDPI_DIA_001",
+        "MDPI_DIA_002"
+      ],
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "hit": true
+    },
+    {
+      "question_id": 8,
+      "domain": "diabetes",
+      "topic": "Complications",
+      "query": "What are the main complications of type 2 diabetes including retinopathy, nephropathy and neuropathy?",
+      "expected_source_ids": [
+        "MDPI_DIA_002"
+      ],
+      "top3_retrieved": [
+        "MDPI_DIA_002",
+        "MDPI_DIA_002",
+        "MDPI_DIA_002"
+      ],
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "hit": true
+    },
+    {
+      "question_id": 9,
+      "domain": "hypertension",
+      "topic": "WHO BP targets",
+      "query": "What blood pressure targets does the WHO recommend for adults with hypertension?",
+      "expected_source_ids": [
+        "WHO_HTN_001"
+      ],
+      "top3_retrieved": [
+        "WHO_HTN_001",
+        "WHO_HTN_001",
+        "WHO_HTN_001"
+      ],
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "hit": true
+    },
+    {
+      "question_id": 10,
+      "domain": "hypertension",
+      "topic": "ESH 2023 guidelines",
+      "query": "What are the 2023 European Society of Hypertension guidelines for blood pressure management?",
+      "expected_source_ids": [
+        "ESH_HTN_001"
+      ],
+      "top3_retrieved": [
+        "ESH_HTN_001",
+        "ESH_HTN_001",
+        "ESH_HTN_001"
+      ],
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "hit": true
+    },
+    {
+      "question_id": 11,
+      "domain": "hypertension",
+      "topic": "NICE diagnosis and ABPM",
+      "query": "How does NICE recommend diagnosing hypertension using ambulatory blood pressure monitoring?",
+      "expected_source_ids": [
+        "NICE_HTN_001"
+      ],
+      "top3_retrieved": [
+        "NICE_HTN_001",
+        "NICE_HTN_001",
+        "NICE_HTN_001"
+      ],
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "hit": true
+    },
+    {
+      "question_id": 12,
+      "domain": "hypertension",
+      "topic": "AHA/ACC treatment thresholds",
+      "query": "What blood pressure threshold requires treatment according to AHA and ACC guidelines?",
+      "expected_source_ids": [
+        "AHA_HTN_002"
+      ],
+      "top3_retrieved": [
+        "ESH_HTN_001",
+        "AHA_HTN_002",
+        "WHO_HTN_001"
+      ],
+      "recall_at_1": 0.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 0.5,
+      "hit": true
+    },
+    {
+      "question_id": 13,
+      "domain": "hypertension",
+      "topic": "Lifestyle modifications",
+      "query": "What lifestyle modifications are recommended to lower blood pressure?",
+      "expected_source_ids": [
+        "AHA_HTN_002",
+        "WHO_HTN_001",
+        "NICE_HTN_001"
+      ],
+      "top3_retrieved": [
+        "AHA_HTN_002",
+        "ESH_HTN_001",
+        "ESH_HTN_001"
+      ],
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "hit": true
+    },
+    {
+      "question_id": 14,
+      "domain": "hypertension",
+      "topic": "RAAS pathophysiology",
+      "query": "What is the role of the renin-angiotensin-aldosterone system in the pathophysiology of hypertension?",
+      "expected_source_ids": [
+        "MDPI_HTN_001"
+      ],
+      "top3_retrieved": [
+        "AHA_HTN_001",
+        "AHA_HTN_001",
+        "AHA_HTN_001"
+      ],
+      "recall_at_1": 0.0,
+      "recall_at_3": 0.0,
+      "recall_at_5": 0.0,
+      "reciprocal_rank": 0.0,
+      "hit": false
+    },
+    {
+      "question_id": 15,
+      "domain": "hypertension",
+      "topic": "Mosaic theory",
+      "query": "What is the mosaic theory of hypertension and what biological mechanisms does it involve?",
+      "expected_source_ids": [
+        "AHA_HTN_001"
+      ],
+      "top3_retrieved": [
+        "AHA_HTN_001",
+        "AHA_HTN_001",
+        "AHA_HTN_001"
+      ],
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "hit": true
+    },
+    {
+      "question_id": 16,
+      "domain": "hypertension",
+      "topic": "Resistant hypertension",
+      "query": "How should resistant hypertension be managed when blood pressure remains uncontrolled on multiple medications?",
+      "expected_source_ids": [
+        "ESH_HTN_001",
+        "AHA_HTN_002"
+      ],
+      "top3_retrieved": [
+        "ESH_HTN_001",
+        "ESH_HTN_001",
+        "ESH_HTN_001"
+      ],
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "hit": true
+    },
+    {
+      "question_id": 17,
+      "domain": "cholesterol",
+      "topic": "AHA/ACC LDL targets",
+      "query": "What LDL cholesterol targets does the AHA/ACC guideline recommend for high-risk patients?",
+      "expected_source_ids": [
+        "AHAACC_CHOL_001"
+      ],
+      "top3_retrieved": [
+        "ESC_CHOL_001",
+        "ESC_CHOL_001",
+        "ESC_CHOL_001"
+      ],
+      "recall_at_1": 0.0,
+      "recall_at_3": 0.0,
+      "recall_at_5": 0.0,
+      "reciprocal_rank": 0.0,
+      "hit": false
+    },
+    {
+      "question_id": 18,
+      "domain": "cholesterol",
+      "topic": "ESC/EAS LDL targets",
+      "query": "What are the ESC/EAS recommended LDL targets for very high cardiovascular risk patients?",
+      "expected_source_ids": [
+        "ESC_CHOL_001"
+      ],
+      "top3_retrieved": [
+        "ESC_CHOL_001",
+        "ESC_CHOL_001",
+        "ESC_CHOL_001"
+      ],
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "hit": true
+    },
+    {
+      "question_id": 19,
+      "domain": "cholesterol",
+      "topic": "Nonstatin therapies",
+      "query": "When should PCSK9 inhibitors or ezetimibe be used as nonstatin therapy for LDL lowering?",
+      "expected_source_ids": [
+        "ACC_CHOL_001"
+      ],
+      "top3_retrieved": [
+        "ACC_CHOL_001",
+        "ACC_CHOL_002",
+        "AHAACC_CHOL_001"
+      ],
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "hit": true
+    },
+    {
+      "question_id": 20,
+      "domain": "cholesterol",
+      "topic": "NICE CVD risk assessment",
+      "query": "How does NICE recommend assessing cardiovascular disease risk before starting statins?",
+      "expected_source_ids": [
+        "NICE_CHOL_001"
+      ],
+      "top3_retrieved": [
+        "NICE_CHOL_001",
+        "NICE_CHOL_001",
+        "NICE_CHOL_001"
+      ],
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "hit": true
+    },
+    {
+      "question_id": 21,
+      "domain": "cholesterol",
+      "topic": "Familial hypercholesterolemia",
+      "query": "How is familial hypercholesterolemia diagnosed and managed including cascade testing?",
+      "expected_source_ids": [
+        "NICE_CHOL_002"
+      ],
+      "top3_retrieved": [
+        "NICE_CHOL_002",
+        "NICE_CHOL_002",
+        "NICE_CHOL_002"
+      ],
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "hit": true
+    },
+    {
+      "question_id": 22,
+      "domain": "cholesterol",
+      "topic": "Lifestyle and nutrition for dyslipidemia",
+      "query": "What dietary and lifestyle interventions are recommended to manage dyslipidemia?",
+      "expected_source_ids": [
+        "MDPI_CHOL_001"
+      ],
+      "top3_retrieved": [
+        "MDPI_CHOL_001",
+        "MDPI_CHOL_001",
+        "MDPI_CHOL_001"
+      ],
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "hit": true
+    },
+    {
+      "question_id": 23,
+      "domain": "cholesterol",
+      "topic": "Hypertriglyceridemia management",
+      "query": "How should hypertriglyceridemia be managed to reduce ASCVD risk?",
+      "expected_source_ids": [
+        "ACC_CHOL_002"
+      ],
+      "top3_retrieved": [
+        "ACC_CHOL_001",
+        "ACC_CHOL_001",
+        "ACC_CHOL_002"
+      ],
+      "recall_at_1": 0.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 0.3333333333333333,
+      "hit": true
+    },
+    {
+      "question_id": 24,
+      "domain": "cholesterol",
+      "topic": "Global cholesterol policy",
+      "query": "What is the global burden of high LDL cholesterol and what policies does the World Heart Federation recommend?",
+      "expected_source_ids": [
+        "WHF_CHOL_001"
+      ],
+      "top3_retrieved": [
+        "WHF_CHOL_001",
+        "WHF_CHOL_001",
+        "WHF_CHOL_001"
+      ],
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "hit": true
+    }
+  ]
+}

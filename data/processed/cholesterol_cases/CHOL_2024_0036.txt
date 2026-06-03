@@ -1,0 +1,23 @@
+Case ID: CHOL_2024_0036
+Category: Borderline LDL - Risk Assessment Needed
+
+Clinical Presentation:
+A 60-year-old female patient presented for cardiovascular risk assessment. The patient has no significant personal or family history of cardiovascular disease. 
+
+Lifestyle Assessment:
+The patient maintains moderate regular physical activity and has never smoked. 
+
+Physical Examination:
+Physical examination revealed a BMI of 36.70 kg/m² (obese), blood pressure 112/80 mmHg (stage 1 hypertension). 
+
+Laboratory Findings:
+Lipid panel showed total cholesterol 188 mg/dL (desirable), LDL cholesterol 106 mg/dL (near optimal/above optimal), HDL cholesterol 52 mg/dL (within normal range). Fasting blood glucose was 97 mg/dL. 
+
+Cardiovascular Risk Assessment:
+Cardiovascular risk assessment yielded a risk score of 16.70, categorized as INTERMEDIARY risk per ACC/AHA guidelines. 
+
+Assessment:
+Lipid profile is currently within acceptable ranges. Continued lifestyle optimization recommended. 
+
+Clinical Significance:
+Concurrent hypertension and dyslipidemia amplify cardiovascular risk and require comprehensive management of both conditions.

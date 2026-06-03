@@ -1,0 +1,23 @@
+Case ID: CHOL_2024_0516
+Category: Optimal Lipid Profile
+
+Clinical Presentation:
+A 47-year-old male patient presented for cardiovascular risk assessment. The patient has no significant personal or family history of cardiovascular disease. 
+
+Lifestyle Assessment:
+The patient has variable physical activity and has never smoked. 
+
+Physical Examination:
+Physical examination revealed a BMI of 33.90 kg/m² (obese), blood pressure 97/72 mmHg (normal). 
+
+Laboratory Findings:
+Lipid panel showed total cholesterol 218 mg/dL (borderline high), LDL cholesterol 152 mg/dL (borderline high), HDL cholesterol nan mg/dL (within normal range). Fasting blood glucose was 108 mg/dL. 
+
+Cardiovascular Risk Assessment:
+Cardiovascular risk assessment yielded a risk score of 15.99, categorized as HIGH risk per ACC/AHA guidelines. 
+
+Assessment:
+Lipid profile is currently within acceptable ranges. Continued lifestyle optimization recommended. 
+
+Clinical Significance:
+Weight reduction of 5-10% can improve lipid profiles, with increases in HDL and decreases in triglycerides and LDL cholesterol.

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Consultation - Synergistic AI</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-left">
+      <div class="logo-wrap">
+        <img src="images/logo.png" alt="Synergistic AI Logo" class="logo-img" />
+        <div class="logo-text">
+          <span class="logo-black">Synergistic</span>
+          <span class="logo-blue">AI</span>
+        </div>
+      </div>
+    </div>
+
+    <nav class="nav-center">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="consultation.html" class="nav-link active">Consultation</a>
+      <a href="about.html" class="nav-link">About</a>
+    </nav>
+
+    <div class="nav-right">
+      <a href="consultation.html" class="btn btn-small">Start Consultation</a>
+    </div>
+  </header>
+
+  <main class="page-wrap">
+    <section class="section-header">
+      <h1 class="section-title">Synapse AI assistant</h1>
+  
+    </section>
+
+    <section class="chat-container">
+    <div id="chatBox" class="chat-box">
+    <div class="message assistant">
+      <div class="bubble">Hello, I’m Synapse AI. Ask me about diabetes, hypertension, or cholesterol.
+      </div>
+    </div>
+  </div>
+  <form id="consultationForm" class="chat-input-area">
+    <input
+      type="text"
+      id="queryInput"
+      class="chat-input"
+      placeholder="Ask a question..."
+    />
+    <button type="submit" id="analyzeBtn" class="streamlit-send" aria-label="Send">➜</button>
+  </form>
+
+  <p id="errorMessage" class="error-text"></p>
+
+  
+
+  <div class="status-card">
+    <div class="status-header">
+      <span class="status-icon">⚡</span>
+      <span class="status-title">AI System Active</span>
+    </div>
+    <p class="status-text" id="statusText">
+      Your query will be analyzed using specialized agents and evidence-based retrieval.
+    </p>
+  </div>
+</section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
